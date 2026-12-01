@@ -40,22 +40,24 @@ const OPTION_CONFIGS: OptionVisualConfig[] = [
     badgeLabel: 'A',
     surfaceClass: 'arena-card-a',
     barClass:
-      'bg-gradient-to-r from-rose-500/40 via-pink-500/30 to-rose-400/15',
+      'bg-gradient-to-r from-rose-500/22 via-pink-400/18 to-rose-300/10 dark:from-rose-500/40 dark:via-pink-500/30 dark:to-rose-400/15',
     selectedBorderClass:
-      'border-rose-400/85 ring-1 ring-rose-400/40 shadow-[0_0_36px_rgba(255,77,109,0.28)]',
-    idleHoverClass: 'hover:border-rose-400/55',
-    badgeBgClass: 'bg-rose-500/20 text-rose-200 border-rose-400/45',
+      'border-rose-500 ring-1 ring-rose-500/30 shadow-[0_0_28px_rgba(244,63,94,0.18)] dark:border-rose-400/85 dark:ring-rose-400/40 dark:shadow-[0_0_36px_rgba(255,77,109,0.28)]',
+    idleHoverClass: 'hover:border-rose-400 dark:hover:border-rose-400/55',
+    badgeBgClass:
+      'bg-rose-500/12 text-rose-700 border-rose-300 dark:bg-rose-500/20 dark:text-rose-200 dark:border-rose-400/45',
   },
   {
     choice: 'B',
     badgeLabel: 'B',
     surfaceClass: 'arena-card-b',
     barClass:
-      'bg-gradient-to-r from-sky-500/40 via-cyan-500/28 to-indigo-400/15',
+      'bg-gradient-to-r from-sky-500/22 via-cyan-400/18 to-indigo-300/10 dark:from-sky-500/40 dark:via-cyan-500/28 dark:to-indigo-400/15',
     selectedBorderClass:
-      'border-sky-400/85 ring-1 ring-sky-400/40 shadow-[0_0_36px_rgba(56,189,248,0.28)]',
-    idleHoverClass: 'hover:border-sky-400/55',
-    badgeBgClass: 'bg-sky-500/20 text-sky-200 border-sky-400/45',
+      'border-sky-500 ring-1 ring-sky-500/30 shadow-[0_0_28px_rgba(14,165,233,0.18)] dark:border-sky-400/85 dark:ring-sky-400/40 dark:shadow-[0_0_36px_rgba(56,189,248,0.28)]',
+    idleHoverClass: 'hover:border-sky-400 dark:hover:border-sky-400/55',
+    badgeBgClass:
+      'bg-sky-500/12 text-sky-700 border-sky-300 dark:bg-sky-500/20 dark:text-sky-200 dark:border-sky-400/45',
   },
 ];
 
@@ -76,7 +78,7 @@ export function QuestionCard({
 
   async function handleShare() {
     const shareText = [
-      'Would you rather… / Что ты выберешь?',
+      `${promptText.en} / ${promptText.ru}`,
       `A: ${question.optionA.en} / ${question.optionA.ru}`,
       `B: ${question.optionB.en} / ${question.optionB.ru}`,
     ].join('\n');
@@ -108,7 +110,10 @@ export function QuestionCard({
     }
   }
 
-  function handleDragEnd(_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) {
+  function handleDragEnd(
+    _event: MouseEvent | TouchEvent | PointerEvent,
+    info: PanInfo
+  ) {
     if (!onSwipeAdvance) return;
     if (info.offset.x < -75 || info.velocity.x < -420) {
       onSwipeAdvance();
@@ -131,7 +136,7 @@ export function QuestionCard({
           </span>
 
           {onSwipeAdvance && (
-            <span className="hidden text-xs text-slate-500 sm:inline">
+            <span className="hidden text-xs text-slate-500 sm:inline dark:text-slate-500">
               · {formatDualLabel(UI_COPY.home.swipeHint, topLanguage)}
             </span>
           )}
@@ -139,7 +144,7 @@ export function QuestionCard({
 
         <div className="flex items-center gap-1.5">
           {copiedToast && (
-            <span className="rounded-full bg-emerald-500/20 px-2.5 py-1 text-[11px] font-medium text-emerald-200">
+            <span className="rounded-full bg-emerald-100 px-2.5 py-1 text-[11px] font-medium text-emerald-800 dark:bg-emerald-500/20 dark:text-emerald-200">
               {formatDualLabel(UI_COPY.shareCopied, topLanguage)}
             </span>
           )}
@@ -150,8 +155,8 @@ export function QuestionCard({
             aria-pressed={isFavorite}
             className={`inline-flex h-10 w-10 items-center justify-center rounded-full border transition active:scale-90 ${
               isFavorite
-                ? 'border-rose-400/60 bg-rose-500/20 text-rose-300'
-                : 'border-white/10 bg-white/6 text-slate-300 hover:bg-white/12'
+                ? 'border-rose-400 bg-rose-100 text-rose-600 dark:border-rose-400/60 dark:bg-rose-500/20 dark:text-rose-300'
+                : 'border-slate-300/80 bg-white/80 text-slate-600 hover:bg-white dark:border-white/10 dark:bg-white/6 dark:text-slate-300 dark:hover:bg-white/12'
             }`}
           >
             <Heart
@@ -163,7 +168,7 @@ export function QuestionCard({
             type="button"
             onClick={() => void handleShare()}
             aria-label="Share bilingual question"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/6 text-slate-300 transition active:scale-90 hover:bg-white/12"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-300/80 bg-white/80 text-slate-600 transition active:scale-90 hover:bg-white dark:border-white/10 dark:bg-white/6 dark:text-slate-300 dark:hover:bg-white/12"
           >
             <Share2 className="h-4 w-4" />
           </button>
@@ -175,8 +180,8 @@ export function QuestionCard({
         <BilingualBlock
           text={promptText}
           topLanguage={topLanguage}
-          primaryClassName="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-white"
-          secondaryClassName="text-sm sm:text-base font-medium text-slate-400 mt-0.5"
+          primaryClassName="wyr-prompt-primary font-extrabold tracking-tight text-slate-900 dark:text-white"
+          secondaryClassName="wyr-prompt-secondary font-medium text-slate-600 dark:text-slate-400 mt-0.5"
         />
       </div>
 
@@ -225,8 +230,8 @@ export function QuestionCard({
                   isAnswered
                     ? isPicked
                       ? config.selectedBorderClass
-                      : 'border-white/8'
-                    : `border-white/14 ${config.idleHoverClass}`
+                      : 'border-slate-200 dark:border-white/8'
+                    : `border-slate-200/90 dark:border-white/14 ${config.idleHoverClass}`
                 }`}
               >
                 {/* GPU-composited percentage sweep bar (always mounted so scaleX animates 0 -> N%) */}
@@ -252,8 +257,8 @@ export function QuestionCard({
                       text={optionText}
                       topLanguage={topLanguage}
                       showLangTags
-                      primaryClassName="text-[clamp(1.0625rem,2.3vw,1.65rem)] font-bold text-slate-50 leading-snug"
-                      secondaryClassName="text-[clamp(0.9375rem,1.7vw,1.25rem)] font-normal text-slate-300 leading-snug mt-2"
+                      primaryClassName="wyr-option-primary font-bold text-slate-900 dark:text-slate-50"
+                      secondaryClassName="wyr-option-secondary font-normal text-slate-600 dark:text-slate-300 mt-2"
                       className="min-w-0 flex-1"
                     />
                   </div>
@@ -272,10 +277,10 @@ export function QuestionCard({
                       <AnimatedPercent
                         value={percent}
                         testId={`percent-${config.choice}`}
-                        className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight tabular-nums text-white"
+                        className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight tabular-nums text-slate-900 dark:text-white"
                       />
                       {isPicked && (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-white/18 px-2.5 py-0.5 text-[11px] sm:text-xs font-bold text-white backdrop-blur-sm">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-slate-900/10 px-2.5 py-0.5 text-[11px] sm:text-xs font-bold text-slate-900 backdrop-blur-sm dark:bg-white/18 dark:text-white">
                           <Check className="h-3.5 w-3.5" />
                           <span>
                             {topLanguage === 'ru'
@@ -299,7 +304,7 @@ export function QuestionCard({
               rotate: isAnswered ? 360 : 0,
             }}
             transition={{ type: 'spring', stiffness: 260, damping: 22 }}
-            className="pointer-events-none absolute left-1/2 top-1/2 z-20 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-[#08090D] text-xs font-black tracking-wider text-slate-100 shadow-[0_0_24px_rgba(0,0,0,0.8)] sm:h-12 sm:w-12"
+            className="pointer-events-none absolute left-1/2 top-1/2 z-20 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-slate-300 bg-[#F6F7FB] text-xs font-black tracking-wider text-slate-800 shadow-[0_4px_16px_rgba(15,23,42,0.12)] sm:h-12 sm:w-12 dark:border-white/20 dark:bg-[#08090D] dark:text-slate-100 dark:shadow-[0_0_24px_rgba(0,0,0,0.8)]"
           >
             VS
           </motion.div>
@@ -316,12 +321,12 @@ export function QuestionCard({
             exit={{ opacity: 0, y: 6 }}
             transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
             data-testid="vote-summary"
-            className="surface-glass flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-white/12 px-4 py-3 text-xs sm:text-sm text-slate-200"
+            className="surface-glass flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-slate-200 px-4 py-3 text-xs sm:text-sm text-slate-700 dark:border-white/12 dark:text-slate-200"
           >
-            <span className="font-bold text-white">
+            <span className="font-bold text-slate-900 dark:text-white">
               {formatDualLabel(UI_COPY.verdicts[stats.verdict], topLanguage)}
             </span>
-            <span className="tabular-nums text-slate-300">
+            <span className="tabular-nums text-slate-600 dark:text-slate-300">
               {formatVoteCount(stats.totalVotes)}{' '}
               {formatDualLabel(UI_COPY.votesWord, topLanguage)}
             </span>

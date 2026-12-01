@@ -1,5 +1,7 @@
 export type LanguageCode = 'en' | 'ru';
 
+export type ThemeMode = 'dark' | 'light';
+
 export type AppScreen = 'home' | 'play';
 
 export interface BilingualText {
@@ -47,6 +49,8 @@ export interface PercentageResult {
 export interface UserState {
   version: number;
   topLanguage: LanguageCode;
+  theme: ThemeMode;
+  fontScale: number;
   selectedCategories: CategoryId[];
   spicyUnlocked: boolean;
   soundEnabled: boolean;

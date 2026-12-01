@@ -1,27 +1,26 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_QUESTIONS } from '../../data/questions';
+import { loadQuestionsForCategories } from '../../data/questions';
 import { buildUnansweredQueue, getEligibleQuestions, shuffleIds } from '../deck';
 
 describe('deck filtering and shuffling', () => {
-  it('always excludes spicy questions when spicyUnlocked is false', () => {
-    const eligible = getEligibleQuestions(
-      ALL_QUESTIONS,
-      ['classic', 'spicy'],
-      false
-    );
+  it('always excludes spicy questions when spicyUnlocked is false', async () => {
+    const pool = await loadQuestionsForCategories(['classic', 'spicy']);
+    const eligible = getEligibleQuestions(pool, ['classic', 'spicy'], false);
     expect(eligible.length).toBeGreaterThan(0);
     expect(eligible.some((q) => q.category === 'spicy')).toBe(false);
     expect(eligible.every((q) => q.category === 'classic')).toBe(true);
   });
 
-  it('includes spicy questions when spicyUnlocked is true', () => {
-    const eligible = getEligibleQuestions(ALL_QUESTIONS, ['spicy'], true);
-    expect(eligible.length).toBeGreaterThan(0);
+  it('includes spicy questions when spicyUnlocked is true', async () => {
+    const pool = await loadQuestionsForCategories(['spicy']);
+    const eligible = getEligibleQuestions(pool, ['spicy'], true);
+    expect(eligible.length).toBeGreaterThanOrEqual(5000);
     expect(eligible.every((q) => q.category === 'spicy')).toBe(true);
   });
 
-  it('excludes already answered questions from unanswered queue', () => {
-    const sample = ALL_QUESTIONS.slice(0, 4);
+  it('excludes already answered questions from unanswered queue', async () => {
+    const pool = await loadQuestionsForCategories(['classic']);
+    const sample = pool.slice(0, 4);
     const queue = buildUnansweredQueue(
       sample,
       { [sample[0].id]: 'A', [sample[2].id]: 'B' },

@@ -18,7 +18,7 @@ export function ModalSheet({
   labelledBy,
   onClose,
   maxWidthClass = 'max-w-md',
-  panelClassName = 'border-white/12 bg-[#141824] p-5',
+  panelClassName = 'border-slate-200 bg-white p-5 dark:border-white/12 dark:bg-[#141824]',
   children,
 }: ModalSheetProps) {
   return (
@@ -37,14 +37,14 @@ export function ModalSheet({
               onClose();
             }
           }}
-          className="fixed inset-0 z-50 flex items-end justify-center bg-black/75 p-0 backdrop-blur-sm sm:items-center sm:p-4"
+          className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/45 p-0 backdrop-blur-sm sm:items-center sm:p-4 dark:bg-black/75"
         >
           <motion.div
             initial={{ opacity: 0, y: 32, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 24, scale: 0.96 }}
             transition={{ type: 'spring', stiffness: 360, damping: 30 }}
-            className={`pb-safe w-full rounded-t-3xl border shadow-2xl sm:rounded-3xl ${maxWidthClass} ${panelClassName}`}
+            className={`font-scalable pb-safe w-full rounded-t-3xl border shadow-2xl sm:rounded-3xl ${maxWidthClass} ${panelClassName}`}
           >
             {children}
           </motion.div>

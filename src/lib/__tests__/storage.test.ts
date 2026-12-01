@@ -1,6 +1,8 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   createDefaultState,
+  DEFAULT_FONT_SCALE,
+  FONT_SCALE_STEPS,
   loadUserState,
   sanitizeState,
   saveUserState,
@@ -17,6 +19,8 @@ describe('storage persistence and sanitization', () => {
     window.localStorage.setItem(STORAGE_KEY, '{broken-json');
     const loaded = loadUserState();
     expect(loaded).toEqual(createDefaultState());
+    expect(loaded.theme).toBe('dark');
+    expect(loaded.fontScale).toBe(DEFAULT_FONT_SCALE);
   });
 
   it('strips spicy from selectedCategories if spicyUnlocked is false', () => {
@@ -33,6 +37,24 @@ describe('storage persistence and sanitization', () => {
     expect(clean.selectedCategories.length).toBeGreaterThan(0);
     expect(clean.votes).toEqual({ 'classic-01': 'A' });
     expect(clean.favorites).toEqual(['classic-01']);
+  });
+
+  it('sanitizes theme and clamps/snaps fontScale to valid steps', () => {
+    const light = sanitizeState({ theme: 'light', fontScale: 1.18 });
+    expect(light.theme).toBe('light');
+    expect(light.fontScale).toBe(1.2);
+
+    const tooSmall = sanitizeState({ theme: 'sepia', fontScale: 0.2 });
+    expect(tooSmall.theme).toBe('dark');
+    expect(tooSmall.fontScale).toBe(FONT_SCALE_STEPS[0]);
+
+    const tooBig = sanitizeState({ fontScale: 3.5 });
+    expect(tooBig.fontScale).toBe(
+      FONT_SCALE_STEPS[FONT_SCALE_STEPS.length - 1]
+    );
+
+    const invalidScale = sanitizeState({ fontScale: 'huge' });
+    expect(invalidScale.fontScale).toBe(DEFAULT_FONT_SCALE);
   });
 
   it('survives localStorage quota/privacy errors without throwing', () => {

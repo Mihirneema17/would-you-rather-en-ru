@@ -78,6 +78,10 @@ export const UI_COPY = {
       en: 'cards',
       ru: 'карт',
     },
+    loadingDeck: {
+      en: 'Loading deck…',
+      ru: 'Загружаем колоду…',
+    },
   },
   allCategories: {
     en: 'All',
@@ -241,6 +245,36 @@ export const UI_COPY = {
     button: {
       en: 'Refresh',
       ru: 'Обновить',
+    },
+  },
+  appearance: {
+    themeLabel: {
+      en: 'Appearance',
+      ru: 'Тема',
+    },
+    darkMode: {
+      en: 'Dark',
+      ru: 'Тёмная',
+    },
+    lightMode: {
+      en: 'Light',
+      ru: 'Светлая',
+    },
+    fontSize: {
+      en: 'Text Size',
+      ru: 'Размер текста',
+    },
+    decreaseFont: {
+      en: 'Smaller',
+      ru: 'Меньше',
+    },
+    increaseFont: {
+      en: 'Larger',
+      ru: 'Больше',
+    },
+    resetFont: {
+      en: 'Reset',
+      ru: 'Сброс',
     },
   },
 } as const;

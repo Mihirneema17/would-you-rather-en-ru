@@ -1,8 +1,17 @@
 import { DEFAULT_PUBLIC_CATEGORIES } from '../data/categories';
-import type { CategoryId, LanguageCode, UserState, VoteChoice } from '../types/game';
+import type {
+  CategoryId,
+  LanguageCode,
+  ThemeMode,
+  UserState,
+  VoteChoice,
+} from '../types/game';
 
 export const STORAGE_KEY = 'wyr_en_ru_state_v1';
 export const STATE_VERSION = 1;
+
+export const FONT_SCALE_STEPS = [0.85, 0.95, 1.0, 1.1, 1.2, 1.3, 1.4] as const;
+export const DEFAULT_FONT_SCALE = 1.0;
 
 const VALID_CATEGORIES = new Set<CategoryId>([
   'classic',
@@ -18,6 +27,8 @@ export function createDefaultState(): UserState {
   return {
     version: STATE_VERSION,
     topLanguage: 'en',
+    theme: 'dark',
+    fontScale: DEFAULT_FONT_SCALE,
     selectedCategories: [...DEFAULT_PUBLIC_CATEGORIES],
     spicyUnlocked: false,
     soundEnabled: true,
@@ -29,6 +40,29 @@ export function createDefaultState(): UserState {
 
 function sanitizeLanguage(value: unknown): LanguageCode {
   return value === 'ru' ? 'ru' : 'en';
+}
+
+function sanitizeTheme(value: unknown): ThemeMode {
+  return value === 'light' ? 'light' : 'dark';
+}
+
+export function sanitizeFontScale(value: unknown): number {
+  if (typeof value !== 'number' || !Number.isFinite(value)) {
+    return DEFAULT_FONT_SCALE;
+  }
+  const min = FONT_SCALE_STEPS[0];
+  const max = FONT_SCALE_STEPS[FONT_SCALE_STEPS.length - 1];
+  const clamped = Math.min(max, Math.max(min, value));
+  let nearest: number = DEFAULT_FONT_SCALE;
+  let bestDist = Infinity;
+  for (const step of FONT_SCALE_STEPS) {
+    const dist = Math.abs(clamped - step);
+    if (dist < bestDist) {
+      bestDist = dist;
+      nearest = step;
+    }
+  }
+  return nearest;
 }
 
 function sanitizeCategories(
@@ -81,6 +115,8 @@ export function sanitizeState(raw: unknown): UserState {
   return {
     version: STATE_VERSION,
     topLanguage: sanitizeLanguage(record.topLanguage),
+    theme: sanitizeTheme(record.theme),
+    fontScale: sanitizeFontScale(record.fontScale),
     selectedCategories: sanitizeCategories(
       record.selectedCategories,
       spicyUnlocked
