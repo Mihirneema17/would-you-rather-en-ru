@@ -1,0 +1,256 @@
+import type { Question } from '../../types/game';
+
+export const CLASSIC_QUESTIONS: Question[] = [
+  {
+    id: 'classic-01',
+    category: 'classic',
+    optionA: {
+      en: 'Have free flights anywhere in the world for life',
+      ru: 'Получить бесплатные перелёты в любую точку мира на всю жизнь',
+    },
+    optionB: {
+      en: 'Never pay for food at restaurants ever again',
+      ru: 'Больше никогда не платить за еду в ресторанах',
+    },
+    seedVotesA: 1480,
+    seedVotesB: 1210,
+  },
+  {
+    id: 'classic-02',
+    category: 'classic',
+    optionA: {
+      en: 'Only need 3 hours of sleep and feel completely rested',
+      ru: 'Высыпаться всего за 3 часа и чувствовать себя бодро',
+    },
+    optionB: {
+      en: 'Eat whatever you want without gaining weight or hurting your health',
+      ru: 'Есть всё что угодно и не поправляться без вреда для здоровья',
+    },
+    seedVotesA: 1120,
+    seedVotesB: 1640,
+  },
+  {
+    id: 'classic-03',
+    category: 'classic',
+    optionA: {
+      en: 'Speak every human language fluently',
+      ru: 'Свободно говорить на всех языках мира',
+    },
+    optionB: {
+      en: 'Understand and communicate with all animals',
+      ru: 'Понимать всех животных и общаться с ними',
+    },
+    seedVotesA: 1790,
+    seedVotesB: 740,
+  },
+  {
+    id: 'classic-04',
+    category: 'classic',
+    optionA: {
+      en: 'Live in a cozy cabin in snowy mountains',
+      ru: 'Жить в уютном домике среди заснеженных гор',
+    },
+    optionB: {
+      en: 'Live in a bright beachfront house by a warm ocean',
+      ru: 'Жить в светлом доме на берегу тёплого океана',
+    },
+    seedVotesA: 830,
+    seedVotesB: 1410,
+  },
+  {
+    id: 'classic-05',
+    category: 'classic',
+    optionA: {
+      en: 'Always get stuck in 30 minutes of traffic',
+      ru: 'Всегда попадать в пробки по 30 минут',
+    },
+    optionB: {
+      en: 'Always have slow, unstable Wi-Fi',
+      ru: 'Всегда сидеть с медленным и нестабильным Wi-Fi',
+    },
+    seedVotesA: 1190,
+    seedVotesB: 620,
+  },
+  {
+    id: 'classic-06',
+    category: 'classic',
+    optionA: {
+      en: 'Be able to pause time for 10 minutes once a day',
+      ru: 'Уметь останавливать время на 10 минут раз в день',
+    },
+    optionB: {
+      en: 'Rewind time by 5 minutes once a day',
+      ru: 'Уметь отматывать время на 5 минут назад раз в день',
+    },
+    seedVotesA: 910,
+    seedVotesB: 1580,
+  },
+  {
+    id: 'classic-07',
+    category: 'classic',
+    optionA: {
+      en: 'Give up music completely for five years',
+      ru: 'Отказаться от музыки на пять лет',
+    },
+    optionB: {
+      en: 'Give up movies and TV shows for five years',
+      ru: 'Отказаться от фильмов и сериалов на пять лет',
+    },
+    seedVotesA: 490,
+    seedVotesB: 1620,
+  },
+  {
+    id: 'classic-08',
+    category: 'classic',
+    optionA: {
+      en: 'Find $50 in your pocket every Monday morning',
+      ru: 'Находить по 50 долларов в кармане каждый понедельник утром',
+    },
+    optionB: {
+      en: 'Win a guaranteed $10,000 once a year, random day',
+      ru: 'Получать 10 000 долларов раз в год в случайный день',
+    },
+    seedVotesA: 640,
+    seedVotesB: 1510,
+  },
+  {
+    id: 'classic-09',
+    category: 'classic',
+    optionA: {
+      en: 'Work 4 days a week for 10 hours a day',
+      ru: 'Работать 4 дня в неделю по 10 часов',
+    },
+    optionB: {
+      en: 'Work 5 days a week for 7 hours a day',
+      ru: 'Работать 5 дней в неделю по 7 часов',
+    },
+    seedVotesA: 1380,
+    seedVotesB: 790,
+  },
+  {
+    id: 'classic-10',
+    category: 'classic',
+    optionA: {
+      en: 'Never have to clean your home again',
+      ru: 'Больше никогда не убираться дома',
+    },
+    optionB: {
+      en: 'Never have to do laundry or iron clothes again',
+      ru: 'Больше никогда не стирать и не гладить одежду',
+    },
+    seedVotesA: 1680,
+    seedVotesB: 480,
+  },
+  {
+    id: 'classic-11',
+    category: 'classic',
+    optionA: {
+      en: 'Always be 15 minutes early to everything',
+      ru: 'Всегда приходить на 15 минут раньше',
+    },
+    optionB: {
+      en: 'Always be 15 minutes late to everything',
+      ru: 'Всегда опаздывать на 15 минут',
+    },
+    seedVotesA: 1710,
+    seedVotesB: 390,
+  },
+  {
+    id: 'classic-12',
+    category: 'classic',
+    optionA: {
+      en: 'Spend an entire year without your smartphone',
+      ru: 'Провести целый год без смартфона',
+    },
+    optionB: {
+      en: 'Spend an entire year without drinking coffee or tea',
+      ru: 'Провести целый год без кофе и чая',
+    },
+    seedVotesA: 560,
+    seedVotesB: 1490,
+  },
+  {
+    id: 'classic-13',
+    category: 'classic',
+    optionA: {
+      en: 'Live in a city where it rains gently every evening',
+      ru: 'Жить в городе, где каждый вечер идёт тёплый дождь',
+    },
+    optionB: {
+      en: 'Live in a city with bright sun 365 days a year',
+      ru: 'Жить в городе, где светит солнце 365 дней в году',
+    },
+    seedVotesA: 970,
+    seedVotesB: 1240,
+  },
+  {
+    id: 'classic-14',
+    category: 'classic',
+    optionA: {
+      en: 'Master any musical instrument within a week',
+      ru: 'Научиться виртуозно играть на любом инструменте за неделю',
+    },
+    optionB: {
+      en: 'Cook like a Michelin-star chef effortlessly',
+      ru: 'Готовить без усилий как шеф-повар со звездой Мишлен',
+    },
+    seedVotesA: 940,
+    seedVotesB: 1180,
+  },
+  {
+    id: 'classic-15',
+    category: 'classic',
+    optionA: {
+      en: 'Have every photo you take turn out magazine-worthy',
+      ru: 'Чтобы каждая ваша фотография получалась как для обложки',
+    },
+    optionB: {
+      en: 'Always have perfect lighting whenever you are on camera',
+      ru: 'Чтобы на любом видео и фото на вас всегда падал идеальный свет',
+    },
+    seedVotesA: 1320,
+    seedVotesB: 530,
+  },
+  {
+    id: 'classic-16',
+    category: 'classic',
+    optionA: {
+      en: 'Live without air conditioning in summer',
+      ru: 'Жить летом без кондиционера',
+    },
+    optionB: {
+      en: 'Live without central heating in winter',
+      ru: 'Жить зимой без центрального отопления',
+    },
+    seedVotesA: 1520,
+    seedVotesB: 540,
+  },
+  {
+    id: 'classic-17',
+    category: 'classic',
+    optionA: {
+      en: 'Always know when someone is lying to you',
+      ru: 'Всегда точно чувствовать, когда человек вам врёт',
+    },
+    optionB: {
+      en: 'Always get away with any white lie you tell',
+      ru: 'Чтобы любая ваша безобидная ложь всегда сходила с рук',
+    },
+    seedVotesA: 1470,
+    seedVotesB: 660,
+  },
+  {
+    id: 'classic-18',
+    category: 'classic',
+    optionA: {
+      en: 'Explore 100 new countries with a modest budget',
+      ru: 'Посетить 100 новых стран с очень скромным бюджетом',
+    },
+    optionB: {
+      en: 'Visit 10 dream destinations in total five-star luxury',
+      ru: 'Побывать в 10 странах мечты в абсолютной роскоши',
+    },
+    seedVotesA: 1090,
+    seedVotesB: 1030,
+  },
+];

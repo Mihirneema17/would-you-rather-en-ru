@@ -1,0 +1,50 @@
+export type LanguageCode = 'en' | 'ru';
+
+export interface BilingualText {
+  en: string;
+  ru: string;
+}
+
+export type CategoryId = 'classic' | 'deep' | 'absurd' | 'couples' | 'spicy';
+
+export interface CategoryMeta {
+  id: CategoryId;
+  emoji: string;
+  label: BilingualText;
+  description: BilingualText;
+  accentClass: string;
+  pillActiveClass: string;
+  isAdult?: boolean;
+}
+
+export interface Question {
+  id: string;
+  category: CategoryId;
+  prompt?: BilingualText;
+  optionA: BilingualText;
+  optionB: BilingualText;
+  seedVotesA: number;
+  seedVotesB: number;
+}
+
+export type VoteChoice = 'A' | 'B';
+
+export type VoteVerdict = 'majority' | 'split' | 'minority';
+
+export interface PercentageResult {
+  percentA: number;
+  percentB: number;
+  totalVotes: number;
+  pickedPercent: number;
+  verdict: VoteVerdict;
+}
+
+export interface UserState {
+  version: number;
+  topLanguage: LanguageCode;
+  selectedCategories: CategoryId[];
+  spicyUnlocked: boolean;
+  votes: Record<string, VoteChoice>;
+  favorites: string[];
+  installBannerDismissedAt: number | null;
+}
