@@ -28,7 +28,7 @@ export function BilingualBlock({
 
   return (
     <div className={className}>
-      <p lang={primaryLang} className={primaryClassName}>
+      <p lang={primaryLang} className={`break-words ${primaryClassName}`}>
         {showLangTags && (
           <span className="mr-1.5 inline-block rounded bg-slate-900/8 px-1.5 py-0.5 align-middle text-[10px] font-bold uppercase tracking-wider text-slate-700 dark:bg-white/10 dark:text-slate-200">
             {primaryLang}
@@ -36,7 +36,7 @@ export function BilingualBlock({
         )}
         <span>{primary}</span>
       </p>
-      <p lang={secondaryLang} className={`mt-1.5 ${secondaryClassName}`}>
+      <p lang={secondaryLang} className={`mt-1.5 break-words ${secondaryClassName}`}>
         {showLangTags && (
           <span className="mr-1.5 inline-block rounded bg-slate-900/5 px-1.5 py-0.5 align-middle text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:bg-white/5 dark:text-slate-400">
             {secondaryLang}

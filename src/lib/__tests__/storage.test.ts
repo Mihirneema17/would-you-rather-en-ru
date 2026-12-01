@@ -49,6 +49,7 @@ describe('storage persistence and sanitization', () => {
     expect(tooSmall.fontScale).toBe(FONT_SCALE_STEPS[0]);
 
     const tooBig = sanitizeState({ fontScale: 3.5 });
+    expect(tooBig.fontScale).toBe(2.0);
     expect(tooBig.fontScale).toBe(
       FONT_SCALE_STEPS[FONT_SCALE_STEPS.length - 1]
     );

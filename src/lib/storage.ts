@@ -10,7 +10,9 @@ import type {
 export const STORAGE_KEY = 'wyr_en_ru_state_v1';
 export const STATE_VERSION = 1;
 
-export const FONT_SCALE_STEPS = [0.85, 0.95, 1.0, 1.1, 1.2, 1.3, 1.4] as const;
+export const FONT_SCALE_STEPS = [
+  0.85, 0.95, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0,
+] as const;
 export const DEFAULT_FONT_SCALE = 1.0;
 
 const VALID_CATEGORIES = new Set<CategoryId>([

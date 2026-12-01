@@ -198,7 +198,7 @@ export function QuestionCard({
           dragElastic={0.18}
           dragSnapToOrigin
           onDragEnd={handleDragEnd}
-          className="relative grid min-h-0 flex-1 grid-cols-1 grid-rows-2 gap-3.5 sm:gap-4 lg:gap-5"
+          className="relative grid min-h-0 flex-1 grid-cols-1 auto-rows-fr gap-3.5 sm:gap-4 lg:gap-5"
         >
           {OPTION_CONFIGS.map((config) => {
             const optionText =
@@ -277,7 +277,7 @@ export function QuestionCard({
                       <AnimatedPercent
                         value={percent}
                         testId={`percent-${config.choice}`}
-                        className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight tabular-nums text-slate-900 dark:text-white"
+                        className="text-[clamp(1.75rem,4.5vw,3.5rem)] leading-none font-black tracking-tight tabular-nums text-slate-900 dark:text-white"
                       />
                       {isPicked && (
                         <span className="inline-flex items-center gap-1 rounded-full bg-slate-900/10 px-2.5 py-0.5 text-[11px] sm:text-xs font-bold text-slate-900 backdrop-blur-sm dark:bg-white/18 dark:text-white">

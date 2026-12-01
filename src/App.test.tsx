@@ -102,26 +102,30 @@ describe('App end-to-end Home -> Category -> Play flow', () => {
     expect(document.documentElement.classList.contains('dark')).toBe(false);
     expect(document.documentElement.dataset.theme).toBe('light');
 
-    // Adjust font size via TopBar Aa popover
+    // Adjust font size via TopBar Aa popover all the way to 200%
     await user.click(screen.getByTestId('font-size-trigger'));
     expect(screen.getByTestId('topbar-font-value')).toHaveTextContent('100%');
-    await user.click(screen.getByTestId('topbar-font-increase'));
-    expect(screen.getByTestId('topbar-font-value')).toHaveTextContent('110%');
+    for (let i = 0; i < 10; i++) {
+      await user.click(screen.getByTestId('topbar-font-increase'));
+    }
+    expect(screen.getByTestId('topbar-font-value')).toHaveTextContent('200%');
+    expect(screen.getByTestId('topbar-font-increase')).toBeDisabled();
     expect(
       document.documentElement.style.getPropertyValue('--font-scale')
-    ).toBe('1.1');
+    ).toBe('2');
 
     // Open StatsDrawer -> synced theme & font scale controls
     await user.click(screen.getByTestId('open-stats-button'));
-    expect(screen.getByTestId('drawer-font-value')).toHaveTextContent('110%');
+    expect(screen.getByTestId('drawer-font-value')).toHaveTextContent('200%');
+    expect(screen.getByTestId('drawer-font-increase')).toBeDisabled();
 
-    // Step down twice (110% -> 100% -> 95%)
+    // Step down twice (200% -> 190% -> 180%)
     await user.click(screen.getByTestId('drawer-font-decrease'));
     await user.click(screen.getByTestId('drawer-font-decrease'));
-    expect(screen.getByTestId('drawer-font-value')).toHaveTextContent('95%');
+    expect(screen.getByTestId('drawer-font-value')).toHaveTextContent('180%');
     expect(
       document.documentElement.style.getPropertyValue('--font-scale')
-    ).toBe('0.95');
+    ).toBe('1.8');
 
     // Reset font scale and restore Dark mode from drawer
     await user.click(screen.getByTestId('drawer-font-reset'));
