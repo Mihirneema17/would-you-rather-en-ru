@@ -19,8 +19,8 @@ export function InstallBanner({
   if (!visible) return null;
 
   return (
-    <div className="px-safe pt-2">
-      <div className="mx-auto flex max-w-lg items-center justify-between gap-2.5 rounded-2xl border border-sky-400/25 bg-sky-500/10 px-3 py-2.5">
+    <div className="px-safe pt-2.5 lg:px-10">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2.5 rounded-2xl border border-sky-400/25 bg-sky-500/10 px-4 py-2.5">
         <div className="flex min-w-0 flex-1 items-center gap-2.5">
           <Smartphone className="h-4 w-4 shrink-0 text-sky-300" />
           <BilingualBlock
@@ -36,7 +36,7 @@ export function InstallBanner({
           <button
             type="button"
             onClick={onOpenGuide}
-            className="rounded-xl bg-sky-400 px-2.5 py-1.5 text-xs font-bold text-slate-950 transition active:scale-95"
+            className="rounded-xl bg-sky-400 px-3 py-1.5 text-xs font-bold text-slate-950 transition active:scale-95"
           >
             {topLanguage === 'ru'
               ? UI_COPY.install.bannerCta.ru

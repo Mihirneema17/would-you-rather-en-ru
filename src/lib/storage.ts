@@ -20,6 +20,7 @@ export function createDefaultState(): UserState {
     topLanguage: 'en',
     selectedCategories: [...DEFAULT_PUBLIC_CATEGORIES],
     spicyUnlocked: false,
+    soundEnabled: true,
     votes: {},
     favorites: [],
     installBannerDismissedAt: null,
@@ -85,6 +86,8 @@ export function sanitizeState(raw: unknown): UserState {
       spicyUnlocked
     ),
     spicyUnlocked,
+    soundEnabled:
+      typeof record.soundEnabled === 'boolean' ? record.soundEnabled : true,
     votes: sanitizeVotes(record.votes),
     favorites: sanitizeFavorites(record.favorites),
     installBannerDismissedAt:

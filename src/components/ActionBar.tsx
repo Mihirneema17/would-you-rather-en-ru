@@ -1,4 +1,5 @@
 import { ArrowRight, SkipForward } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
 import { formatDualLabel, UI_COPY } from '../data/uiCopy';
 import type { LanguageCode } from '../types/game';
 
@@ -25,42 +26,59 @@ export function ActionBar({
     totalCount > 0 ? Math.min(100, Math.round((answeredCount / totalCount) * 100)) : 0;
 
   return (
-    <footer className="pb-safe px-safe sticky bottom-0 z-20 border-t border-white/5 bg-[#0B0C10]/90 pt-2.5 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-lg flex-col gap-2.5">
-        <div className="flex items-center gap-3">
-          <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-white/10">
-            <div
-              className="h-full rounded-full bg-gradient-to-r from-rose-500 to-sky-400 transition-all duration-300"
-              style={{ width: `${progressPct}%` }}
+    <footer className="pb-safe px-safe sticky bottom-0 z-20 border-t border-white/6 bg-[#08090D]/90 pt-3 backdrop-blur-xl lg:px-10">
+      <div className="mx-auto flex max-w-7xl flex-col gap-2.5 sm:flex-row sm:items-center sm:gap-6">
+        <div className="flex flex-1 items-center gap-3">
+          <div className="h-2 flex-1 overflow-hidden rounded-full bg-white/10">
+            <motion.div
+              className="h-full w-full rounded-full bg-gradient-to-r from-rose-500 to-sky-400"
+              initial={false}
+              animate={{ scaleX: progressPct / 100 }}
+              style={{ transformOrigin: 'left center' }}
+              transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             />
           </div>
-          <span className="text-[11px] font-semibold tabular-nums text-slate-400">
+          <span className="text-xs font-bold tabular-nums text-slate-300">
             {answeredCount} / {totalCount}
           </span>
         </div>
 
         {hasCurrentQuestion && (
-          <div className="flex items-center gap-2.5">
-            {!hasAnsweredCurrent ? (
-              <button
-                type="button"
-                onClick={onSkip}
-                className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-2xl border border-white/12 bg-white/5 px-4 py-3 text-sm font-semibold text-slate-200 transition active:scale-[0.98] hover:bg-white/10"
-              >
-                <SkipForward className="h-4 w-4 text-slate-400" />
-                <span>{formatDualLabel(UI_COPY.skip, topLanguage)}</span>
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={onNext}
-                data-testid="next-button"
-                className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-rose-500 via-fuchsia-500 to-sky-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-rose-500/20 transition active:scale-[0.98] hover:brightness-110"
-              >
-                <span>{formatDualLabel(UI_COPY.next, topLanguage)}</span>
-                <ArrowRight className="h-4 w-4" />
-              </button>
-            )}
+          <div className="sm:w-72 lg:w-80">
+            <AnimatePresence mode="wait" initial={false}>
+              {!hasAnsweredCurrent ? (
+                <motion.button
+                  key="skip-btn"
+                  type="button"
+                  onClick={onSkip}
+                  initial={{ opacity: 0, y: 6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -6 }}
+                  whileTap={{ scale: 0.97 }}
+                  transition={{ duration: 0.16 }}
+                  className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl border border-white/12 bg-white/6 px-4 py-3 text-sm font-semibold text-slate-200 transition hover:bg-white/12"
+                >
+                  <SkipForward className="h-4 w-4 text-slate-400" />
+                  <span>{formatDualLabel(UI_COPY.skip, topLanguage)}</span>
+                </motion.button>
+              ) : (
+                <motion.button
+                  key="next-btn"
+                  type="button"
+                  onClick={onNext}
+                  data-testid="next-button"
+                  initial={{ opacity: 0, scale: 0.95, y: 6 }}
+                  animate={{ opacity: 1, scale: 1, y: 0 }}
+                  exit={{ opacity: 0, scale: 0.95, y: -6 }}
+                  whileTap={{ scale: 0.97 }}
+                  transition={{ type: 'spring', stiffness: 360, damping: 24 }}
+                  className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-rose-500 via-fuchsia-500 to-sky-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-rose-500/25 transition hover:brightness-110"
+                >
+                  <span>{formatDualLabel(UI_COPY.next, topLanguage)}</span>
+                  <ArrowRight className="h-4 w-4" />
+                </motion.button>
+              )}
+            </AnimatePresence>
           </div>
         )}
       </div>

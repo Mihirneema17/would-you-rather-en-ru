@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
 import type { Question } from '../../types/game';
@@ -53,7 +53,7 @@ describe('QuestionCard', () => {
     expect(onVote).toHaveBeenCalledWith('A');
   });
 
-  it('displays post-answer percentages summing to 100% and respects Russian top order', () => {
+  it('displays post-answer percentages summing to 100% and respects Russian top order', async () => {
     render(
       <QuestionCard
         question={SAMPLE_QUESTION}
@@ -72,8 +72,13 @@ describe('QuestionCard', () => {
       />
     );
 
-    expect(screen.getByTestId('percent-A')).toHaveTextContent('60%');
-    expect(screen.getByTestId('percent-B')).toHaveTextContent('40%');
+    await waitFor(
+      () => {
+        expect(screen.getByTestId('percent-A')).toHaveTextContent('60%');
+        expect(screen.getByTestId('percent-B')).toHaveTextContent('40%');
+      },
+      { timeout: 1500 }
+    );
     expect(screen.getByTestId('vote-summary')).toHaveTextContent('1,001');
     expect(screen.getByText('Ваш выбор')).toBeInTheDocument();
   });

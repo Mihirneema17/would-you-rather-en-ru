@@ -4,12 +4,14 @@ import { ALL_QUESTIONS, QUESTIONS_BY_ID } from '../data/questions';
 import { buildUnansweredQueue, getEligibleQuestions } from '../lib/deck';
 import { isStandaloneMode } from '../lib/iosInstall';
 import { computeVoteStats } from '../lib/percentages';
+import { playNextSound, playTapSound, playVoteSound } from '../lib/sound';
 import {
   loadUserState,
   requestPersistentStorage,
   saveUserState,
 } from '../lib/storage';
 import type {
+  AppScreen,
   CategoryId,
   PercentageResult,
   Question,
@@ -33,6 +35,7 @@ export interface AggregateSummary {
 
 interface GameSessionState {
   user: UserState;
+  screen: AppScreen;
   queue: string[];
   activeId: string | null;
 }
@@ -66,14 +69,19 @@ function createQueueSnapshot(
 function createInitialSession(): GameSessionState {
   const user = loadUserState();
   const snapshot = createQueueSnapshot(user);
-  return { user, ...snapshot };
+  return {
+    user,
+    screen: 'home',
+    ...snapshot,
+  };
 }
 
 export function useGameState() {
   const [session, setSession] = useState<GameSessionState>(createInitialSession);
   const [spicyModalOpen, setSpicyModalOpen] = useState(false);
+  const [pendingSpicyLaunch, setPendingSpicyLaunch] = useState(false);
 
-  const { user, activeId } = session;
+  const { user, screen, activeId } = session;
 
   useEffect(() => {
     saveUserState(user);
@@ -109,6 +117,7 @@ export function useGameState() {
   }, [currentQuestion, currentVote]);
 
   const toggleTopLanguage = useCallback(() => {
+    playTapSound(user.soundEnabled);
     setSession((prev) => ({
       ...prev,
       user: {
@@ -116,23 +125,100 @@ export function useGameState() {
         topLanguage: prev.user.topLanguage === 'en' ? 'ru' : 'en',
       },
     }));
-  }, []);
+  }, [user.soundEnabled]);
 
-  const answerQuestion = useCallback((choice: VoteChoice) => {
+  const toggleSound = useCallback(() => {
     setSession((prev) => {
-      const id = prev.activeId;
-      if (!id || prev.user.votes[id]) return prev;
+      const nextEnabled = !prev.user.soundEnabled;
+      if (nextEnabled) {
+        playTapSound(true);
+      }
       return {
         ...prev,
         user: {
           ...prev.user,
-          votes: { ...prev.user.votes, [id]: choice },
+          soundEnabled: nextEnabled,
         },
       };
     });
   }, []);
 
+  const startCategory = useCallback(
+    (categoryId: CategoryId) => {
+      if (categoryId === 'spicy' && !user.spicyUnlocked) {
+        playTapSound(user.soundEnabled);
+        setPendingSpicyLaunch(true);
+        setSpicyModalOpen(true);
+        return;
+      }
+
+      playNextSound(user.soundEnabled);
+      setSession((prev) => {
+        const nextUser: UserState = {
+          ...prev.user,
+          selectedCategories: [categoryId],
+        };
+        return {
+          user: nextUser,
+          screen: 'play',
+          ...createQueueSnapshot(nextUser),
+        };
+      });
+    },
+    [user.soundEnabled, user.spicyUnlocked]
+  );
+
+  const startMixAll = useCallback(() => {
+    playNextSound(user.soundEnabled);
+    setSession((prev) => {
+      const allUnlocked: CategoryId[] = prev.user.spicyUnlocked
+        ? [...DEFAULT_PUBLIC_CATEGORIES, 'spicy']
+        : [...DEFAULT_PUBLIC_CATEGORIES];
+      const nextUser: UserState = {
+        ...prev.user,
+        selectedCategories: allUnlocked,
+      };
+      return {
+        user: nextUser,
+        screen: 'play',
+        ...createQueueSnapshot(nextUser),
+      };
+    });
+  }, [user.soundEnabled]);
+
+  const goHome = useCallback(() => {
+    playTapSound(user.soundEnabled);
+    setSession((prev) => ({
+      ...prev,
+      screen: 'home',
+    }));
+  }, [user.soundEnabled]);
+
+  const answerQuestion = useCallback(
+    (choice: VoteChoice) => {
+      if (!activeId || user.votes[activeId]) return;
+      const question = QUESTIONS_BY_ID[activeId];
+      if (question) {
+        const previewStats = computeVoteStats(question, choice);
+        playVoteSound(user.soundEnabled, previewStats.pickedPercent >= 50);
+      }
+      setSession((prev) => {
+        const id = prev.activeId;
+        if (!id || prev.user.votes[id]) return prev;
+        return {
+          ...prev,
+          user: {
+            ...prev.user,
+            votes: { ...prev.user.votes, [id]: choice },
+          },
+        };
+      });
+    },
+    [activeId, user.soundEnabled, user.votes]
+  );
+
   const nextQuestion = useCallback(() => {
+    playNextSound(user.soundEnabled);
     setSession((prev) => {
       if (!prev.activeId) return prev;
       const remaining = prev.queue
@@ -144,9 +230,10 @@ export function useGameState() {
         activeId: remaining[0] ?? null,
       };
     });
-  }, []);
+  }, [user.soundEnabled]);
 
   const skipQuestion = useCallback(() => {
+    playTapSound(user.soundEnabled);
     setSession((prev) => {
       if (!prev.activeId || prev.queue.length <= 1) return prev;
       const rotated = [...prev.queue.slice(1), prev.activeId];
@@ -156,79 +243,21 @@ export function useGameState() {
         activeId: rotated[0] ?? null,
       };
     });
-  }, []);
-
-  const toggleCategory = useCallback((categoryId: CategoryId) => {
-    if (categoryId === 'spicy') {
-      setSession((prev) => {
-        if (!prev.user.spicyUnlocked) {
-          return prev;
-        }
-        const exists = prev.user.selectedCategories.includes('spicy');
-        if (exists && prev.user.selectedCategories.length === 1) {
-          return prev;
-        }
-        const nextCategories: CategoryId[] = exists
-          ? prev.user.selectedCategories.filter((id) => id !== 'spicy')
-          : [...prev.user.selectedCategories, 'spicy'];
-        const nextUser: UserState = {
-          ...prev.user,
-          selectedCategories: nextCategories,
-        };
-        return {
-          user: nextUser,
-          ...createQueueSnapshot(nextUser, prev.activeId),
-        };
-      });
-      if (!user.spicyUnlocked) {
-        setSpicyModalOpen(true);
-      }
-      return;
-    }
-
-    setSession((prev) => {
-      const exists = prev.user.selectedCategories.includes(categoryId);
-      if (exists && prev.user.selectedCategories.length === 1) {
-        return prev;
-      }
-      const nextCategories = exists
-        ? prev.user.selectedCategories.filter((id) => id !== categoryId)
-        : [...prev.user.selectedCategories, categoryId];
-      const nextUser: UserState = {
-        ...prev.user,
-        selectedCategories: nextCategories,
-      };
-      return {
-        user: nextUser,
-        ...createQueueSnapshot(nextUser, prev.activeId),
-      };
-    });
-  }, [user.spicyUnlocked]);
-
-  const selectAllAvailableCategories = useCallback(() => {
-    setSession((prev) => {
-      const nextCategories: CategoryId[] = prev.user.spicyUnlocked
-        ? [...DEFAULT_PUBLIC_CATEGORIES, 'spicy']
-        : [...DEFAULT_PUBLIC_CATEGORIES];
-      const nextUser: UserState = {
-        ...prev.user,
-        selectedCategories: nextCategories,
-      };
-      return {
-        user: nextUser,
-        ...createQueueSnapshot(nextUser, prev.activeId),
-      };
-    });
-  }, []);
+  }, [user.soundEnabled]);
 
   const unlockSpicy = useCallback(() => {
+    const shouldLaunchSpicy = pendingSpicyLaunch;
+    setPendingSpicyLaunch(false);
     setSpicyModalOpen(false);
+    playVoteSound(user.soundEnabled, true);
+
     setSession((prev) => {
-      const nextCategories: CategoryId[] = prev.user.selectedCategories.includes(
-        'spicy'
-      )
-        ? prev.user.selectedCategories
-        : [...prev.user.selectedCategories, 'spicy'];
+      const nextCategories: CategoryId[] = shouldLaunchSpicy
+        ? ['spicy']
+        : prev.user.selectedCategories.includes('spicy')
+          ? prev.user.selectedCategories
+          : [...prev.user.selectedCategories, 'spicy'];
+
       const nextUser: UserState = {
         ...prev.user,
         spicyUnlocked: true,
@@ -236,12 +265,22 @@ export function useGameState() {
       };
       return {
         user: nextUser,
-        ...createQueueSnapshot(nextUser, prev.activeId),
+        screen: shouldLaunchSpicy ? 'play' : prev.screen,
+        ...createQueueSnapshot(
+          nextUser,
+          shouldLaunchSpicy ? null : prev.activeId
+        ),
       };
     });
+  }, [pendingSpicyLaunch, user.soundEnabled]);
+
+  const cancelSpicyModal = useCallback(() => {
+    setPendingSpicyLaunch(false);
+    setSpicyModalOpen(false);
   }, []);
 
   const lockSpicy = useCallback(() => {
+    playTapSound(user.soundEnabled);
     setSession((prev) => {
       const filtered = prev.user.selectedCategories.filter(
         (id) => id !== 'spicy'
@@ -258,53 +297,68 @@ export function useGameState() {
       };
       return {
         user: nextUser,
+        screen:
+          prev.screen === 'play' && current?.category === 'spicy'
+            ? 'home'
+            : prev.screen,
         ...createQueueSnapshot(nextUser, preserveId),
       };
     });
-  }, []);
+  }, [user.soundEnabled]);
 
-  const toggleFavorite = useCallback((questionId: string) => {
-    setSession((prev) => {
-      const exists = prev.user.favorites.includes(questionId);
-      return {
-        ...prev,
-        user: {
+  const toggleFavorite = useCallback(
+    (questionId: string) => {
+      playTapSound(user.soundEnabled);
+      setSession((prev) => {
+        const exists = prev.user.favorites.includes(questionId);
+        return {
+          ...prev,
+          user: {
+            ...prev.user,
+            favorites: exists
+              ? prev.user.favorites.filter((id) => id !== questionId)
+              : [questionId, ...prev.user.favorites],
+          },
+        };
+      });
+    },
+    [user.soundEnabled]
+  );
+
+  const openQuestionById = useCallback(
+    (questionId: string) => {
+      const target = QUESTIONS_BY_ID[questionId];
+      if (!target) return;
+
+      if (target.category === 'spicy' && !user.spicyUnlocked) {
+        setPendingSpicyLaunch(false);
+        setSpicyModalOpen(true);
+        return;
+      }
+
+      playNextSound(user.soundEnabled);
+      setSession((prev) => {
+        const nextCategories = prev.user.selectedCategories.includes(
+          target.category
+        )
+          ? prev.user.selectedCategories
+          : [...prev.user.selectedCategories, target.category];
+        const nextUser: UserState = {
           ...prev.user,
-          favorites: exists
-            ? prev.user.favorites.filter((id) => id !== questionId)
-            : [questionId, ...prev.user.favorites],
-        },
-      };
-    });
-  }, []);
-
-  const openQuestionById = useCallback((questionId: string) => {
-    const target = QUESTIONS_BY_ID[questionId];
-    if (!target) return;
-
-    if (target.category === 'spicy' && !user.spicyUnlocked) {
-      setSpicyModalOpen(true);
-      return;
-    }
-
-    setSession((prev) => {
-      const nextCategories = prev.user.selectedCategories.includes(
-        target.category
-      )
-        ? prev.user.selectedCategories
-        : [...prev.user.selectedCategories, target.category];
-      const nextUser: UserState = {
-        ...prev.user,
-        selectedCategories: nextCategories,
-      };
-      return {
-        user: nextUser,
-        ...createQueueSnapshot(nextUser, questionId),
-      };
-    });
-  }, [user.spicyUnlocked]);
+          selectedCategories: nextCategories,
+        };
+        return {
+          user: nextUser,
+          screen: 'play',
+          ...createQueueSnapshot(nextUser, questionId),
+        };
+      });
+    },
+    [user.soundEnabled, user.spicyUnlocked]
+  );
 
   const resetActiveDeckVotes = useCallback(() => {
+    playNextSound(user.soundEnabled);
     setSession((prev) => {
       const eligibleIds = new Set(
         getEligibleQuestions(
@@ -321,21 +375,24 @@ export function useGameState() {
       }
       const nextUser: UserState = { ...prev.user, votes: nextVotes };
       return {
+        ...prev,
         user: nextUser,
         ...createQueueSnapshot(nextUser),
       };
     });
-  }, []);
+  }, [user.soundEnabled]);
 
   const resetAllVotes = useCallback(() => {
+    playTapSound(user.soundEnabled);
     setSession((prev) => {
       const nextUser: UserState = { ...prev.user, votes: {} };
       return {
+        ...prev,
         user: nextUser,
         ...createQueueSnapshot(nextUser),
       };
     });
-  }, []);
+  }, [user.soundEnabled]);
 
   const dismissInstallBanner = useCallback(() => {
     setSession((prev) => ({
@@ -401,6 +458,7 @@ export function useGameState() {
 
   return {
     state: user,
+    screen,
     currentQuestion,
     currentVote,
     currentStats,
@@ -408,12 +466,15 @@ export function useGameState() {
     aggregateSummary,
     spicyModalOpen,
     setSpicyModalOpen,
+    cancelSpicyModal,
+    startCategory,
+    startMixAll,
+    goHome,
     toggleTopLanguage,
+    toggleSound,
     answerQuestion,
     nextQuestion,
     skipQuestion,
-    toggleCategory,
-    selectAllAvailableCategories,
     unlockSpicy,
     lockSpicy,
     toggleFavorite,

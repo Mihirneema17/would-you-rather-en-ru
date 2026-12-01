@@ -41,6 +41,44 @@ export const UI_COPY = {
     en: 'Would you rather…',
     ru: 'Что ты выберешь?',
   },
+  home: {
+    heroTitle: {
+      en: 'Choose a Category',
+      ru: 'Выберите категорию',
+    },
+    heroSubtitle: {
+      en: 'Tap any deck to dive into bilingual EN / RU dilemmas',
+      ru: 'Нажмите на любую колоду, чтобы начать игру на двух языках',
+    },
+    mixTitle: {
+      en: 'Mix All Decks',
+      ru: 'Микс всех тем',
+    },
+    mixDescription: {
+      en: 'Shuffled party deck across all unlocked categories',
+      ru: 'Случайные вопросы изо всех открытых категорий',
+    },
+    playCta: {
+      en: 'Play',
+      ru: 'Играть',
+    },
+    completedBadge: {
+      en: 'Completed',
+      ru: 'Пройдено',
+    },
+    backToCategories: {
+      en: 'Categories',
+      ru: 'Категории',
+    },
+    swipeHint: {
+      en: 'Swipe left or tap below',
+      ru: 'Свайп влево или кнопка ниже',
+    },
+    cardsWord: {
+      en: 'cards',
+      ru: 'карт',
+    },
+  },
   allCategories: {
     en: 'All',
     ru: 'Все',
@@ -99,12 +137,16 @@ export const UI_COPY = {
       ru: 'Все вопросы пройдены!',
     },
     body: {
-      en: 'You answered every dilemma in the active categories. Switch categories above or replay this deck.',
-      ru: 'Вы ответили на все дилеммы в выбранных категориях. Выберите другие категории или начните заново.',
+      en: 'You answered every dilemma in this category. Return to Categories to pick another deck or replay this one.',
+      ru: 'Вы ответили на все вопросы в этой категории. Выберите другую колоду или пройдите эту заново.',
     },
     replay: {
       en: 'Reset & Replay',
       ru: 'Сбросить и играть снова',
+    },
+    backHome: {
+      en: 'All Categories',
+      ru: 'Все категории',
     },
   },
   statsDrawer: {
@@ -132,6 +174,10 @@ export const UI_COPY = {
       en: 'Spicy 18+ Category',
       ru: 'Категория «Острое 18+»',
     },
+    soundToggle: {
+      en: 'Sound Effects',
+      ru: 'Звуковые эффекты',
+    },
     resetVotes: {
       en: 'Reset all votes',
       ru: 'Сбросить все ответы',
@@ -147,15 +193,15 @@ export const UI_COPY = {
   },
   install: {
     bannerText: {
-      en: 'Install on iPhone for full-screen offline play',
-      ru: 'Установите на iPhone для игры офлайн на весь экран',
+      en: 'Install on iPad / iPhone for full-screen offline play',
+      ru: 'Установите на iPad / iPhone для игры офлайн на весь экран',
     },
     bannerCta: {
       en: 'How to install',
       ru: 'Как установить',
     },
     sheetTitle: {
-      en: 'Add to iPhone Home Screen',
+      en: 'Add to Home Screen',
       ru: 'Добавить на экран «Домой»',
     },
     sheetSubtitle: {
@@ -163,7 +209,7 @@ export const UI_COPY = {
       ru: 'Играйте офлайн на весь экран без панели Safari с сохранением прогресса.',
     },
     step1: {
-      en: '1. Tap the Share button in Safari’s bottom or top toolbar.',
+      en: '1. Tap the Share button in Safari’s toolbar.',
       ru: '1. Нажмите кнопку «Поделиться» на панели Safari.',
     },
     step2: {

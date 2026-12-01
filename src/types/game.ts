@@ -1,5 +1,7 @@
 export type LanguageCode = 'en' | 'ru';
 
+export type AppScreen = 'home' | 'play';
+
 export interface BilingualText {
   en: string;
   ru: string;
@@ -14,6 +16,9 @@ export interface CategoryMeta {
   description: BilingualText;
   accentClass: string;
   pillActiveClass: string;
+  cardGradientClass: string;
+  cardGlowClass: string;
+  progressBarClass: string;
   isAdult?: boolean;
 }
 
@@ -44,6 +49,7 @@ export interface UserState {
   topLanguage: LanguageCode;
   selectedCategories: CategoryId[];
   spicyUnlocked: boolean;
+  soundEnabled: boolean;
   votes: Record<string, VoteChoice>;
   favorites: string[];
   installBannerDismissedAt: number | null;

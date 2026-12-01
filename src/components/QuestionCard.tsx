@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Check, Heart, Share2 } from 'lucide-react';
+import { AnimatePresence, motion, type PanInfo } from 'motion/react';
 import { CATEGORY_MAP } from '../data/categories';
 import { formatDualLabel, UI_COPY } from '../data/uiCopy';
 import { formatVoteCount } from '../lib/percentages';
@@ -9,6 +10,7 @@ import type {
   Question,
   VoteChoice,
 } from '../types/game';
+import { AnimatedPercent } from './AnimatedPercent';
 import { BilingualBlock } from './BilingualBlock';
 
 interface QuestionCardProps {
@@ -19,11 +21,13 @@ interface QuestionCardProps {
   isFavorite: boolean;
   onVote: (choice: VoteChoice) => void;
   onToggleFavorite: (questionId: string) => void;
+  onSwipeAdvance?: () => void;
 }
 
 interface OptionVisualConfig {
   choice: VoteChoice;
   badgeLabel: string;
+  surfaceClass: string;
   barClass: string;
   selectedBorderClass: string;
   idleHoverClass: string;
@@ -34,20 +38,24 @@ const OPTION_CONFIGS: OptionVisualConfig[] = [
   {
     choice: 'A',
     badgeLabel: 'A',
-    barClass: 'bg-gradient-to-r from-rose-500/35 to-pink-500/20',
+    surfaceClass: 'arena-card-a',
+    barClass:
+      'bg-gradient-to-r from-rose-500/40 via-pink-500/30 to-rose-400/15',
     selectedBorderClass:
-      'border-rose-400/80 shadow-[0_0_24px_rgba(255,77,109,0.22)]',
-    idleHoverClass: 'hover:border-rose-400/45 hover:bg-rose-500/[0.07]',
-    badgeBgClass: 'bg-rose-500/20 text-rose-200 border-rose-400/40',
+      'border-rose-400/85 ring-1 ring-rose-400/40 shadow-[0_0_36px_rgba(255,77,109,0.28)]',
+    idleHoverClass: 'hover:border-rose-400/55',
+    badgeBgClass: 'bg-rose-500/20 text-rose-200 border-rose-400/45',
   },
   {
     choice: 'B',
     badgeLabel: 'B',
-    barClass: 'bg-gradient-to-r from-sky-500/35 to-indigo-500/20',
+    surfaceClass: 'arena-card-b',
+    barClass:
+      'bg-gradient-to-r from-sky-500/40 via-cyan-500/28 to-indigo-400/15',
     selectedBorderClass:
-      'border-sky-400/80 shadow-[0_0_24px_rgba(56,189,248,0.22)]',
-    idleHoverClass: 'hover:border-sky-400/45 hover:bg-sky-500/[0.07]',
-    badgeBgClass: 'bg-sky-500/20 text-sky-200 border-sky-400/40',
+      'border-sky-400/85 ring-1 ring-sky-400/40 shadow-[0_0_36px_rgba(56,189,248,0.28)]',
+    idleHoverClass: 'hover:border-sky-400/55',
+    badgeBgClass: 'bg-sky-500/20 text-sky-200 border-sky-400/45',
   },
 ];
 
@@ -59,6 +67,7 @@ export function QuestionCard({
   isFavorite,
   onVote,
   onToggleFavorite,
+  onSwipeAdvance,
 }: QuestionCardProps) {
   const [copiedToast, setCopiedToast] = useState(false);
   const category = CATEGORY_MAP[question.category];
@@ -99,20 +108,34 @@ export function QuestionCard({
     }
   }
 
+  function handleDragEnd(_event: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) {
+    if (!onSwipeAdvance) return;
+    if (info.offset.x < -75 || info.velocity.x < -420) {
+      onSwipeAdvance();
+    }
+  }
+
   return (
     <section
-      key={question.id}
       aria-label="Current dilemma"
-      className="animate-card-enter mx-auto flex w-full max-w-lg flex-col gap-3.5"
+      className="mx-auto flex min-h-0 w-full max-w-7xl flex-1 flex-col gap-3 sm:gap-4"
     >
-      {/* Category tag + Share / Favorite actions */}
-      <div className="flex items-center justify-between gap-2">
-        <span
-          className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold ${category.accentClass}`}
-        >
-          <span>{category.emoji}</span>
-          <span>{formatDualLabel(category.label, topLanguage)}</span>
-        </span>
+      {/* Category tag + Prompt + Share / Favorite actions */}
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2.5">
+          <span
+            className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs sm:text-sm font-semibold ${category.accentClass}`}
+          >
+            <span>{category.emoji}</span>
+            <span>{formatDualLabel(category.label, topLanguage)}</span>
+          </span>
+
+          {onSwipeAdvance && (
+            <span className="hidden text-xs text-slate-500 sm:inline">
+              · {formatDualLabel(UI_COPY.home.swipeHint, topLanguage)}
+            </span>
+          )}
+        </div>
 
         <div className="flex items-center gap-1.5">
           {copiedToast && (
@@ -128,7 +151,7 @@ export function QuestionCard({
             className={`inline-flex h-10 w-10 items-center justify-center rounded-full border transition active:scale-90 ${
               isFavorite
                 ? 'border-rose-400/60 bg-rose-500/20 text-rose-300'
-                : 'border-white/10 bg-white/5 text-slate-300 hover:bg-white/10'
+                : 'border-white/10 bg-white/6 text-slate-300 hover:bg-white/12'
             }`}
           >
             <Heart
@@ -140,7 +163,7 @@ export function QuestionCard({
             type="button"
             onClick={() => void handleShare()}
             aria-label="Share bilingual question"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition active:scale-90 hover:bg-white/10"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/6 text-slate-300 transition active:scale-90 hover:bg-white/12"
           >
             <Share2 className="h-4 w-4" />
           </button>
@@ -148,57 +171,79 @@ export function QuestionCard({
       </div>
 
       {/* Bilingual prompt header */}
-      <div className="px-1">
+      <div className="px-0.5">
         <BilingualBlock
           text={promptText}
           topLanguage={topLanguage}
-          primaryClassName="text-lg font-bold tracking-tight text-slate-50"
-          secondaryClassName="text-sm font-medium text-slate-400"
+          primaryClassName="text-xl sm:text-2xl lg:text-3xl font-extrabold tracking-tight text-white"
+          secondaryClassName="text-sm sm:text-base font-medium text-slate-400 mt-0.5"
         />
       </div>
 
-      {/* Option A & Option B cards with floating VS badge */}
-      <div className="relative flex flex-col gap-3">
-        {OPTION_CONFIGS.map((config, idx) => {
-          const optionText =
-            config.choice === 'A' ? question.optionA : question.optionB;
-          const isPicked = userVote === config.choice;
-          const percent =
-            stats === null
-              ? 0
-              : config.choice === 'A'
-                ? stats.percentA
-                : stats.percentB;
+      {/* Animated Swipeable Top/Bottom Full-Height Arena */}
+      <AnimatePresence mode="wait" initial={false}>
+        <motion.div
+          key={question.id}
+          initial={{ opacity: 0, x: 36, scale: 0.985 }}
+          animate={{ opacity: 1, x: 0, scale: 1 }}
+          exit={{ opacity: 0, x: -36, scale: 0.985 }}
+          transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
+          drag={onSwipeAdvance ? 'x' : false}
+          dragConstraints={{ left: -140, right: 20 }}
+          dragElastic={0.18}
+          dragSnapToOrigin
+          onDragEnd={handleDragEnd}
+          className="relative grid min-h-0 flex-1 grid-cols-1 grid-rows-2 gap-3.5 sm:gap-4 lg:gap-5"
+        >
+          {OPTION_CONFIGS.map((config) => {
+            const optionText =
+              config.choice === 'A' ? question.optionA : question.optionB;
+            const isPicked = userVote === config.choice;
+            const percent =
+              stats === null
+                ? 0
+                : config.choice === 'A'
+                  ? stats.percentA
+                  : stats.percentB;
 
-          return (
-            <div key={config.choice} className="relative">
-              <button
+            return (
+              <motion.button
+                key={config.choice}
                 type="button"
                 disabled={isAnswered}
                 onClick={() => onVote(config.choice)}
                 aria-pressed={isPicked}
                 data-testid={`option-${config.choice}`}
-                className={`group relative w-full overflow-hidden rounded-2xl border bg-[#141824] p-4 text-left transition duration-200 ${
+                animate={{
+                  scale: isAnswered && !isPicked ? 0.988 : 1,
+                  opacity: isAnswered && !isPicked ? 0.72 : 1,
+                }}
+                whileHover={isAnswered ? undefined : { y: -2 }}
+                whileTap={isAnswered ? undefined : { scale: 0.982 }}
+                transition={{ type: 'spring', stiffness: 360, damping: 28 }}
+                className={`group relative flex h-full min-h-[140px] w-full flex-col justify-center overflow-hidden rounded-3xl border p-5 text-left transition-colors sm:p-7 lg:p-9 ${config.surfaceClass} ${
                   isAnswered
                     ? isPicked
                       ? config.selectedBorderClass
-                      : 'border-white/8 opacity-80'
-                    : `border-white/12 active:scale-[0.985] ${config.idleHoverClass}`
+                      : 'border-white/8'
+                    : `border-white/14 ${config.idleHoverClass}`
                 }`}
               >
-                {/* Animated percentage fill bar */}
-                {isAnswered && (
-                  <div
-                    aria-hidden="true"
-                    style={{ width: `${percent}%` }}
-                    className={`vote-bar-fill pointer-events-none absolute inset-y-0 left-0 ${config.barClass}`}
-                  />
-                )}
+                {/* GPU-composited percentage sweep bar (always mounted so scaleX animates 0 -> N%) */}
+                <motion.div
+                  aria-hidden="true"
+                  data-testid={`fill-bar-${config.choice}`}
+                  initial={false}
+                  animate={{ scaleX: isAnswered ? percent / 100 : 0 }}
+                  transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+                  style={{ transformOrigin: 'left center' }}
+                  className={`pointer-events-none absolute inset-0 ${config.barClass}`}
+                />
 
-                <div className="relative z-10 flex items-start justify-between gap-3">
-                  <div className="flex min-w-0 flex-1 items-start gap-3">
+                <div className="relative z-10 flex w-full items-center justify-between gap-4 sm:gap-6">
+                  <div className="flex min-w-0 flex-1 items-start gap-3.5 sm:gap-5">
                     <span
-                      className={`mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border text-xs font-bold ${config.badgeBgClass}`}
+                      className={`mt-1 inline-flex h-9 w-9 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-2xl border text-sm sm:text-base font-extrabold ${config.badgeBgClass}`}
                     >
                       {config.badgeLabel}
                     </span>
@@ -207,23 +252,31 @@ export function QuestionCard({
                       text={optionText}
                       topLanguage={topLanguage}
                       showLangTags
-                      primaryClassName="text-[16px] sm:text-[17px] font-semibold text-slate-50 leading-snug"
-                      secondaryClassName="text-[14px] sm:text-[15px] font-normal text-slate-300 leading-snug"
+                      primaryClassName="text-[clamp(1.0625rem,2.3vw,1.65rem)] font-bold text-slate-50 leading-snug"
+                      secondaryClassName="text-[clamp(0.9375rem,1.7vw,1.25rem)] font-normal text-slate-300 leading-snug mt-2"
                       className="min-w-0 flex-1"
                     />
                   </div>
 
                   {isAnswered && (
-                    <div className="flex shrink-0 flex-col items-end gap-1">
-                      <span
-                        data-testid={`percent-${config.choice}`}
-                        className="text-2xl font-extrabold tracking-tight tabular-nums text-white"
-                      >
-                        {percent}%
-                      </span>
+                    <motion.div
+                      initial={{ opacity: 0, scale: 0.84 }}
+                      animate={{ opacity: 1, scale: 1 }}
+                      transition={{
+                        type: 'spring',
+                        stiffness: 340,
+                        damping: 24,
+                      }}
+                      className="flex shrink-0 flex-col items-end gap-1.5"
+                    >
+                      <AnimatedPercent
+                        value={percent}
+                        testId={`percent-${config.choice}`}
+                        className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight tabular-nums text-white"
+                      />
                       {isPicked && (
-                        <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2 py-0.5 text-[10px] font-semibold text-white">
-                          <Check className="h-3 w-3" />
+                        <span className="inline-flex items-center gap-1 rounded-full bg-white/18 px-2.5 py-0.5 text-[11px] sm:text-xs font-bold text-white backdrop-blur-sm">
+                          <Check className="h-3.5 w-3.5" />
                           <span>
                             {topLanguage === 'ru'
                               ? UI_COPY.yourChoice.ru
@@ -231,39 +284,50 @@ export function QuestionCard({
                           </span>
                         </span>
                       )}
-                    </div>
+                    </motion.div>
                   )}
                 </div>
-              </button>
+              </motion.button>
+            );
+          })}
 
-              {idx === 0 && (
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute -bottom-5 left-1/2 z-20 flex h-8 w-8 -translate-x-1/2 items-center justify-center rounded-full border border-white/15 bg-[#0B0C10] text-[11px] font-extrabold tracking-wider text-slate-300 shadow-lg"
-                >
-                  VS
-                </div>
-              )}
-            </div>
-          );
-        })}
-      </div>
+          {/* Centered Floating VS Medallion */}
+          <motion.div
+            aria-hidden="true"
+            animate={{
+              scale: isAnswered ? 0.92 : 1,
+              rotate: isAnswered ? 360 : 0,
+            }}
+            transition={{ type: 'spring', stiffness: 260, damping: 22 }}
+            className="pointer-events-none absolute left-1/2 top-1/2 z-20 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/20 bg-[#08090D] text-xs font-black tracking-wider text-slate-100 shadow-[0_0_24px_rgba(0,0,0,0.8)] sm:h-12 sm:w-12"
+          >
+            VS
+          </motion.div>
+        </motion.div>
+      </AnimatePresence>
 
       {/* Post-answer verdict & vote count */}
-      {isAnswered && stats && (
-        <div
-          data-testid="vote-summary"
-          className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2.5 text-xs text-slate-300"
-        >
-          <span className="font-semibold text-slate-100">
-            {formatDualLabel(UI_COPY.verdicts[stats.verdict], topLanguage)}
-          </span>
-          <span className="tabular-nums text-slate-400">
-            {formatVoteCount(stats.totalVotes)}{' '}
-            {formatDualLabel(UI_COPY.votesWord, topLanguage)}
-          </span>
-        </div>
-      )}
+      <AnimatePresence>
+        {isAnswered && stats && (
+          <motion.div
+            key="vote-summary"
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 6 }}
+            transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+            data-testid="vote-summary"
+            className="surface-glass flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-white/12 px-4 py-3 text-xs sm:text-sm text-slate-200"
+          >
+            <span className="font-bold text-white">
+              {formatDualLabel(UI_COPY.verdicts[stats.verdict], topLanguage)}
+            </span>
+            <span className="tabular-nums text-slate-300">
+              {formatVoteCount(stats.totalVotes)}{' '}
+              {formatDualLabel(UI_COPY.votesWord, topLanguage)}
+            </span>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   );
 }
