@@ -253,4 +253,186 @@ export const ABSURD_QUESTIONS: Question[] = [
     seedVotesA: 1080,
     seedVotesB: 1040,
   },
+  {
+    id: 'absurd-19',
+    category: 'absurd',
+    optionA: {
+      en: 'Hear elevator music in your head every time you wait for something',
+      ru: 'Слышать музыку из лифта в голове каждый раз, когда чего-то ждёшь',
+    },
+    optionB: {
+      en: 'Hear dramatic movie music every time you walk through a door',
+      ru: 'Слышать эпичную музыку из боевиков каждый раз, когда заходишь в комнату',
+    },
+    seedVotesA: 557,
+    seedVotesB: 1506,
+  },
+  {
+    id: 'absurd-20',
+    category: 'absurd',
+    optionA: {
+      en: 'Have every pigeon in your city secretly work for you',
+      ru: 'Чтобы все голуби в твоём городе тайно работали на тебя',
+    },
+    optionB: {
+      en: 'Be able to summon one confused raccoon once a day',
+      ru: 'Уметь раз в день призывать одного растерянного енота',
+    },
+    seedVotesA: 1210,
+    seedVotesB: 494,
+  },
+  {
+    id: 'absurd-21',
+    category: 'absurd',
+    optionA: {
+      en: 'Sweat maple syrup whenever you work out',
+      ru: 'Потеть кленовым сиропом на каждой тренировке',
+    },
+    optionB: {
+      en: 'Sneeze confetti every time you catch a cold',
+      ru: 'Чихать конфетти каждый раз при простуде',
+    },
+    seedVotesA: 303,
+    seedVotesB: 1073,
+  },
+  {
+    id: 'absurd-22',
+    category: 'absurd',
+    optionA: {
+      en: 'Have your shadow act 3 seconds slower than you',
+      ru: 'Чтобы твоя тень отставала от тебя на 3 секунды',
+    },
+    optionB: {
+      en: 'Have your reflection blink at different times than you',
+      ru: 'Чтобы твоё отражение в зеркале моргало не в такт с тобой',
+    },
+    seedVotesA: 1084,
+    seedVotesB: 559,
+  },
+  {
+    id: 'absurd-23',
+    category: 'absurd',
+    optionA: {
+      en: 'Fly, but only 1 meter off the ground at walking speed',
+      ru: 'Уметь летать, но не выше метра над землёй и со скоростью ходьбы',
+    },
+    optionB: {
+      en: 'Turn invisible, but only while holding your breath',
+      ru: 'Становиться невидимым, но только пока задерживаешь дыхание',
+    },
+    seedVotesA: 1002,
+    seedVotesB: 1042,
+  },
+  {
+    id: 'absurd-24',
+    category: 'absurd',
+    optionA: {
+      en: 'Have Wi-Fi only work when you stand on one leg',
+      ru: 'Чтобы Wi-Fi ловил, только когда ты стоишь на одной ноге',
+    },
+    optionB: {
+      en: 'Have your phone only charge while you hum out loud',
+      ru: 'Чтобы телефон заряжался, только пока ты что-нибудь напеваешь',
+    },
+    seedVotesA: 963,
+    seedVotesB: 1639,
+  },
+  {
+    id: 'absurd-25',
+    category: 'absurd',
+    optionA: {
+      en: 'Have all furniture in your home talk and judge you',
+      ru: 'Чтобы вся мебель дома умела говорить и осуждала тебя',
+    },
+    optionB: {
+      en: 'Have your clothes quietly complain when you sit down',
+      ru: 'Чтобы твоя одежда тихо ворчала каждый раз, когда ты садишься',
+    },
+    seedVotesA: 869,
+    seedVotesB: 1107,
+  },
+  {
+    id: 'absurd-26',
+    category: 'absurd',
+    optionA: {
+      en: 'Always have slightly damp socks',
+      ru: 'Всегда ходить в слегка влажных носках',
+    },
+    optionB: {
+      en: 'Always have one tiny pebble in your shoe you can\'t remove',
+      ru: 'Всегда чувствовать в ботинке крошечный камушек, который нельзя вытряхнуть',
+    },
+    seedVotesA: 1503,
+    seedVotesB: 1089,
+  },
+  {
+    id: 'absurd-27',
+    category: 'absurd',
+    optionA: {
+      en: 'Teleport anywhere, but your clothes stay behind',
+      ru: 'Телепортироваться куда угодно, но одежда остаётся на старом месте',
+    },
+    optionB: {
+      en: 'Read minds, but only of babies and cats',
+      ru: 'Читать мысли, но только у младенцев и котов',
+    },
+    seedVotesA: 1002,
+    seedVotesB: 1224,
+  },
+  {
+    id: 'absurd-28',
+    category: 'absurd',
+    optionA: {
+      en: 'Replace all grass in the world with bubble wrap',
+      ru: 'Заменить всю траву на планете на пузырчатую плёнку',
+    },
+    optionB: {
+      en: 'Replace all rain with harmless warm popcorn',
+      ru: 'Заменить весь дождь на тёплый попкорн',
+    },
+    seedVotesA: 982,
+    seedVotesB: 870,
+  },
+  {
+    id: 'absurd-29',
+    category: 'absurd',
+    optionA: {
+      en: 'Have a personal narrator follow you and describe your day out loud',
+      ru: 'Чтобы за тобой ходил диктор и вслух комментировал весь твой день',
+    },
+    optionB: {
+      en: 'Have a laugh track play every time you make a mistake',
+      ru: 'Чтобы после каждой твоей ошибки звучал закадровый смех',
+    },
+    seedVotesA: 817,
+    seedVotesB: 784,
+  },
+  {
+    id: 'absurd-30',
+    category: 'absurd',
+    optionA: {
+      en: 'Only be able to whisper for the rest of your life',
+      ru: 'До конца жизни говорить только шёпотом',
+    },
+    optionB: {
+      en: 'Only be able to shout everything you say',
+      ru: 'До конца жизни говорить только криком',
+    },
+    seedVotesA: 1351,
+    seedVotesB: 426,
+  },
+  {
+    id: 'absurd-31',
+    category: 'absurd',
+    optionA: {
+      en: 'Have a pet dragon the size of a cat',
+      ru: 'Завести ручного дракона размером с кота',
+    },
+    optionB: {
+      en: 'Have a pet elephant the size of a hamster',
+      ru: 'Завести ручного слона размером с хомяка',
+    },
+    seedVotesA: 1085,
+    seedVotesB: 535,
+  },
 ];

@@ -253,4 +253,204 @@ export const FOOD_QUESTIONS: Question[] = [
     seedVotesA: 1710,
     seedVotesB: 1260,
   },
+  {
+    id: 'food-19',
+    category: 'food',
+    optionA: {
+      en: 'Give up coffee and tea forever',
+      ru: 'Навсегда отказаться от кофе и чая',
+    },
+    optionB: {
+      en: 'Give up all sweets and desserts forever',
+      ru: 'Навсегда отказаться от всех сладостей и десертов',
+    },
+    seedVotesA: 700,
+    seedVotesB: 892,
+  },
+  {
+    id: 'food-20',
+    category: 'food',
+    optionA: {
+      en: 'Cook every meal at home, but all groceries are free',
+      ru: 'Готовить всю еду дома, но все продукты бесплатные',
+    },
+    optionB: {
+      en: 'Eat free restaurant delivery forever, but you can\'t pick the menu',
+      ru: 'Есть бесплатную доставку из ресторанов, но блюда выбирают за тебя',
+    },
+    seedVotesA: 1356,
+    seedVotesB: 609,
+  },
+  {
+    id: 'food-21',
+    category: 'food',
+    optionA: {
+      en: 'Eat only sweet food for a month',
+      ru: 'Целый месяц есть только сладкое',
+    },
+    optionB: {
+      en: 'Eat only salty and savory food for a month',
+      ru: 'Целый месяц есть только солёное и несладкое',
+    },
+    seedVotesA: 355,
+    seedVotesB: 1731,
+  },
+  {
+    id: 'food-22',
+    category: 'food',
+    optionA: {
+      en: 'Give up pizza forever',
+      ru: 'Навсегда отказаться от пиццы',
+    },
+    optionB: {
+      en: 'Give up burgers and fries forever',
+      ru: 'Навсегда отказаться от бургеров и картошки фри',
+    },
+    seedVotesA: 1074,
+    seedVotesB: 1260,
+  },
+  {
+    id: 'food-23',
+    category: 'food',
+    optionA: {
+      en: 'Have every meal be a little too spicy',
+      ru: 'Чтобы вся еда всегда была чуть слишком острой',
+    },
+    optionB: {
+      en: 'Have every meal be completely plain with zero salt or spices',
+      ru: 'Чтобы вся еда всегда была полностью пресной, без соли и специй',
+    },
+    seedVotesA: 1267,
+    seedVotesB: 337,
+  },
+  {
+    id: 'food-24',
+    category: 'food',
+    optionA: {
+      en: 'Eat only breakfast foods for the rest of your life',
+      ru: 'Всю жизнь есть только блюда для завтрака',
+    },
+    optionB: {
+      en: 'Never eat breakfast foods again',
+      ru: 'Больше никогда не есть ничего из завтраков',
+    },
+    seedVotesA: 1255,
+    seedVotesB: 908,
+  },
+  {
+    id: 'food-25',
+    category: 'food',
+    optionA: {
+      en: 'Always eat your food cold',
+      ru: 'Всегда есть любую еду холодной',
+    },
+    optionB: {
+      en: 'Always eat your food slightly burnt',
+      ru: 'Всегда есть еду слегка подгоревшей',
+    },
+    seedVotesA: 1530,
+    seedVotesB: 860,
+  },
+  {
+    id: 'food-26',
+    category: 'food',
+    optionA: {
+      en: 'Cook like a top restaurant chef without even trying',
+      ru: 'Готовить как лучший шеф-повар без всяких усилий',
+    },
+    optionB: {
+      en: 'Eat anything you want and stay in perfect shape',
+      ru: 'Есть что угодно в любых количествах и всегда быть в идеальной форме',
+    },
+    seedVotesA: 399,
+    seedVotesB: 1025,
+  },
+  {
+    id: 'food-27',
+    category: 'food',
+    prompt: {
+      en: 'Which weird combo would you rather try?',
+      ru: 'Что из этого ты бы рискнул попробовать?',
+    },
+    optionA: {
+      en: 'Vanilla ice cream topped with soy sauce and crispy fries',
+      ru: 'Ванильное мороженое с соевым соусом и хрустящей картошкой фри',
+    },
+    optionB: {
+      en: 'Pepperoni pizza drizzled with honey and peanut butter',
+      ru: 'Пиццу пепперони с мёдом и арахисовой пастой',
+    },
+    seedVotesA: 846,
+    seedVotesB: 1121,
+  },
+  {
+    id: 'food-28',
+    category: 'food',
+    optionA: {
+      en: 'Only drink plain water for the rest of your life',
+      ru: 'До конца жизни пить только обычную воду',
+    },
+    optionB: {
+      en: 'Never drink plain water again—only tea, juice, or soda',
+      ru: 'Больше никогда не пить чистую воду — только чай, соки или газировку',
+    },
+    seedVotesA: 767,
+    seedVotesB: 451,
+  },
+  {
+    id: 'food-29',
+    category: 'food',
+    optionA: {
+      en: 'Eat at amazing street food stalls on every trip',
+      ru: 'Есть только вкуснейший стритфуд в каждом путешествии',
+    },
+    optionB: {
+      en: 'Eat only at fancy fine-dining restaurants',
+      ru: 'Ходить только в дорогие рестораны высокой кухни',
+    },
+    seedVotesA: 1053,
+    seedVotesB: 430,
+  },
+  {
+    id: 'food-30',
+    category: 'food',
+    optionA: {
+      en: 'Give up sushi and Asian food forever',
+      ru: 'Навсегда отказаться от суши и азиатской кухни',
+    },
+    optionB: {
+      en: 'Give up pasta and Italian food forever',
+      ru: 'Навсегда отказаться от пасты и итальянской кухни',
+    },
+    seedVotesA: 1250,
+    seedVotesB: 1354,
+  },
+  {
+    id: 'food-31',
+    category: 'food',
+    optionA: {
+      en: 'Eat the same favorite meal every day for a year',
+      ru: 'Целый год каждый день есть своё самое любимое блюдо',
+    },
+    optionB: {
+      en: 'Never be allowed to eat the same dish twice in a year',
+      ru: 'Целый год ни разу не повторить ни одного блюда',
+    },
+    seedVotesA: 609,
+    seedVotesB: 1037,
+  },
+  {
+    id: 'food-32',
+    category: 'food',
+    optionA: {
+      en: 'Only eat crunchy snacks like chips and nuts',
+      ru: 'Из перекусов оставить только хрустящее — чипсы, орехи, сухарики',
+    },
+    optionB: {
+      en: 'Only eat soft snacks like pastries, fruit, and ice cream',
+      ru: 'Из перекусов оставить только мягкое — выпечку, фрукты, мороженое',
+    },
+    seedVotesA: 1279,
+    seedVotesB: 1332,
+  },
 ];

@@ -253,4 +253,208 @@ export const DEEP_QUESTIONS: Question[] = [
     seedVotesA: 1060,
     seedVotesB: 980,
   },
+  {
+    id: 'deep-19',
+    category: 'deep',
+    optionA: {
+      en: 'Live a quiet, happy life that nobody remembers',
+      ru: 'Прожить тихую и счастливую жизнь, о которой никто не вспомнит',
+    },
+    optionB: {
+      en: 'Live a stressful life and be famous for 500 years',
+      ru: 'Прожить тяжёлую жизнь, но остаться в истории на 500 лет',
+    },
+    seedVotesA: 1498,
+    seedVotesB: 526,
+  },
+  {
+    id: 'deep-20',
+    category: 'deep',
+    optionA: {
+      en: 'Go back to age 10 with everything you know today',
+      ru: 'Вернуться в свои 10 лет со всеми нынешними знаниями',
+    },
+    optionB: {
+      en: 'Keep your life now, but get a guarantee of zero regrets ahead',
+      ru: 'Оставить всё как есть, но прожить будущее без единого сожаления',
+    },
+    seedVotesA: 967,
+    seedVotesB: 700,
+  },
+  {
+    id: 'deep-21',
+    category: 'deep',
+    optionA: {
+      en: 'Always hear the brutal truth from people you love',
+      ru: 'Всегда слышать жёсткую правду от близких',
+    },
+    optionB: {
+      en: 'Let them tell small lies to protect your feelings',
+      ru: 'Чтобы близкие иногда мягко недоговаривали ради твоего спокойствия',
+    },
+    seedVotesA: 1900,
+    seedVotesB: 853,
+  },
+  {
+    id: 'deep-22',
+    category: 'deep',
+    prompt: {
+      en: 'Who would you rather have an honest 3-hour talk with?',
+      ru: 'С кем ты скорее проведёшь честный трёхчасовой разговор?',
+    },
+    optionA: {
+      en: 'Yourself from 10 years ago',
+      ru: 'С самим собой 10 лет назад',
+    },
+    optionB: {
+      en: 'Yourself 20 years from now',
+      ru: 'С самим собой через 20 лет',
+    },
+    seedVotesA: 1110,
+    seedVotesB: 1472,
+  },
+  {
+    id: 'deep-23',
+    category: 'deep',
+    optionA: {
+      en: 'Have two lifelong best friends',
+      ru: 'Иметь двух лучших друзей на всю жизнь',
+    },
+    optionB: {
+      en: 'Have 50 fun friends who come and go',
+      ru: 'Иметь 50 весёлых знакомых, которые постоянно меняются',
+    },
+    seedVotesA: 1173,
+    seedVotesB: 258,
+  },
+  {
+    id: 'deep-24',
+    category: 'deep',
+    optionA: {
+      en: 'Stay calm even when life gets really hard',
+      ru: 'Сохранять спокойствие внутри, даже когда в жизни всё сложно',
+    },
+    optionB: {
+      en: 'Feel huge highs and joy, even if the lows hurt more',
+      ru: 'Испытывать яркий восторг и сильные эмоции, даже если спады больнее',
+    },
+    seedVotesA: 1072,
+    seedVotesB: 630,
+  },
+  {
+    id: 'deep-25',
+    category: 'deep',
+    optionA: {
+      en: 'Fix one big mistake from your past',
+      ru: 'Исправить одну главную ошибку прошлого',
+    },
+    optionB: {
+      en: 'See a preview of how your life looks in 15 years',
+      ru: 'Увидеть, как сложится твоя жизнь через 15 лет',
+    },
+    seedVotesA: 1087,
+    seedVotesB: 890,
+  },
+  {
+    id: 'deep-26',
+    category: 'deep',
+    optionA: {
+      en: 'Know what everyone really thinks of you',
+      ru: 'Узнать, что все на самом деле о тебе думают',
+    },
+    optionB: {
+      en: 'Never care what anyone thinks of you again',
+      ru: 'Раз и навсегда перестать зависеть от чужого мнения',
+    },
+    seedVotesA: 481,
+    seedVotesB: 1523,
+  },
+  {
+    id: 'deep-27',
+    category: 'deep',
+    prompt: {
+      en: 'What matters more to you in a close friend?',
+      ru: 'Что для тебя важнее в близкой дружбе?',
+    },
+    optionA: {
+      en: 'Honest advice that helps you grow',
+      ru: 'Честные советы, которые помогают расти',
+    },
+    optionB: {
+      en: 'Unconditional support no matter what happens',
+      ru: 'Безусловная поддержка, что бы ни случилось',
+    },
+    seedVotesA: 1089,
+    seedVotesB: 1180,
+  },
+  {
+    id: 'deep-28',
+    category: 'deep',
+    optionA: {
+      en: 'Find out if there is life on other planets',
+      ru: 'Узнать, есть ли жизнь на других планетах',
+    },
+    optionB: {
+      en: 'Find out what happens after we die',
+      ru: 'Узнать, что происходит после смерти',
+    },
+    seedVotesA: 974,
+    seedVotesB: 1402,
+  },
+  {
+    id: 'deep-29',
+    category: 'deep',
+    optionA: {
+      en: 'Live to 100 in okay health',
+      ru: 'Дожить до 100 лет со средним здоровьем',
+    },
+    optionB: {
+      en: 'Live to 75 feeling strong and healthy every day',
+      ru: 'Дожить до 75 лет, чувствуя себя бодрым и здоровым каждый день',
+    },
+    seedVotesA: 522,
+    seedVotesB: 1109,
+  },
+  {
+    id: 'deep-30',
+    category: 'deep',
+    optionA: {
+      en: 'Be deeply loved by one person',
+      ru: 'Чтобы тебя по-настоящему любил один человек',
+    },
+    optionB: {
+      en: 'Be respected and admired by millions',
+      ru: 'Чтобы тебя уважали и любили миллионы',
+    },
+    seedVotesA: 864,
+    seedVotesB: 353,
+  },
+  {
+    id: 'deep-31',
+    category: 'deep',
+    optionA: {
+      en: 'Never feel lonely, even when you are alone',
+      ru: 'Никогда не чувствовать одиночества, даже наедине с собой',
+    },
+    optionB: {
+      en: 'Never feel bored, no matter what you are doing',
+      ru: 'Никогда не скучать, чем бы ты ни занимался',
+    },
+    seedVotesA: 1012,
+    seedVotesB: 620,
+  },
+  {
+    id: 'deep-32',
+    category: 'deep',
+    optionA: {
+      en: 'Have a safe, predictable life with zero surprises',
+      ru: 'Спокойную и предсказуемую жизнь без неожиданностей',
+    },
+    optionB: {
+      en: 'Have an unpredictable life full of risk and big moments',
+      ru: 'Непредсказуемую жизнь с риском и яркими поворотами',
+    },
+    seedVotesA: 1259,
+    seedVotesB: 1539,
+  },
 ];

@@ -253,4 +253,204 @@ export const HUMOR_QUESTIONS: Question[] = [
     seedVotesA: 1640,
     seedVotesB: 1280,
   },
+  {
+    id: 'humor-19',
+    category: 'humor',
+    optionA: {
+      en: 'Accidentally like a crush\'s photo from 4 years ago',
+      ru: 'Случайно лайкнуть фото симпатичного человека четырёхлетней давности',
+    },
+    optionB: {
+      en: 'Send a screenshot of a chat back to the exact same chat',
+      ru: 'Отправить скриншот переписки прямо в ту же переписку',
+    },
+    seedVotesA: 1443,
+    seedVotesB: 679,
+  },
+  {
+    id: 'humor-20',
+    category: 'humor',
+    prompt: {
+      en: 'Which silly rule would you rather live by?',
+      ru: 'По какому глупому правилу ты бы согласился жить?',
+    },
+    optionA: {
+      en: 'End every phone call by saying \'over and out, boss\'',
+      ru: 'Заканчивать каждый звонок фразой «конец связи, шеф»',
+    },
+    optionB: {
+      en: 'Snap your fingers and wink before opening any fridge',
+      ru: 'Щёлкать пальцами и подмигивать каждый раз перед тем, как открыть холодильник',
+    },
+    seedVotesA: 634,
+    seedVotesB: 913,
+  },
+  {
+    id: 'humor-21',
+    category: 'humor',
+    optionA: {
+      en: 'Have your voice crack during every serious speech',
+      ru: 'Чтобы у тебя срывался голос на каждой серьёзной речи',
+    },
+    optionB: {
+      en: 'Laugh uncontrollably for 10 seconds whenever someone says \'actually\'',
+      ru: 'Неконтролируемо смеяться 10 секунд каждый раз, когда кто-то говорит «вообще-то»',
+    },
+    seedVotesA: 696,
+    seedVotesB: 592,
+  },
+  {
+    id: 'humor-22',
+    category: 'humor',
+    optionA: {
+      en: 'Forget your boss\'s mic is on while complaining about a meeting',
+      ru: 'Забыть выключить микрофон в созвоне, пока жалуешься на совещание',
+    },
+    optionB: {
+      en: 'Reply-all to the whole company with a meme meant for your best friend',
+      ru: 'Отправить в общий рабочий чат мем, который предназначался лучшему другу',
+    },
+    seedVotesA: 485,
+    seedVotesB: 1380,
+  },
+  {
+    id: 'humor-23',
+    category: 'humor',
+    optionA: {
+      en: 'Have autocorrect change \'thanks\' to \'love you\' in every text',
+      ru: 'Чтобы автозамена всегда меняла «спасибо» на «люблю тебя»',
+    },
+    optionB: {
+      en: 'Have your phone add a winking emoji to every work email',
+      ru: 'Чтобы в конце каждого рабочего письма сам добавлялся подмигивающий смайлик',
+    },
+    seedVotesA: 559,
+    seedVotesB: 742,
+  },
+  {
+    id: 'humor-24',
+    category: 'humor',
+    optionA: {
+      en: 'Walk around all day with spinach in your teeth and nobody tells you',
+      ru: 'Проходить весь день с зеленью в зубах, пока никто не подскажет',
+    },
+    optionB: {
+      en: 'Walk around all day with your shirt inside out',
+      ru: 'Проходить весь день в футболке наизнанку',
+    },
+    seedVotesA: 614,
+    seedVotesB: 1139,
+  },
+  {
+    id: 'humor-25',
+    category: 'humor',
+    optionA: {
+      en: 'Have your stomach growl super loudly in every quiet elevator',
+      ru: 'Чтобы живот громко урчал в каждом тихом лифте',
+    },
+    optionB: {
+      en: 'Always squeak your shoes loudly on quiet floors',
+      ru: 'Чтобы обувь громко скрипела на каждом шагу в тихих местах',
+    },
+    seedVotesA: 1187,
+    seedVotesB: 1285,
+  },
+  {
+    id: 'humor-26',
+    category: 'humor',
+    optionA: {
+      en: 'Introduce yourself with a fake superhero name to every stranger',
+      ru: 'Представляться всем незнакомцам выдуманным именем супергероя',
+    },
+    optionB: {
+      en: 'Call every car a \'metal horse\' in normal conversations',
+      ru: 'Называть все машины «железными конями» в обычном разговоре',
+    },
+    seedVotesA: 675,
+    seedVotesB: 860,
+  },
+  {
+    id: 'humor-27',
+    category: 'humor',
+    optionA: {
+      en: 'Have your browser search history read aloud at a family dinner',
+      ru: 'Чтобы историю твоего браузера зачитали вслух за семейным ужином',
+    },
+    optionB: {
+      en: 'Have your last 10 voice notes played on speaker at work',
+      ru: 'Чтобы твои последние 10 голосовых включили на громкой связи на работе',
+    },
+    seedVotesA: 808,
+    seedVotesB: 1115,
+  },
+  {
+    id: 'humor-28',
+    category: 'humor',
+    optionA: {
+      en: 'Always push pull doors for 5 seconds before noticing the sign',
+      ru: 'Каждый раз 5 секунд толкать дверь с табличкой «на себя»',
+    },
+    optionB: {
+      en: 'Always say goodbye to someone and then walk in the exact same direction',
+      ru: 'После каждого прощания идти с человеком в одну и ту же сторону',
+    },
+    seedVotesA: 1380,
+    seedVotesB: 1041,
+  },
+  {
+    id: 'humor-29',
+    category: 'humor',
+    optionA: {
+      en: 'Have every sneeze sound like a car horn',
+      ru: 'Чтобы каждый твой чих звучал как автомобильный гудок',
+    },
+    optionB: {
+      en: 'Have every yawn sound like a dramatic opera note',
+      ru: 'Чтобы каждый твой зевок звучал как высокая оперная нота',
+    },
+    seedVotesA: 1023,
+    seedVotesB: 982,
+  },
+  {
+    id: 'humor-30',
+    category: 'humor',
+    optionA: {
+      en: 'Never understand sarcasm ever again',
+      ru: 'Больше никогда не понимать сарказм',
+    },
+    optionB: {
+      en: 'Sound sarcastic even when you are trying to be completely sincere',
+      ru: 'Звучать саркастично, даже когда говоришь абсолютно искренне',
+    },
+    seedVotesA: 514,
+    seedVotesB: 805,
+  },
+  {
+    id: 'humor-31',
+    category: 'humor',
+    optionA: {
+      en: 'Do a 5-minute stand-up comedy set with zero prep',
+      ru: 'Выступить с 5-минутным стендапом совсем без подготовки',
+    },
+    optionB: {
+      en: 'Sing karaoke solo to a song you barely know',
+      ru: 'Спеть в караоке в одиночку песню, слов которой почти не знаешь',
+    },
+    seedVotesA: 490,
+    seedVotesB: 995,
+  },
+  {
+    id: 'humor-32',
+    category: 'humor',
+    optionA: {
+      en: 'Have your phone ringtone permanently set to a rooster crowing',
+      ru: 'Навсегда поставить крик петуха на звонок телефона',
+    },
+    optionB: {
+      en: 'Have your alarm play loud circus music every morning',
+      ru: 'Каждое утро просыпаться под громкую цирковую музыку',
+    },
+    seedVotesA: 863,
+    seedVotesB: 1535,
+  },
 ];

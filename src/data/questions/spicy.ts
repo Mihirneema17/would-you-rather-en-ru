@@ -253,4 +253,200 @@ export const SPICY_QUESTIONS: Question[] = [
     seedVotesA: 1510,
     seedVotesB: 610,
   },
+  {
+    id: 'spicy-19',
+    category: 'spicy',
+    optionA: {
+      en: 'Have amazing sex with zero romance',
+      ru: 'Потрясающий секс совсем без романтики',
+    },
+    optionB: {
+      en: 'Have super romantic love with average sex',
+      ru: 'Очень романтичную любовь со средним сексом',
+    },
+    seedVotesA: 744,
+    seedVotesB: 874,
+  },
+  {
+    id: 'spicy-20',
+    category: 'spicy',
+    optionA: {
+      en: 'Keep the lights completely on every time',
+      ru: 'Всегда заниматься сексом только при включённом свете',
+    },
+    optionB: {
+      en: 'Always do it in complete darkness',
+      ru: 'Всегда заниматься сексом в полной темноте',
+    },
+    seedVotesA: 1634,
+    seedVotesB: 805,
+  },
+  {
+    id: 'spicy-21',
+    category: 'spicy',
+    optionA: {
+      en: 'Be in charge and take full control in bed',
+      ru: 'Полностью брать инициативу и контроль на себя',
+    },
+    optionB: {
+      en: 'Let your partner take total control',
+      ru: 'Полностью отдавать инициативу партнёру',
+    },
+    seedVotesA: 1259,
+    seedVotesB: 1163,
+  },
+  {
+    id: 'spicy-22',
+    category: 'spicy',
+    optionA: {
+      en: 'Get a bold, explicit text from your partner while you\'re at work',
+      ru: 'Получить дерзкое и откровенное сообщение от партнёра, пока ты на работе',
+    },
+    optionB: {
+      en: 'Get a 30-second flirty voice note right before you head home',
+      ru: 'Получить 30-секундное горячее голосовое прямо перед дорогой домой',
+    },
+    seedVotesA: 799,
+    seedVotesB: 1060,
+  },
+  {
+    id: 'spicy-23',
+    category: 'spicy',
+    optionA: {
+      en: 'Have quick, spontaneous morning sex',
+      ru: 'Быстрый и спонтанный секс с утра',
+    },
+    optionB: {
+      en: 'Have a long, slow night with no rush',
+      ru: 'Долгую, неспешную ночь без спешки',
+    },
+    seedVotesA: 831,
+    seedVotesB: 1542,
+  },
+  {
+    id: 'spicy-24',
+    category: 'spicy',
+    optionA: {
+      en: 'Have your partner talk dirty nonstop',
+      ru: 'Чтобы партнёр постоянно шептал откровенные вещи',
+    },
+    optionB: {
+      en: 'Have total silence except for breathing',
+      ru: 'Полную тишину без единого слова',
+    },
+    seedVotesA: 1150,
+    seedVotesB: 426,
+  },
+  {
+    id: 'spicy-25',
+    category: 'spicy',
+    optionA: {
+      en: 'Hook up in a risky public spot and barely get away with it',
+      ru: 'Зайти слишком далеко в рискованном общественном месте и чудом не попасться',
+    },
+    optionB: {
+      en: 'Book a luxury hotel room just for one wild night',
+      ru: 'Снять шикарный номер в отеле ради одной жаркой ночи',
+    },
+    seedVotesA: 943,
+    seedVotesB: 1200,
+  },
+  {
+    id: 'spicy-26',
+    category: 'spicy',
+    optionA: {
+      en: 'Try a brand-new roleplay scenario you\'ve never done before',
+      ru: 'Попробовать ролевую игру, которую вы ещё никогда не пробовали',
+    },
+    optionB: {
+      en: 'Pick out an adult toy online together for this weekend',
+      ru: 'Вместе выбрать онлайн новую интимную игрушку на эти выходные',
+    },
+    seedVotesA: 649,
+    seedVotesB: 732,
+  },
+  {
+    id: 'spicy-27',
+    category: 'spicy',
+    optionA: {
+      en: 'Know your partner\'s exact number of past hookups',
+      ru: 'Узнать точное число прошлых партнёров у твоей половинки',
+    },
+    optionB: {
+      en: 'Never know anything about their past sex life',
+      ru: 'Вообще ничего не знать о прошлой интимной жизни партнёра',
+    },
+    seedVotesA: 938,
+    seedVotesB: 1530,
+  },
+  {
+    id: 'spicy-28',
+    category: 'spicy',
+    optionA: {
+      en: 'Have great chemistry on the very first date',
+      ru: 'Мгновенную искру и страсть на первом же свидании',
+    },
+    optionB: {
+      en: 'Build slow tension for a whole month before the first kiss',
+      ru: 'Целый месяц медленного флирта и напряжения до первого поцелуя',
+    },
+    seedVotesA: 1446,
+    seedVotesB: 924,
+  },
+  {
+    id: 'spicy-29',
+    category: 'spicy',
+    optionA: {
+      en: 'Never kiss on the lips during sex',
+      ru: 'Никогда не целоваться в губы во время секса',
+    },
+    optionB: {
+      en: 'Never use your hands during foreplay',
+      ru: 'Никогда не использовать руки во время прелюдии',
+    },
+    seedVotesA: 807,
+    seedVotesB: 1162,
+  },
+  {
+    id: 'spicy-30',
+    category: 'spicy',
+    optionA: {
+      en: 'Accidentally walk in on your best friend hooking up',
+      ru: 'Случайно зайти в комнату к лучшему другу в самый неподходящий момент',
+    },
+    optionB: {
+      en: 'Have your best friend accidentally walk in on you',
+      ru: 'Чтобы лучший друг случайно зашёл к тебе в самый неподходящий момент',
+    },
+    seedVotesA: 944,
+    seedVotesB: 805,
+  },
+  {
+    id: 'spicy-31',
+    category: 'spicy',
+    optionA: {
+      en: 'Give your partner a 20-minute full-body massage that leads anywhere',
+      ru: 'Сделать партнёру 20-минутный массаж всего тела с открытым финалом',
+    },
+    optionB: {
+      en: 'Play strip truth-or-dare with bold rules',
+      ru: 'Сыграть в «Правду или действие» на раздевание со смелыми заданиями',
+    },
+    seedVotesA: 1297,
+    seedVotesB: 939,
+  },
+  {
+    id: 'spicy-32',
+    category: 'spicy',
+    optionA: {
+      en: 'Always know your partner\'s biggest secret fantasy',
+      ru: 'Узнать главную тайную фантазию своего партнёра',
+    },
+    optionB: {
+      en: 'Have your partner instantly know how to turn you on every time',
+      ru: 'Чтобы партнёр всегда безошибочно знал, как тебя завести',
+    },
+    seedVotesA: 572,
+    seedVotesB: 1110,
+  },
 ];

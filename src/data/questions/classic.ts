@@ -253,4 +253,200 @@ export const CLASSIC_QUESTIONS: Question[] = [
     seedVotesA: 1090,
     seedVotesB: 1030,
   },
+  {
+    id: 'classic-19',
+    category: 'classic',
+    optionA: {
+      en: 'Master one thing to perfection',
+      ru: 'Довести одно дело до совершенства',
+    },
+    optionB: {
+      en: 'Be pretty good at almost everything',
+      ru: 'Неплохо разбираться почти во всём',
+    },
+    seedVotesA: 932,
+    seedVotesB: 1050,
+  },
+  {
+    id: 'classic-20',
+    category: 'classic',
+    optionA: {
+      en: 'Get $1,000,000 right now',
+      ru: 'Получить миллион долларов прямо сейчас',
+    },
+    optionB: {
+      en: 'Get $5,000 every month for the rest of your life',
+      ru: 'Получать по 5000 долларов каждый месяц всю жизнь',
+    },
+    seedVotesA: 977,
+    seedVotesB: 1349,
+  },
+  {
+    id: 'classic-21',
+    category: 'classic',
+    optionA: {
+      en: 'Never need to sleep again',
+      ru: 'Больше никогда не нуждаться во сне',
+    },
+    optionB: {
+      en: 'Never feel tired after just 3 hours of sleep',
+      ru: 'Высыпаться полностью всего за 3 часа',
+    },
+    seedVotesA: 648,
+    seedVotesB: 552,
+  },
+  {
+    id: 'classic-22',
+    category: 'classic',
+    optionA: {
+      en: 'Travel anywhere in the world for free, but only alone',
+      ru: 'Бесплатно путешествовать по всему миру, но всегда в одиночку',
+    },
+    optionB: {
+      en: 'Take one dream trip a year with anyone you want',
+      ru: 'Ездить раз в год в идеальный отпуск с кем захочешь',
+    },
+    seedVotesA: 810,
+    seedVotesB: 1322,
+  },
+  {
+    id: 'classic-23',
+    category: 'classic',
+    optionA: {
+      en: 'Pause time for 10 minutes once a day',
+      ru: 'Останавливать время на 10 минут раз в день',
+    },
+    optionB: {
+      en: 'Rewind time by 2 minutes whenever you want',
+      ru: 'Отматывать время на 2 минуты назад, когда захочешь',
+    },
+    seedVotesA: 541,
+    seedVotesB: 1204,
+  },
+  {
+    id: 'classic-24',
+    category: 'classic',
+    optionA: {
+      en: 'Live in a big city with everything nearby',
+      ru: 'Жить в мегаполисе, где всё под рукой',
+    },
+    optionB: {
+      en: 'Live in a quiet house by the sea or mountains',
+      ru: 'Жить в тихом доме у моря или в горах',
+    },
+    seedVotesA: 631,
+    seedVotesB: 804,
+  },
+  {
+    id: 'classic-25',
+    category: 'classic',
+    optionA: {
+      en: 'Always know when someone is lying to you',
+      ru: 'Всегда знать, когда тебе врут',
+    },
+    optionB: {
+      en: 'Always get away with any lie you tell',
+      ru: 'Уметь соврать так, чтобы тебе всегда верили',
+    },
+    seedVotesA: 1828,
+    seedVotesB: 860,
+  },
+  {
+    id: 'classic-26',
+    category: 'classic',
+    optionA: {
+      en: 'Never get stuck in traffic or lines again',
+      ru: 'Больше никогда не стоять в пробках и очередях',
+    },
+    optionB: {
+      en: 'Never get sick with a cold or flu again',
+      ru: 'Больше никогда не болеть простудой и гриппом',
+    },
+    seedVotesA: 590,
+    seedVotesB: 615,
+  },
+  {
+    id: 'classic-27',
+    category: 'classic',
+    optionA: {
+      en: 'Visit 100 years in the past for a week',
+      ru: 'На неделю отправиться на 100 лет в прошлое',
+    },
+    optionB: {
+      en: 'Visit 100 years in the future for a week',
+      ru: 'На неделю отправиться на 100 лет в будущее',
+    },
+    seedVotesA: 632,
+    seedVotesB: 1123,
+  },
+  {
+    id: 'classic-28',
+    category: 'classic',
+    optionA: {
+      en: 'Lose all your photos from the last 5 years',
+      ru: 'Потерять все свои фото за последние 5 лет',
+    },
+    optionB: {
+      en: 'Never be able to take a photo again',
+      ru: 'Больше никогда не иметь возможности делать фото',
+    },
+    seedVotesA: 1083,
+    seedVotesB: 753,
+  },
+  {
+    id: 'classic-29',
+    category: 'classic',
+    optionA: {
+      en: 'Have a job you love with an average salary',
+      ru: 'Любить свою работу и получать среднюю зарплату',
+    },
+    optionB: {
+      en: 'Have a boring job that pays 5 times more',
+      ru: 'Работать на скучной работе за зарплату в 5 раз выше',
+    },
+    seedVotesA: 944,
+    seedVotesB: 712,
+  },
+  {
+    id: 'classic-30',
+    category: 'classic',
+    optionA: {
+      en: 'Always have perfect weather wherever you go',
+      ru: 'Всегда попадать в идеальную погоду, куда бы ты ни поехал',
+    },
+    optionB: {
+      en: 'Always get free upgrades on flights and hotels',
+      ru: 'Всегда бесплатно получать бизнес-класс и лучшие номера в отелях',
+    },
+    seedVotesA: 1048,
+    seedVotesB: 1230,
+  },
+  {
+    id: 'classic-31',
+    category: 'classic',
+    optionA: {
+      en: 'Give up music for a whole year',
+      ru: 'На целый год отказаться от музыки',
+    },
+    optionB: {
+      en: 'Give up movies and TV shows for a whole year',
+      ru: 'На целый год отказаться от фильмов и сериалов',
+    },
+    seedVotesA: 383,
+    seedVotesB: 936,
+  },
+  {
+    id: 'classic-32',
+    category: 'classic',
+    optionA: {
+      en: 'Have a photographic memory for everything you read',
+      ru: 'Идеально запоминать всё, что ты читаешь',
+    },
+    optionB: {
+      en: 'Be able to erase any bad memory you want',
+      ru: 'Уметь стирать любые неприятные воспоминания',
+    },
+    seedVotesA: 1538,
+    seedVotesB: 792,
+  },
 ];
