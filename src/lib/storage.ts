@@ -6,6 +6,7 @@ import type {
   UserState,
   VoteChoice,
 } from '../types/game';
+import { isValidQuestionId } from './questionId';
 
 export const STORAGE_KEY = 'wyr_en_ru_state_v1';
 export const STATE_VERSION = 2;
@@ -31,9 +32,6 @@ const VALID_CATEGORIES = new Set<CategoryId>([
   'food',
   'spicy',
 ]);
-
-const VALID_QUESTION_ID_RE =
-  /^(?:classic|deep|absurd|couples|humor|food|spicy)-(?:\d{2}|wyr-\d{4})$/;
 
 let memoryFallbackState: UserState | null = null;
 
@@ -122,10 +120,7 @@ function sanitizeVotes(value: unknown): Record<string, VoteChoice> {
   }
   const sanitized: Record<string, VoteChoice> = {};
   for (const [key, choice] of Object.entries(value)) {
-    if (
-      VALID_QUESTION_ID_RE.test(key) &&
-      (choice === 'A' || choice === 'B')
-    ) {
+    if (isValidQuestionId(key) && (choice === 'A' || choice === 'B')) {
       sanitized[key] = choice;
     }
   }
@@ -138,7 +133,7 @@ function sanitizeFavorites(value: unknown): string[] {
     new Set(
       value.filter(
         (item): item is string =>
-          typeof item === 'string' && VALID_QUESTION_ID_RE.test(item)
+          typeof item === 'string' && isValidQuestionId(item)
       )
     )
   );

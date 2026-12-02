@@ -18,6 +18,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "scripts" / "data"
 CATEGORIES = {"classic", "deep", "absurd", "couples", "humor", "food", "spicy"}
+QUESTION_ID_RE = re.compile(
+    r"^(classic|deep|absurd|couples|humor|food|spicy)-(?:\d{2,3}|(?:wyr-\d{4}|exp-\d{4,5}))$"
+)
 
 BANNED_EN_RE = re.compile(
     r"\b("
@@ -56,6 +59,28 @@ def strip_ru_quotes(text: str) -> str:
     return re.sub(r"«[^»]*»", "", text)
 
 
+def load_starter_pairs() -> set[tuple[str, str, str, str]]:
+    """Loads starter EN pairs so compiled packs never collide with starter decks."""
+    pairs: set[tuple[str, str, str, str]] = set()
+    q_dir = ROOT / "src" / "data" / "questions"
+    block_re = re.compile(
+        r"optionA:\s*\{\s*en:\s*'((?:\\'|[^'])+)'[\s\S]*?"
+        r"optionB:\s*\{\s*en:\s*'((?:\\'|[^'])+)'",
+        re.MULTILINE,
+    )
+    for cat in CATEGORIES:
+        ts_path = q_dir / f"{cat}.ts"
+        if not ts_path.exists():
+            continue
+        content = ts_path.read_text(encoding="utf-8")
+        for a_en, b_en in block_re.findall(content):
+            a_clean = a_en.replace("\\'", "'").strip().lower()
+            b_clean = b_en.replace("\\'", "'").strip().lower()
+            pairs.add((cat, "", a_clean, b_clean))
+            pairs.add((cat, "", b_clean, a_clean))
+    return pairs
+
+
 def main() -> int:
     compiled_path = DATA_DIR / "compiled_questions.json"
     if not compiled_path.exists():
@@ -67,13 +92,17 @@ def main() -> int:
     warnings: list[dict] = []
 
     seen_ids: set[str] = set()
-    seen_pairs: set[tuple[str, str, str, str]] = set()
+    seen_pairs: set[tuple[str, str, str, str]] = load_starter_pairs()
 
     for q in compiled:
         qid = q["id"]
         cat = q["category"]
         if cat not in CATEGORIES:
             errors.append({"id": qid, "reason": f"invalid_category:{cat}"})
+            continue
+        id_match = QUESTION_ID_RE.match(qid)
+        if not id_match or id_match.group(1) != cat:
+            errors.append({"id": qid, "reason": f"invalid_id_format:{qid}"})
             continue
 
         if qid in seen_ids:

@@ -1,5 +1,6 @@
 import type { CategoryId, Question } from '../../types/game';
 import type { CompactQuestionPack, CompactQuestionTuple } from '../../types/packs';
+import { inferCategoryFromQuestionId } from '../../lib/questionId';
 import { CATEGORY_TOTAL_COUNTS, PACK_IMPORTED_COUNTS } from '../packs/meta';
 import { ABSURD_QUESTIONS } from './absurd';
 import { CLASSIC_QUESTIONS } from './classic';
@@ -42,20 +43,11 @@ export const TOTAL_QUESTION_COUNT = Object.values(CATEGORY_TOTAL_COUNTS).reduce(
 export const PUBLIC_QUESTION_COUNT =
   TOTAL_QUESTION_COUNT - CATEGORY_TOTAL_COUNTS.spicy;
 
-const ID_CATEGORY_RE =
-  /^(classic|deep|absurd|couples|humor|food|spicy)-(?:\d{2}|wyr-\d{4})$/;
-
 const loadedByCategory: Partial<Record<CategoryId, Question[]>> = {};
 const inflightLoads: Partial<Record<CategoryId, Promise<Question[]>>> = {};
 const loadedById: Record<string, Question> = { ...EXISTING_QUESTIONS_BY_ID };
 
-/**
- * Infers a question's category directly from its canonical ID prefix.
- */
-export function inferCategoryFromQuestionId(id: string): CategoryId | null {
-  const match = ID_CATEGORY_RE.exec(id);
-  return match ? (match[1] as CategoryId) : null;
-}
+export { inferCategoryFromQuestionId };
 
 /**
  * Hydrates a compact indexed pack into full Question objects and merges existing category entries.

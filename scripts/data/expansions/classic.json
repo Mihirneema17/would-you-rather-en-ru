@@ -1,0 +1,4268 @@
+{
+  "standalone": [
+    {
+      "prompt": null,
+      "a": {
+        "en": "Work a strict 4-day week in the office with zero overtime",
+        "ru": "Работать 4 дня в неделю в офисе строго без переработок"
+      },
+      "b": {
+        "en": "Work 5 days fully remote from any country you choose",
+        "ru": "Работать 5 дней полностью удалённо из любой страны на выбор"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have an AI handle all your emails and scheduling flawlessly",
+        "ru": "Отдать ИИ всю почту и планирование расписания без ошибок"
+      },
+      "b": {
+        "en": "Have an AI cook every meal based on your cravings and macros",
+        "ru": "Отдать ИИ готовку всей еды под твой вкус и норму калорий"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get $500 every Friday for the rest of your life",
+        "ru": "Получать по 500 долларов каждую пятницу всю жизнь"
+      },
+      "b": {
+        "en": "Receive $400,000 tax-free in your account this morning",
+        "ru": "Получить 400 000 долларов без налогов на счёт уже сегодня утром"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Fall asleep within two minutes every single night",
+        "ru": "Засыпать за две минуты каждый вечер без ворочаний"
+      },
+      "b": {
+        "en": "Wake up at 6 AM sharp feeling fresh without an alarm",
+        "ru": "Просыпаться ровно в 6 утра бодрым и без будильника"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Erase all your personal data from every search engine forever",
+        "ru": "Навсегда удалить все личные данные из любых поисковиков"
+      },
+      "b": {
+        "en": "Get hyper-accurate recommendations for every movie, trip, and purchase",
+        "ru": "Получать идеально точные рекомендации фильмов, поездок и покупок"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never pay for public transit, trains, or rideshares again",
+        "ru": "Больше никогда не платить за метро, поезда и такси"
+      },
+      "b": {
+        "en": "Never pay a single utility, phone, or internet bill again",
+        "ru": "Больше никогда не платить за коммуналку, связь и интернет"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a sunlit 45-square-meter studio in your favorite city center",
+        "ru": "Жить в светлой студии 45 метров в самом центре любимого города"
+      },
+      "b": {
+        "en": "Live in a spacious three-bedroom house 40 minutes outside town",
+        "ru": "Жить в просторном доме с тремя спальнями в 40 минутах от города"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never forget anyone's name or face after meeting once",
+        "ru": "Никогда не забывать имя и лицо человека после первой встречи"
+      },
+      "b": {
+        "en": "Always spot a bad deal or scam contract within ten seconds",
+        "ru": "За десять секунд замечать подвох в любой сделке или договоре"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take three separate two-week vacations every single year",
+        "ru": "Брать три отдельных отпуска по две недели каждый год"
+      },
+      "b": {
+        "en": "Take one full three-month sabbatical every two years",
+        "ru": "Уходить в полноценный трёхмесячный отпуск каждые два года"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have zero ads on every website and screen for life",
+        "ru": "Навсегда убрать всю рекламу со всех сайтов и экранов"
+      },
+      "b": {
+        "en": "Never wait on hold with customer support ever again",
+        "ru": "Больше никогда не ждать ответа в службах поддержки"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Speak three extra languages conversationally right now",
+        "ru": "Сразу заговорить на трёх новых языках на разговорном уровне"
+      },
+      "b": {
+        "en": "Read twice as fast while remembering nearly everything",
+        "ru": "Читать вдвое быстрее и запоминать почти всё прочитанное"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get a 30% salary raise on your current team and schedule",
+        "ru": "Получить прибавку 30% к зарплате при нынешнем графике и команде"
+      },
+      "b": {
+        "en": "Keep your current pay while cutting your weekly hours by 30%",
+        "ru": "Сохранить прежнюю зарплату и сократить рабочую неделю на 30%"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your phone and laptop battery never drop below 50%",
+        "ru": "Чтобы заряд телефона и ноутбука никогда не падал ниже 50%"
+      },
+      "b": {
+        "en": "Always get crystal-clear gigabit Wi-Fi even in remote cabins",
+        "ru": "Всегда ловить быстрый гигабитный Wi-Fi даже в глухом лесу"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never spill coffee, sauce, or wine on your clothes again",
+        "ru": "Больше никогда не проливать на одежду кофе, соус или вино"
+      },
+      "b": {
+        "en": "Never stub your toe, step in puddles, or bite your cheek again",
+        "ru": "Больше никогда не ударяться мизинцем, не наступать в лужи и не прикусывать щёку"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Use cash-only offline payments with total financial privacy",
+        "ru": "Платить только наличными офлайн ради полной приватности"
+      },
+      "b": {
+        "en": "Use instant biometric tap-to-pay with 5% cashback on everything",
+        "ru": "Платить в одно касание по лицу с кэшбэком 5% на любые покупки"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have an honest AI life coach that calls out your excuses gently",
+        "ru": "Иметь честного ИИ-наставника, который мягко подмечает твои отговорки"
+      },
+      "b": {
+        "en": "Have an AI assistant that automates all boring tax and admin forms",
+        "ru": "Иметь ИИ-помощника, который заполняет все скучные анкеты и налоги"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Own one paid-off apartment in your hometown with zero mortgage",
+        "ru": "Иметь одну свою квартиру в родном городе полностью без ипотеки"
+      },
+      "b": {
+        "en": "Get free rent anywhere on Earth but never own property",
+        "ru": "Бесплатно снимать жильё в любой точке мира без права собственности"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Skip every airport security and customs line legally for life",
+        "ru": "Навсегда проходить контроль и таможню в аэропорту без очередей"
+      },
+      "b": {
+        "en": "Never experience jet lag or motion sickness on any trip",
+        "ru": "Никогда не страдать от джетлага и укачивания в поездках"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Maintain perfect posture and a pain-free back until age 90",
+        "ru": "Сохранить идеальную осанку и здоровую спину до 90 лет"
+      },
+      "b": {
+        "en": "Maintain 20/20 vision and healthy teeth without braces or fillings",
+        "ru": "Сохранить идеальное зрение и крепкие зубы без пломб и очков"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have zero meetings at work—only clean written updates",
+        "ru": "Работать совсем без созвонов — только по коротким текстовым сводкам"
+      },
+      "b": {
+        "en": "Have zero emails or Slack pings—only two short calls a day",
+        "ru": "Работать без мессенджеров и почты — только два коротких созвона в день"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get 20 minutes of workout results from every 5 minutes of movement",
+        "ru": "Получать эффект 20-минутной тренировки за каждые 5 минут разминки"
+      },
+      "b": {
+        "en": "Genuinely crave healthy homemade meals over fast food",
+        "ru": "Искренне хотеть здоровой домашней еды сильнее, чем фастфуда"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a walkable European town where cars are banned downtown",
+        "ru": "Жить в пешеходном европейском городке без машин в центре"
+      },
+      "b": {
+        "en": "Live in a quiet cabin with a private trail into national parkland",
+        "ru": "Жить в тихом доме со своей тропинкой прямо в национальный парк"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your paycheck automatically double every five years forever",
+        "ru": "Чтобы твоя зарплата автоматически удваивалась каждые пять лет"
+      },
+      "b": {
+        "en": "Never pay income tax, sales tax, or property tax again",
+        "ru": "Больше никогда не платить налог на доход, покупки и жильё"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always guess the exact time within one minute without checking a clock",
+        "ru": "Всегда точно чувствовать время с точностью до минуты без часов"
+      },
+      "b": {
+        "en": "Always find lost keys, glasses, or earbuds in under five seconds",
+        "ru": "Находить потерянные ключи, очки или наушники меньше чем за пять секунд"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Give up all social media feeds forever—keep only 1-on-1 messaging",
+        "ru": "Навсегда отказаться от соцсетей и оставить только личные чаты"
+      },
+      "b": {
+        "en": "Give up all streaming video platforms forever—keep only live cinema",
+        "ru": "Навсегда отказаться от стримингов и смотреть фильмы только в кино"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Retire comfortably at 48 on a modest, peaceful budget",
+        "ru": "Спокойно выйти на пенсию в 48 лет со скромным, но надёжным бюджетом"
+      },
+      "b": {
+        "en": "Work three-day weeks you genuinely enjoy until age 68 in luxury",
+        "ru": "Работать три дня в неделю на любимом деле до 68 лет в полном достатке"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never get bitten by mosquitoes, ticks, or wasps ever again",
+        "ru": "Чтобы тебя больше никогда не кусали комары, клещи и осы"
+      },
+      "b": {
+        "en": "Never get sunburned or windburned even without sunscreen",
+        "ru": "Никогда не обгорать на солнце и не обветриваться даже без крема"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Receive a $100 bill whenever you finish reading a full book",
+        "ru": "Получать 100 долларов за каждую дочитанную до конца книгу"
+      },
+      "b": {
+        "en": "Receive $10 for every kilometer you walk or run outdoors",
+        "ru": "Получать 10 долларов за каждый километр прогулки или пробежки на улице"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have an AI filter out all clickbait, outrage, and fake news before you see it",
+        "ru": "Чтобы ИИ скрывал весь кликбейт, фейки и токсичные новости до показа"
+      },
+      "b": {
+        "en": "Have an AI summarize every two-hour podcast or meeting into three accurate bullets",
+        "ru": "Чтобы ИИ сжимал любой двухчасовой созвон или подкаст в три точных тезиса"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always get the quietest corner table in every busy restaurant",
+        "ru": "Всегда получать самый тихий угловой столик в любом шумном ресторане"
+      },
+      "b": {
+        "en": "Always get the best acoustic seat at every concert and theater",
+        "ru": "Всегда сидеть на местах с лучшим звуком на любом концерте и в театре"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Instantly pack any suitcase cleanly in two minutes with zero wrinkles",
+        "ru": "Собирать чемодан за две минуты идеально ровно и без единой складки"
+      },
+      "b": {
+        "en": "Never exceed airline carry-on limits no matter how much you bring",
+        "ru": "Всегда умещать любые вещи в ручную кладь без доплат и перевеса"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your morning focus peak naturally from 6 AM to noon",
+        "ru": "Ловить пик концентрации каждое утро с 6 до 12 без кофе"
+      },
+      "b": {
+        "en": "Have quiet, effortless evening creativity from 6 PM to midnight",
+        "ru": "Ловить лёгкое вдохновение каждый вечер с 6 до полуночи без усталости"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Know instantly if a house or apartment has hidden mold or noisy neighbors",
+        "ru": "С порога чувствовать в любой квартире скрытую плесень и шумных соседей"
+      },
+      "b": {
+        "en": "Know instantly if a used car has hidden mechanical trouble before buying",
+        "ru": "С первого взгляда видеть скрытые поломки любой подержанной машины"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend 25% of every year living in a different temporary city",
+        "ru": "Проводить четверть каждого года в новом городе на время"
+      },
+      "b": {
+        "en": "Put down deep roots in one town where every café knows your order",
+        "ru": "Пустить корни в одном городе, где в каждой кофейне знают твой заказ"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Make zero impulsive purchases for the next ten years",
+        "ru": "Не совершать ни одной импульсивной покупки следующие десять лет"
+      },
+      "b": {
+        "en": "Always sell items you outgrow for 90% of what you paid",
+        "ru": "Всегда продавать ненужные вещи за 90% от их первоначальной цены"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have every text message read in the exact warm or joking tone intended",
+        "ru": "Точно слышать в каждом сообщении шутку, тепло или раздражение автора"
+      },
+      "b": {
+        "en": "Never accidentally send a message to the wrong chat or hit Reply All",
+        "ru": "Никогда случайно не отправлять сообщение не в тот чат или всем сразу"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep all your childhood memories vivid like yesterday",
+        "ru": "Помнить всё детство ярко и чётко, будто это было вчера"
+      },
+      "b": {
+        "en": "Have laser-sharp short-term focus for names, tasks, and numbers",
+        "ru": "Иметь острую оперативную память на имена, задачи и цифры"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get a completely paid-off electric car replaced every five years",
+        "ru": "Получать новый оплаченный электромобиль каждые пять лет"
+      },
+      "b": {
+        "en": "Get a $1,000 monthly travel credit for trains, flights, and ferries",
+        "ru": "Получать по 1000 долларов в месяц только на поезда, паромы и перелёты"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never feel embarrassed after an awkward social slip-up",
+        "ru": "Никогда не краснеть и не прокручивать в голове неловкие фразы"
+      },
+      "b": {
+        "en": "Always sense when a friend genuinely needs a check-in call",
+        "ru": "Всегда вовремя чувствовать, когда другу правда нужен твой звонок"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Use an ultra-fast AI tutor that teaches you any hard skill in half the time",
+        "ru": "Заниматься с умным ИИ-тренером и осваивать любой сложный навык вдвое быстрее"
+      },
+      "b": {
+        "en": "Learn directly from a supportive world-class human mentor once a week",
+        "ru": "Раз в неделю учиться лично у крутого наставника в живом общении"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have zero seasonal allergies or dusty-room sneezes ever again",
+        "ru": "Навсегда забыть про сезонную аллергию и чихание от пыли"
+      },
+      "b": {
+        "en": "Never catch a stomach bug or food poisoning while traveling",
+        "ru": "Никогда не травиться уличной едой и не ловить расстройство в поездках"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your personal inbox stay clean with only five messages a week",
+        "ru": "Получать на личную почту максимум пять нужных писем в неделю"
+      },
+      "b": {
+        "en": "Have every package and document you mail arrive with zero hassle",
+        "ru": "Чтобы любые твои посылки и документы доходили мгновенно и без потерь"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Earn steady passive dividends covering rent and groceries only",
+        "ru": "Получать стабильный пассивный доход ровно на жильё и продукты"
+      },
+      "b": {
+        "en": "Earn double your current salary for eight years then retire at zero debt",
+        "ru": "Получать двойную зарплату восемь лет, а затем уйти на покой без долгов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Own a sleek smart home that fixes small glitches silently on its own",
+        "ru": "Жить в умном доме, который тихо чинит мелкие сбои сам по себе"
+      },
+      "b": {
+        "en": "Live in a simple analog cabin with mechanical locks and zero apps",
+        "ru": "Жить в простом аналоговом доме с обычными замками и без единого приложения"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be naturally calm and clear-voiced whenever conflict heats up",
+        "ru": "Сохранять спокойный и уверенный голос в любом жарком споре"
+      },
+      "b": {
+        "en": "Walk away effortlessly from arguments you do not need to win",
+        "ru": "С лёгкостью выходить из бессмысленных споров, где нечего доказывать"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have every restaurant bill split fairly in seconds without awkwardness",
+        "ru": "Чтобы любой счёт в компании делился честно за секунду и без неловкости"
+      },
+      "b": {
+        "en": "Always pick the single best dish on any unfamiliar menu",
+        "ru": "Всегда безошибочно угадывать самое вкусное блюдо в незнакомом меню"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get paid your full hourly rate for every hour spent commuting",
+        "ru": "Получать полную часовую ставку за каждую минуту дороги на работу"
+      },
+      "b": {
+        "en": "Live five minutes on foot from a bright, inspiring studio office",
+        "ru": "Жить в пяти минутах пешком от светлого и уютного офиса"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Recover completely from a bad night's sleep with one 20-minute nap",
+        "ru": "Полностью восстанавливаться после бессонной ночи за 20 минут дневного сна"
+      },
+      "b": {
+        "en": "Never feel that heavy afternoon slump at 3 PM ever again",
+        "ru": "Никогда больше не чувствовать тяжёлую сонливость после обеда в три часа"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a city with cheap high-speed trains to twenty coastal towns",
+        "ru": "Жить в городе, откуда дешёвые скоростные поезда идут к двадцати курортам"
+      },
+      "b": {
+        "en": "Live in a mountain valley with hot springs and starry dark skies",
+        "ru": "Жить в горной долине с тёплыми источниками и звёздным небом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never lose a photo, document, or creative project to a dead drive",
+        "ru": "Никогда не терять фото, файлы и проекты из-за сломанного диска"
+      },
+      "b": {
+        "en": "Never have a single account hacked, phished, or locked out",
+        "ru": "Чтобы ни один твой аккаунт никогда не взломали и не заблокировали"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Save 25% of every dollar you earn automatically without feeling squeezed",
+        "ru": "Откладывать четверть любого дохода на автомате и без ощущения экономии"
+      },
+      "b": {
+        "en": "Double your money safely every seven years no matter the market",
+        "ru": "Надёжно удваивать накопления каждые семь лет при любой экономике"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always hit the exact right temperature in the shower in one second",
+        "ru": "Выставлять идеальную температуру воды в душе за одну секунду"
+      },
+      "b": {
+        "en": "Always have crisp, hotel-fresh bedsheets without ever changing them",
+        "ru": "Спать на свежем хрустящем постельном белье, никогда его не перестилая"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Master woodworking, plumbing, and home electrical repairs overnight",
+        "ru": "За одну ночь научиться плотничать, чинить краны и электрику дома"
+      },
+      "b": {
+        "en": "Master personal finance, taxes, and contract negotiation overnight",
+        "ru": "За одну ночь разобраться в инвестициях, налогах и выгодных сделках"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Only pay for streaming, software, and gym on days you actually use them",
+        "ru": "Платить за подписки, софт и спортзал только в те дни, когда ими пользуешься"
+      },
+      "b": {
+        "en": "Get every paid subscription bundled for $15 a month forever",
+        "ru": "Объединить вообще все платные подписки в один тариф за 15 долларов в месяц"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Know three weeks in advance whenever a friend's plans will cancel",
+        "ru": "За три недели знать, какие планы друзей точно сорвутся"
+      },
+      "b": {
+        "en": "Never have anyone flake on dinner or a trip at the last minute",
+        "ru": "Чтобы никто и никогда не отменял встречу или поездку в последний момент"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Let an AI draft all your resumes, cover letters, and difficult emails",
+        "ru": "Доверить ИИ составление резюме и самых трудных рабочих писем"
+      },
+      "b": {
+        "en": "Write everything yourself in half the time with zero writer's block",
+        "ru": "Писать любые тексты самому вдвое быстрее и без ступора"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Enjoy crisp autumn weather for eight months of the year",
+        "ru": "Жить в сухой золотой осени восемь месяцев в году"
+      },
+      "b": {
+        "en": "Enjoy warm breezy spring weather for eight months of the year",
+        "ru": "Жить в тёплой цветущей весне восемь месяцев в году"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get an automatic 15% discount on every flight, hotel, and train ticket",
+        "ru": "Получать постоянную скидку 15% на все билеты и отели"
+      },
+      "b": {
+        "en": "Always get free cancellation and full refunds up to an hour before travel",
+        "ru": "Всегда бесплатно отменять бронь и билеты вплоть до часа до выезда"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Cut your screen time in half effortlessly without missing anything important",
+        "ru": "Легко сократить экранное время вдвое и ничего важного не упустить"
+      },
+      "b": {
+        "en": "Finish every creative side project you start instead of shelving it",
+        "ru": "Доводить до конца каждый свой творческий проект, не бросая на полпути"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always pick the fastest grocery checkout line and highway lane",
+        "ru": "Всегда вставать в самую быструю кассу в магазине и ряд на дороге"
+      },
+      "b": {
+        "en": "Always find a shaded legal parking spot within thirty seconds",
+        "ru": "Всегда находить свободное место в тени для парковки за полминуты"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Own zero clutter—every single item you keep sparks genuine usefulness",
+        "ru": "Жить без хлама — вокруг тебя только по-настоящему нужные вещи"
+      },
+      "b": {
+        "en": "Have a giant organized workshop attic for every hobby you ever try",
+        "ru": "Иметь огромную аккуратную мастерскую под крышей для любых хобби"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live without a smartphone until noon every single day",
+        "ru": "Обходиться без смартфона до самого полудня каждый день"
+      },
+      "b": {
+        "en": "Power down all screens completely after 8 PM every single night",
+        "ru": "Выключать абсолютно все экраны после восьми вечера каждый день"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Receive honest career advice from your future 70-year-old self once",
+        "ru": "Один раз получить честный карьерный совет от себя 70-летнего"
+      },
+      "b": {
+        "en": "Receive a detailed list of the three happiest habits in your future life",
+        "ru": "Узнать три привычки, которые сделают тебя счастливее всего в будущем"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never worry about dental bills, crowns, or fillings for life",
+        "ru": "Навсегда забыть про счета от стоматолога, коронки и пломбы"
+      },
+      "b": {
+        "en": "Never pull a muscle, sprain an ankle, or get shin splints again",
+        "ru": "Больше никогда не растягивать мышцы и не подворачивать лодыжку"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Work at a high-trust startup where you own big projects and big upside",
+        "ru": "Работать в амбициозном стартапе с крупными задачами и долей в прибыли"
+      },
+      "b": {
+        "en": "Work at a calm, profitable company where nobody messages after 5 PM",
+        "ru": "Работать в спокойной стабильной компании, где никто не пишет после пяти"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never have a package stolen or misdelivered anywhere you live",
+        "ru": "Чтобы ни одна твоя посылка никогда не пропадала и не уезжала не туда"
+      },
+      "b": {
+        "en": "Never deal with loud leaf blowers, construction, or barking outside at 7 AM",
+        "ru": "Никогда не слышать под окнами перфоратор, газонокосилку и лай в 7 утра"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep a sharp, reliable camera eye that catches stunning candid shots",
+        "ru": "Интуитивно ловить шикарные живые кадры даже на обычный телефон"
+      },
+      "b": {
+        "en": "Have a warm, steady voice that holds any dinner table's attention",
+        "ru": "Иметь тёплый уверенный голос, который приятно слушать за любым столом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Start every workday at 7 AM and be completely free by 1 PM",
+        "ru": "Начинать работу в 7 утра и полностью освобождаться к часу дня"
+      },
+      "b": {
+        "en": "Start every workday at noon and finish peacefully at 6 PM",
+        "ru": "Начинать работу ровно в полдень и спокойно заканчивать в 6 вечера"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always receive crisp, honest feedback when something in your work is off",
+        "ru": "Всегда получать честную и понятную обратную связь без обиняков"
+      },
+      "b": {
+        "en": "Always get clear praise and fair credit whenever you nail a tough job",
+        "ru": "Всегда получать справедливое признание и похвалу за сложную работу"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Trade your social media reach for complete offline anonymity",
+        "ru": "Обменять любые охваты в сети на полную невидимость в интернете"
+      },
+      "b": {
+        "en": "Keep one small loyal audience of 5,000 people who fund your passion project",
+        "ru": "Иметь небольшую верную аудиторию в 5000 человек, которая поддерживает твоё дело"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have an endless supply of ripe avocados, berries, and fresh herbs",
+        "ru": "Всегда иметь дома спелое авокадо, свежие ягоды и ароматную зелень"
+      },
+      "b": {
+        "en": "Never have leftovers spoil in your fridge before you eat them",
+        "ru": "Чтобы готовая еда и продукты в твоём холодильнике никогда не портились"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Speak politely and persuasively enough to halve unfair bills on a call",
+        "ru": "Уметь спокойно договориться по телефону и снизить завышенный счёт вдвое"
+      },
+      "b": {
+        "en": "Spot hidden fees and fine-print traps in any contract immediately",
+        "ru": "Мгновенно видеть скрытые комиссии и ловушки мелким шрифтом в договоре"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend every Sunday in total quiet with books, tea, and long walks",
+        "ru": "Проводить каждое воскресенье в полной тишине с книгой, чаем и прогулкой"
+      },
+      "b": {
+        "en": "Spend every Sunday hosting lively potlucks with friends and family",
+        "ru": "Проводить каждое воскресенье за шумным большим ужином с друзьями и родными"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get $1,000 a month earmarked purely for spontaneous gifts and surprises",
+        "ru": "Получать по 1000 долларов в месяц строго на подарки и сюрпризы другим"
+      },
+      "b": {
+        "en": "Get $500 a month earmarked purely for live shows, books, and classes",
+        "ru": "Получать по 500 долларов в месяц строго на концерты, книги и курсы"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never experience another hangover even after late celebrations",
+        "ru": "Никогда больше не страдать от похмелья даже после позднего праздника"
+      },
+      "b": {
+        "en": "Never experience caffeine jitters or a late-night espresso crash",
+        "ru": "Никогда не ловить тревожность или бессонницу от позднего кофе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your bike, car, or transit pass magically cover zero maintenance cost",
+        "ru": "Никогда не тратить ни копейки на ремонт велосипеда, машины или проезд"
+      },
+      "b": {
+        "en": "Have your home appliances and electronics never break for 20 years",
+        "ru": "Чтобы вся домашняя техника и гаджеты работали без поломок 20 лет"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Own a bright glass sunroom packed with thriving tropical plants",
+        "ru": "Иметь светлую стеклянную веранду, полную живых комнатных растений"
+      },
+      "b": {
+        "en": "Own a cozy wood-paneled library with a fireplace and deep armchairs",
+        "ru": "Иметь уютную библиотеку с камином и глубокими креслами"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be able to switch smoothly from work brain to relaxed weekend mode in seconds",
+        "ru": "За пару секунд переключать мозг с рабочих задач на спокойный отдых"
+      },
+      "b": {
+        "en": "Drop straight into deep focus within 60 seconds of sitting at your desk",
+        "ru": "Входить в глубокий рабочий поток ровно через минуту за столом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always get invited to warm, interesting dinner parties in new cities",
+        "ru": "Всегда получать приглашения на классные ужины с интересными людьми в новых городах"
+      },
+      "b": {
+        "en": "Always know the quiet hidden beach or viewpoint without tourists",
+        "ru": "Всегда знать тихий пляж или смотровую площадку, где нет туристов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have an AI automatically unsubscribe, cancel unused plans, and dispute fees",
+        "ru": "Чтобы ИИ сам отменял лишние подписки и оспаривал списания"
+      },
+      "b": {
+        "en": "Have an AI check every news claim against primary sources in real time",
+        "ru": "Чтобы ИИ на лету проверял любую новость по первоисточникам"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never forget where you parked, what floor you are on, or your locker code",
+        "ru": "Никогда не забывать, где припарковался, на какой этаж заехал и код от замка"
+      },
+      "b": {
+        "en": "Always remember birthdays, anniversaries, and thoughtful gift ideas on time",
+        "ru": "Всегда вовремя помнить дни рождения близких и удачные идеи для подарков"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep all your savings safe from inflation with a guaranteed 8% real yield",
+        "ru": "Защитить все сбережения от инфляции под твёрдые 8% реальной доходности"
+      },
+      "b": {
+        "en": "Get an instant zero-interest mortgage for any home you ever buy",
+        "ru": "Получить пожизненное право брать ипотеку строго под 0% годовых"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live ten minutes from an ocean surf beach with mild winters",
+        "ru": "Жить в десяти минутах от океана с мягкой зимой"
+      },
+      "b": {
+        "en": "Live ten minutes from alpine hiking trails and crisp mountain lakes",
+        "ru": "Жить в десяти минутах от альпийских троп и чистых горных озёр"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never have your voice crack or your mind go blank during a big talk",
+        "ru": "Чтобы голос не дрожал, а мысли не путались во время важного выступления"
+      },
+      "b": {
+        "en": "Write clear, memorable messages that people actually finish reading",
+        "ru": "Писать настолько ясные и живые тексты, что их всегда дочитывают до конца"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Trade smartwatches and fitness rings for effortless body awareness",
+        "ru": "Обменять фитнес-браслеты на точное природное чувство своего организма"
+      },
+      "b": {
+        "en": "Wear a sleek ring that accurately predicts colds 48 hours before symptoms",
+        "ru": "Носить умное кольцо, которое за двое суток точно предупреждает о простуде"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get two extra paid weeks off exclusively for slow solo travel",
+        "ru": "Получать две лишние недели оплачиваемого отпуска строго на неспешные поездки"
+      },
+      "b": {
+        "en": "Get every Friday afternoon off starting at 1 PM year-round",
+        "ru": "Освобождаться каждую пятницу ровно в час дня круглый год"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Hear crisp sound and clear lyrics without ringing ears after loud concerts",
+        "ru": "Не слышать звона в ушах после громких концертов и беречь слух"
+      },
+      "b": {
+        "en": "Block out annoying background chatter whenever you want to read",
+        "ru": "Мысленно отключать фоновый шум, когда хочешь спокойно почитать"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have every airport transfer and train connection align within ten minutes",
+        "ru": "Чтобы все пересадки между поездами и рейсами сходились за десять минут"
+      },
+      "b": {
+        "en": "Always get a free seat upgrade whenever a flight is longer than four hours",
+        "ru": "Всегда бесплатно лететь в бизнес-классе, если перелёт дольше четырёх часов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Turn a messy closet or desk tidy in five focused minutes without dread",
+        "ru": "Разбирать завалы на столе или в шкафу за пять минут без мучений"
+      },
+      "b": {
+        "en": "Keep your laundry basket empty automatically every Sunday night",
+        "ru": "Чтобы корзина для белья сама собой оставалась пустой к вечеру воскресенья"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have all your smart devices run locally on your own private server",
+        "ru": "Держать все умные устройства на собственном локальном сервере без облака"
+      },
+      "b": {
+        "en": "Have zero passwords ever—instant secure hardware key login everywhere",
+        "ru": "Навсегда забыть про пароли и входить везде одним надёжным ключом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend your twenties traveling lean and your forties settled in one home",
+        "ru": "Провести молодость в бюджетных поездках, а к сорока осесть в своём доме"
+      },
+      "b": {
+        "en": "Build your home base early and take luxury sabbaticals in your forties",
+        "ru": "Рано обустроить своё гнездо, а после сорока ездить в долгие отпуска с комфортом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Know instantly how to fix any slow computer or stubborn Wi-Fi router",
+        "ru": "Мгновенно понимать, почему тормозит компьютер или отваливается роутер"
+      },
+      "b": {
+        "en": "Know instantly how to soothe a crying baby or nervous dog",
+        "ru": "Мгновенно уметь успокоить плачущего малыша или испуганную собаку"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never have a favorite local café, bakery, or bookshop go out of business",
+        "ru": "Чтобы любимая кофейня, пекарня и книжный у дома никогда не закрывались"
+      },
+      "b": {
+        "en": "Always discover a neighborhood's best local spot within your first hour",
+        "ru": "За первый же час в новом районе находить лучшее местное заведение"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Receive $10,000 today only allowed for tools, courses, and health gear",
+        "ru": "Получить 10 000 долларов сегодня строго на учёбу, технику и здоровье"
+      },
+      "b": {
+        "en": "Receive $5,000 today with zero strings attached",
+        "ru": "Получить 5000 долларов сегодня вообще без каких-либо условий"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have muscles that never get sore two days after an intense hike or workout",
+        "ru": "Чтобы мышцы никогда не болели через день после долгого похода или зала"
+      },
+      "b": {
+        "en": "Have hands and feet that stay warm naturally even on freezing mornings",
+        "ru": "Чтобы руки и ноги всегда оставались тёплыми даже в морозное утро"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never lose an umbrella, water bottle, or favorite pair of sunglasses",
+        "ru": "Больше никогда не терять зонт, бутылку для воды и любимые очки"
+      },
+      "b": {
+        "en": "Never break a phone screen, laptop hinge, or coffee mug",
+        "ru": "Больше никогда не разбивать экран телефона, ноутбук и любимую кружку"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Work in a bright library-quiet office where everyone respects headphones",
+        "ru": "Работать в светлом тихом офисе, где все уважают наушники"
+      },
+      "b": {
+        "en": "Work in a lively creative studio with great coffee and spontaneous banter",
+        "ru": "Работать в живой творческой студии с вкусным кофе и тёплым общением"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be able to learn any musical piece by ear after hearing it twice",
+        "ru": "Подбирать любую мелодию на слух, прослушав её всего два раза"
+      },
+      "b": {
+        "en": "Sketch clean, expressive portraits and scenes effortlessly from memory",
+        "ru": "Легко рисовать живые портреты и пейзажи прямо по памяти"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have every hotel room you check into stay dead silent all night",
+        "ru": "Чтобы в любом отельном номере ночью стояла абсолютная тишина"
+      },
+      "b": {
+        "en": "Have every hotel bed feel tailored to your exact spine and pillow preference",
+        "ru": "Чтобы матрас и подушка в любом отеле идеально подходили твоей спине"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Give up algorithmic recommendations and pick everything by word of mouth",
+        "ru": "Отказаться от лент рекомендаций и выбирать всё только по советам друзей"
+      },
+      "b": {
+        "en": "Let an algorithm curate your week while keeping your data completely encrypted",
+        "ru": "Доверить подборки умному алгоритму, но с полным шифрованием данных"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have one spotless pair of sneakers that stays fresh and cushioned forever",
+        "ru": "Иметь одну идеальную пару кроссовок, которая не стаптывается и не пачкается"
+      },
+      "b": {
+        "en": "Have one lightweight jacket that adapts smoothly from 5°C to 22°C",
+        "ru": "Иметь одну лёгкую куртку, в которой комфортно и в +5, и в +22"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always arrive at the train platform 90 seconds before departure",
+        "ru": "Всегда подходить на платформу ровно за полторы минуты до поезда"
+      },
+      "b": {
+        "en": "Never wait more than two minutes at a café, bank, or doctor's office",
+        "ru": "Никогда не ждать дольше двух минут в кофейне, банке или клинике"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get an extra $250 a month only for local groceries and farmers markets",
+        "ru": "Получать по 250 долларов в месяц только на свежие продукты и рынки"
+      },
+      "b": {
+        "en": "Get an extra $250 a month only for restaurants and cozy cafés",
+        "ru": "Получать по 250 долларов в месяц только на рестораны и уютные кофейни"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Speak up clearly for your boundaries the first time without guilt",
+        "ru": "Спокойно и твёрдо обозначать личные границы с первого раза и без вины"
+      },
+      "b": {
+        "en": "Let minor daily rudeness roll off your back in under ten seconds",
+        "ru": "Отпускать мелкую грубость незнакомцев меньше чем за десять секунд"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Own a sleek city bike lane network connecting every place you go",
+        "ru": "Ездить по ровным безопасным велодорожкам в любую точку города"
+      },
+      "b": {
+        "en": "Have heated covered sidewalks and effortless 24/7 metro everywhere",
+        "ru": "Ходить по чистым крытым улицам и ездить на круглосуточном метро"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Remember every great dream with clear cinematic detail upon waking",
+        "ru": "Запоминать каждый яркий сон в деталях, как только проснулся"
+      },
+      "b": {
+        "en": "Sleep in deep, blank, dreamless calm from the second you close your eyes",
+        "ru": "Спать глубоким ровным сном без сновидений с первой же секунды"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have AI translate real-time speech into your earbuds seamlessly",
+        "ru": "Слышать мгновенный живой перевод любой речи прямо в наушниках"
+      },
+      "b": {
+        "en": "Speak two regional languages cleanly enough to pass as a local",
+        "ru": "Говорить на двух иностранных языках так чисто, чтобы сходить за местного"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get paid every single morning for the hours worked yesterday",
+        "ru": "Получать зарплату каждое утро за отработанные вчера часы"
+      },
+      "b": {
+        "en": "Get paid once a year in one huge January lump sum",
+        "ru": "Получать весь годовой доход одной крупной суммой в январе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always fold fitted sheets neatly and keep cables magically untangled",
+        "ru": "Аккуратно складывать простыни на резинке и не знать запутанных проводов"
+      },
+      "b": {
+        "en": "Always chop onions without tears and peel garlic in one shake",
+        "ru": "Резать лук без слёз и чистить чеснок одним движением руки"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a calm, distraction-free home workspace with natural north light",
+        "ru": "Иметь тихое рабочее место дома с ровным естественным светом"
+      },
+      "b": {
+        "en": "Have a free lifetime desk at the nicest coworking space in every city",
+        "ru": "Иметь бесплатный безлимит в лучшем коворкинге любого города"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Notice small thoughtful details in friends' lives and surprise them",
+        "ru": "Замечать мелкие желания друзей и вовремя радовать их точными подарками"
+      },
+      "b": {
+        "en": "Know instantly how to cheer someone up on an awful Tuesday",
+        "ru": "Безошибочно знать, как поднять человеку настроение в самый хмурый день"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep your biological stamina at age 27 while your hairline stays intact",
+        "ru": "Сохранить выносливость 27-летнего тела и густую шевелюру на всю жизнь"
+      },
+      "b": {
+        "en": "Sleep soundly without ever snoring, grinding teeth, or waking at 3 AM",
+        "ru": "Спать тихо, без храпа, скрежета зубами и внезапных пробуждений в три ночи"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Swap all notifications for one neat printed daily briefing at 8 AM",
+        "ru": "Заменить все уведомления на одну аккуратную бумажную сводку в 8 утра"
+      },
+      "b": {
+        "en": "Keep instant digital alerts only from your ten closest people",
+        "ru": "Получать мгновенные уведомления строго от десяти самых близких людей"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a historic stone apartment with creaky floors and 4-meter ceilings",
+        "ru": "Жить в старой каменной квартире с потолками под 4 метра"
+      },
+      "b": {
+        "en": "Live in a brand-new minimal flat with heated floors and soundproof glass",
+        "ru": "Жить в новой квартире с тёплым полом и идеальной шумоизоляцией"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take a guaranteed one-hour afternoon walk every single workday",
+        "ru": "Каждый рабочий день выходить на спокойную часовую прогулку днём"
+      },
+      "b": {
+        "en": "Finish work an hour earlier every day to cook or hit the gym",
+        "ru": "Заканчивать работу на час раньше, чтобы спокойно готовить или идти в зал"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be able to verify any online photo or video as real vs AI-generated",
+        "ru": "С первого взгляда отличать настоящее фото или видео от генерации ИИ"
+      },
+      "b": {
+        "en": "Have an AI that turns messy voice rambles into clear, polite action plans",
+        "ru": "Иметь ИИ, который превращает сбивчивые голосовые в чёткий план дел"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get free fresh flowers and artisan bread delivered every Saturday",
+        "ru": "Получать свежие цветы и ремесленный хлеб к двери каждую субботу"
+      },
+      "b": {
+        "en": "Get a clean car wash and full interior detail every other week for free",
+        "ru": "Бесплатно получать полную мойку и химчистку салона каждые две недели"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never accidentally overcook pasta, steak, or eggs again",
+        "ru": "Никогда больше не переваривать пасту, не пересушивать стейк и яйца"
+      },
+      "b": {
+        "en": "Always measure spices, salt, and sauces perfectly by eye",
+        "ru": "Всегда точно отмерять специи, соль и соусы на глаз"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a vibrant big city where you take trains everywhere",
+        "ru": "Жить в кипящем мегаполисе и передвигаться везде на метро и поездах"
+      },
+      "b": {
+        "en": "Live in a sunny coastal town of 30,000 where you bike everywhere",
+        "ru": "Жить в солнечном приморском городке на 30 тысяч человек и ездить на велике"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a subtle radar that warns you 30 seconds before awkward small talk",
+        "ru": "За 30 секунд чувствовать приближение неловкой светской болтовни"
+      },
+      "b": {
+        "en": "Have three natural, engaging icebreakers ready for any room",
+        "ru": "Всегда иметь в запасе три лёгкие темы для разговора в любой компании"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Receive $2,000 extra every birthday purely to spend on someone else",
+        "ru": "Получать по 2000 долларов на каждый день рождения только на подарки другим"
+      },
+      "b": {
+        "en": "Receive $1,000 extra every birthday purely to spend on yourself guilt-free",
+        "ru": "Получать по 1000 долларов на каждый день рождения строго на себя и без угрызений"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never have a flight delayed or canceled for the rest of your life",
+        "ru": "Чтобы ни один твой рейс за всю жизнь не задержали и не отменили"
+      },
+      "b": {
+        "en": "Never get stuck sitting near crying babies or loud speakers on trips",
+        "ru": "Всегда ехать в тишине — без плачущих малышей и громких видео рядом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep all your old text messages searchable and backed up privately",
+        "ru": "Хранить все старые переписки в удобном приватном архиве с поиском"
+      },
+      "b": {
+        "en": "Have messages older than a year vanish automatically for a lighter mind",
+        "ru": "Чтобы все чаты старше года исчезали сами ради лёгкости в голове"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Master speed-chess, mental arithmetic, and logic puzzles overnight",
+        "ru": "За ночь научиться отлично играть в шахматы и считать в уме"
+      },
+      "b": {
+        "en": "Master public speaking, storytelling, and sharp comedic timing overnight",
+        "ru": "За ночь освоить ораторское мастерство и идеальное чувство ритма в шутках"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a home where natural cross-breezes keep rooms cool all summer",
+        "ru": "Жить в доме, где свежий сквозняк держит приятную прохладу всё лето"
+      },
+      "b": {
+        "en": "Live in a home with radiant heated stone floors all winter",
+        "ru": "Жить в доме с мягкими тёплыми каменными полами всю зиму"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always know the exact fastest walking route through any crowded city",
+        "ru": "Всегда интуитивно выбирать самый быстрый пеший маршрут в незнакомом городе"
+      },
+      "b": {
+        "en": "Always spot a clean, quiet public restroom within two minutes anywhere",
+        "ru": "Всегда за две минуты находить чистый тихий туалет в любом городе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have an AI quietly protect your elderly relatives from phone scammers",
+        "ru": "Чтобы ИИ незаметно защищал твоих близких от телефонных мошенников"
+      },
+      "b": {
+        "en": "Have an AI handle all medical insurance claims and billing errors for you",
+        "ru": "Чтобы ИИ сам разбирался со страховками и ошибками в счетах"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get a $150,000 bonus today and keep your demanding 50-hour job",
+        "ru": "Получить премию 150 000 долларов сегодня и остаться на графике 50 часов"
+      },
+      "b": {
+        "en": "Switch to a relaxed 32-hour week tomorrow at your exact current pay",
+        "ru": "С завтрашнего дня перейти на спокойные 32 часа в неделю за ту же зарплату"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always wake up warm under the covers with sunlight hitting the pillow",
+        "ru": "Просыпаться в тепле под одеялом, когда утреннее солнце падает на подушку"
+      },
+      "b": {
+        "en": "Always fall asleep listening to soft rain on a tin cabin roof",
+        "ru": "Засыпать под мягкий стук дождя по крыше уютного домика"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get unlimited museum, national park, and botanical garden passes worldwide",
+        "ru": "Получить вечный вход во все музеи, нацпарки и ботанические сады мира"
+      },
+      "b": {
+        "en": "Get four guaranteed concert or theater tickets of your choice every year",
+        "ru": "Получать четыре билета на любые концерты или спектакли каждый год"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never have a single grocery item out of stock when you shop",
+        "ru": "Чтобы все нужные продукты всегда были на полке, когда заходишь в магазин"
+      },
+      "b": {
+        "en": "Always find fresh, crisp fruit and sweet tomatoes even in mid-winter",
+        "ru": "Всегда покупать спелые фрукты и сладкие помидоры даже в середине зимы"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have zero credit card debt and a clean $50,000 emergency cushion today",
+        "ru": "Закрыть все долги и получить неприкосновенную подушку в 50 000 долларов"
+      },
+      "b": {
+        "en": "Have your retirement account grow twice as fast from today onward",
+        "ru": "Удвоить скорость роста твоих долгосрочных накоплений с сегодняшнего дня"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be naturally organized with paper receipts, warranties, and passports",
+        "ru": "Всегда держать чеки, гарантии и документы в идеальном порядке"
+      },
+      "b": {
+        "en": "Be naturally gifted at wrapping presents and packing moving boxes neatly",
+        "ru": "Уметь красиво упаковать любой подарок и аккуратно сложить вещи при переезде"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Speak directly to the decision-maker every time you call a bank or airline",
+        "ru": "С первого гудка попадать на живого специалиста, который реально решает вопрос"
+      },
+      "b": {
+        "en": "Never fill out a physical paper form or stand at a government counter again",
+        "ru": "Больше никогда не заполнять бумажные бланки и не сидеть в очередях за справками"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep your knees and wrists strong enough for any sport into your eighties",
+        "ru": "Сохранить крепкие колени и запястья для любого спорта до восьмидесяти лет"
+      },
+      "b": {
+        "en": "Keep a sharp, curious mind that picks up new tech effortlessly at eighty",
+        "ru": "Сохранить ясный ум, чтобы легко осваивать любые технологии в восемьдесят"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never get caught in a sudden downpour without a dry awning nearby",
+        "ru": "Никогда не попадать под внезапный ливень без навеса в двух шагах"
+      },
+      "b": {
+        "en": "Never slip on wet tile or winter black ice ever again",
+        "ru": "Больше никогда не поскользнуться на мокрой плитке или гололёде"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Earn an extra $2,000/month working 5 Saturday hours you totally enjoy",
+        "ru": "Зарабатывать лишние 2000 долларов в месяц за пять приятных часов в субботу"
+      },
+      "b": {
+        "en": "Keep every weekend 100% work-free on your current weekday income",
+        "ru": "Оставить все выходные полностью свободными при нынешнем доходе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have an AI that flags subtle burnout weeks before you hit a wall",
+        "ru": "Чтобы ИИ заранее замечал признаки выгорания за пару недель до срыва"
+      },
+      "b": {
+        "en": "Have an AI that turns your messy photo roll into clean printed annual albums",
+        "ru": "Чтобы ИИ каждый год собирал твои лучшие фото в аккуратный печатный альбом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Read every room's mood accurately without absorbing anyone's stress",
+        "ru": "Точно считывать настроение людей в комнате и не впитывать чужой стресс"
+      },
+      "b": {
+        "en": "Make nervous newcomers feel genuinely welcomed within sixty seconds",
+        "ru": "За минуту заставлять стеснительного новичка почувствовать себя своим"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take a guaranteed 45-minute lunch outside in sunlight every workday",
+        "ru": "Каждый будний день спокойно обедать 45 минут на свежем воздухе"
+      },
+      "b": {
+        "en": "Take a 20-minute afternoon power nap on company time with zero judgment",
+        "ru": "Спокойно дремать 20 минут после обеда в рабочий день без косых взглядов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live three minutes from a clean lake you can swim in before breakfast",
+        "ru": "Жить в трёх минутах от чистого озера и плавать там до завтрака"
+      },
+      "b": {
+        "en": "Live three minutes from a lively food market and open-air street concerts",
+        "ru": "Жить в трёх минутах от шумного фуд-маркета и уличных концертов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get paid full salary while spending every August learning a creative craft",
+        "ru": "Получать полную зарплату весь август и учиться новому ремеслу"
+      },
+      "b": {
+        "en": "Get a permanent 10% raise plus two extra paid sick-or-mental-health days monthly",
+        "ru": "Получить прибавку 10% и по два оплачиваемых дня отдыха каждый месяц"
+      }
+    }
+  ],
+  "thematicPools": [
+    {
+      "themeId": "classic-ai-copilots",
+      "prompt": {
+        "en": "Which personal AI assistant would you trust to run for you?",
+        "ru": "Какого личного ИИ-помощника ты бы подключил к своей жизни?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "One that politely negotiates lower internet, phone, and insurance bills",
+          "ru": "Того, что вежливо торгуется и снижает счета за связь и страховку"
+        },
+        {
+          "en": "One that sorts your inbox and drafts sharp replies in your exact voice",
+          "ru": "Того, что разбирает почту и пишет черновики ответов в твоём стиле"
+        },
+        {
+          "en": "One that plans weekly groceries from fridge leftovers with zero waste",
+          "ru": "Того, что собирает меню и список покупок из остатков в холодильнике"
+        },
+        {
+          "en": "One that tracks every subscription and cancels unused trials before renewal",
+          "ru": "Того, что следит за подписками и вовремя отменяет ненужные списания"
+        },
+        {
+          "en": "One that flags shady clauses in leases, job offers, and terms of service",
+          "ru": "Того, что находит хитрые пункты в договорах аренды и оферах"
+        },
+        {
+          "en": "One that screens spam calls and filters scam texts before your phone rings",
+          "ru": "Того, что отсекает спам-звонки и мошенников ещё до гудка"
+        },
+        {
+          "en": "One that summarizes long meetings into clean five-bullet action lists",
+          "ru": "Того, что сжимает длинные созвоны в пять чётких пунктов по делу"
+        },
+        {
+          "en": "One that watches flight prices and automatically grabs cheaper rebookings",
+          "ru": "Того, что ловит падение цен на билеты и сам перебронирует дешевле"
+        },
+        {
+          "en": "One that walks you step-by-step through home repairs via phone camera",
+          "ru": "Того, что через камеру шаг за шагом помогает чинить вещи дома"
+        },
+        {
+          "en": "One that reminds you of birthdays with thoughtful gift ideas for each friend",
+          "ru": "Того, что напоминает о днях рождения с точными идеями подарков"
+        },
+        {
+          "en": "One that tunes your daily schedule around your real energy peaks",
+          "ru": "Того, что подстраивает расписание дня под твои реальные пики бодрости"
+        },
+        {
+          "en": "One that translates live restaurant menus and conversations smoothly abroad",
+          "ru": "Того, что на лету переводит меню и живую речь в любой поездке"
+        },
+        {
+          "en": "One that groups messy vacation photos into clean albums and removes duplicates",
+          "ru": "Того, что раскладывает фото из отпуска по папкам и убирает дубли"
+        },
+        {
+          "en": "One that gently blocks distracting apps the moment you start procrastinating",
+          "ru": "Того, что мягко закрывает лишние сайты, как только ты начинаешь отвлекаться"
+        },
+        {
+          "en": "One that tutors you in a new language during ten-minute morning walks",
+          "ru": "Того, что учит с тобой новый язык во время короткой утренней прогулки"
+        },
+        {
+          "en": "One that compares receipts, warranties, and return deadlines automatically",
+          "ru": "Того, что сам хранит чеки, гарантии и сроки возврата покупок"
+        },
+        {
+          "en": "One that checks news headlines against primary research without clickbait",
+          "ru": "Того, что проверяет громкие новости по первоисточникам без кликбейта"
+        },
+        {
+          "en": "One that builds custom stretching routines whenever your back feels tight",
+          "ru": "Того, что подбирает короткую разминку, когда затекла спина или шея"
+        },
+        {
+          "en": "One that turns rough voice notes into polished project outlines",
+          "ru": "Того, что превращает быстрые голосовые заметки в чёткий план проекта"
+        },
+        {
+          "en": "One that routes your transit and errands to dodge crowds and peak traffic",
+          "ru": "Того, что прокладывает дела по городу в обход пробок и очередей"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-workweek-models",
+      "prompt": {
+        "en": "Which work setup would you lock in for the next ten years?",
+        "ru": "Какой график и формат работы ты бы зафиксировал на десять лет?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Four 8-hour days Monday to Thursday with every Friday fully off",
+          "ru": "Четыре дня по 8 часов с понедельника по четверг и свободная пятница"
+        },
+        {
+          "en": "Four days a week with Wednesdays off so you never work three days straight",
+          "ru": "Четыре рабочих дня с выходным в среду, чтобы не уставать к концу недели"
+        },
+        {
+          "en": "Six focused hours a day Monday through Friday finishing by 2 PM",
+          "ru": "Пять дней по 6 часов плотной работы, чтобы в два часа дня быть свободным"
+        },
+        {
+          "en": "Fully async remote work from any time zone with zero scheduled meetings",
+          "ru": "Полная асинхронная удалёнка из любой страны и вообще без созвонов"
+        },
+        {
+          "en": "Work intensely for nine months and take every summer completely off paid",
+          "ru": "Плотно работать девять месяцев и каждое лето полностью отдыхать с зарплатой"
+        },
+        {
+          "en": "Three days in a vibrant studio with free lunches and two days at home",
+          "ru": "Три дня в уютном офисе с бесплатными обедами и два дня из дома"
+        },
+        {
+          "en": "Start any time between 6 AM and noon with output judged purely on results",
+          "ru": "Начинать день с 6 утра до полудня с оценкой только по результату"
+        },
+        {
+          "en": "Work from international company hubs two months each year expenses paid",
+          "ru": "Два месяца в году работать из зарубежных офисов за счёт компании"
+        },
+        {
+          "en": "Fixed daily 9-to-5 with hard lockouts so nobody can message after hours",
+          "ru": "Чёткий график с 9 до 5, когда после вечера мессенджеры просто не работают"
+        },
+        {
+          "en": "Project-based pay where finishing early means taking the rest of the week off",
+          "ru": "Оплата за задачу: сделал всё к среде — остаток недели полностью твой"
+        },
+        {
+          "en": "Eight paid weeks of annual vacation split however you like across the year",
+          "ru": "Восемь оплачиваемых недель отпуска в год в любые удобные даты"
+        },
+        {
+          "en": "Four-day weeks for 10% lower pay while keeping full benefits",
+          "ru": "Четырёхдневка за 90% прежней зарплаты, но с полным соцпакетом"
+        },
+        {
+          "en": "Split shifts: three deep hours in the morning, four free daytime hours, two late hours",
+          "ru": "Гибкий день: три часа утром, четыре свободных часа днём и два часа вечером"
+        },
+        {
+          "en": "Paid three-month sabbatical every third year on top of regular vacation",
+          "ru": "Оплачиваемый трёхмесячный творческий отпуск раз в три года сверх обычного"
+        },
+        {
+          "en": "Zero emails on Mondays and Fridays—strictly quiet solo focus blocks",
+          "ru": "Понедельник и пятница полностью без почты и чатов — только тихие задачи"
+        },
+        {
+          "en": "Half-day Fridays year-round paired with a 15-minute walkable commute",
+          "ru": "Короткая пятница до обеда круглый год и офис в пятнадцати минутах пешком"
+        },
+        {
+          "en": "Work alternating weeks: one heavy 50-hour week then one light 20-hour week",
+          "ru": "Чередовать недели: одна плотная по 50 часов, следующая лёгкая по 20"
+        },
+        {
+          "en": "Work closely with your favorite three teammates in a quiet sunlit loft",
+          "ru": "Работать с тремя лучшими коллегами в светлом тихом лофте"
+        },
+        {
+          "en": "Four-hour mornings on core work plus two paid afternoon hours for learning",
+          "ru": "Четыре часа утром на главные задачи и два оплачиваемых часа на обучение"
+        },
+        {
+          "en": "Seasonal rhythm: four-day weeks all summer and cozy five-day winters",
+          "ru": "Сезонный ритм: четыре рабочих дня летом и спокойная пятидневка зимой"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-windfall-rules",
+      "prompt": {
+        "en": "Which quirky money rule would you choose for your finances?",
+        "ru": "Какое финансовое правило ты бы выбрал для своих денег?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Get $250,000 tax-free today with no strings attached",
+          "ru": "Получить 250 000 долларов без налогов уже сегодня безо всяких условий"
+        },
+        {
+          "en": "Get $1,800 every month adjusted for inflation for life",
+          "ru": "Получать по 1800 долларов каждый месяц всю жизнь с поправкой на инфляцию"
+        },
+        {
+          "en": "Erase all current debt plus get a $40,000 cash cushion immediately",
+          "ru": "Закрыть все текущие долги и сразу получить 40 000 долларов на счёт"
+        },
+        {
+          "en": "Pay zero rent or mortgage ever again up to $2,500 a month",
+          "ru": "Никогда больше не платить за жильё в пределах 2500 долларов в месяц"
+        },
+        {
+          "en": "Get an instant 25% discount on every purchase you ever make",
+          "ru": "Получать постоянную скидку 25% абсолютно на любую свою покупку"
+        },
+        {
+          "en": "Double your current salary for the next five years guaranteed",
+          "ru": "Гарантированно получать двойную зарплату следующие пять лет"
+        },
+        {
+          "en": "Never pay taxes on salary, side income, or investments for twenty years",
+          "ru": "Двадцать лет не платить налоги с зарплаты, подработок и инвестиций"
+        },
+        {
+          "en": "Get a guaranteed 14% annual return on every dollar you save",
+          "ru": "Получать твёрдые 14% годовых на все сбережения независимо от рынков"
+        },
+        {
+          "en": "Receive $10,000 every New Year's Day for the rest of your life",
+          "ru": "Получать по 10 000 долларов каждое 1 января всю оставшуюся жизнь"
+        },
+        {
+          "en": "Own a $450,000 home fully paid off anywhere you pick, non-sellable for ten years",
+          "ru": "Получить оплаченный дом за 450 000 долларов, который нельзя продавать 10 лет"
+        },
+        {
+          "en": "Get $150 every single day that disappears at midnight if unspent",
+          "ru": "Получать по 150 долларов каждый день, но неистраченный остаток сгорает в полночь"
+        },
+        {
+          "en": "Receive $500,000 locked in a safe index fund until you turn 55",
+          "ru": "Получить 500 000 долларов в надёжном фонде с доступом только в 55 лет"
+        },
+        {
+          "en": "Never pay a single medical, dental, or home-repair bill for life",
+          "ru": "Навсегда избавиться от любых трат на врачей, стоматологов и ремонт дома"
+        },
+        {
+          "en": "Get every grocery, restaurant, and utility bill automatically halved",
+          "ru": "Автоматически оплачивать лишь половину всех счетов за еду, кафе и коммуналку"
+        },
+        {
+          "en": "Borrow up to $300,000 once at zero percent interest for any business or home",
+          "ru": "Взять до 300 000 долларов под 0% годовых на своё дело или квартиру"
+        },
+        {
+          "en": "Match every dollar you earn from creative hobbies 2-to-1 out of thin air",
+          "ru": "Утраивать каждый доллар, который ты зарабатываешь на любимом хобби"
+        },
+        {
+          "en": "Start each month with $2,500 strictly earmarked for travel and experiences",
+          "ru": "Получать по 2500 долларов в месяц строго на поездки, билеты и впечатления"
+        },
+        {
+          "en": "Have your paycheck auto-adjust every quarter so you never lose buying power",
+          "ru": "Ежеквартально индексировать твою зарплату, чтобы инфляция её не съедала"
+        },
+        {
+          "en": "Win $75,000 every time you reach a clean five-year savings milestone",
+          "ru": "Получать премию 75 000 долларов каждые пять лет регулярных накоплений"
+        },
+        {
+          "en": "Protect your net worth so no investment you hold can ever drop below purchase price",
+          "ru": "Защитить вложения так, чтобы ни один актив не падал ниже цены покупки"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-micro-superpowers",
+      "prompt": {
+        "en": "Which subtle everyday superpower would you keep for life?",
+        "ru": "Какую незаметную бытовую суперсилу ты бы оставил себе на всю жизнь?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Always plug in cables right on the first try even in the dark",
+          "ru": "Всегда вставлять любой провод с первого раза даже в темноте"
+        },
+        {
+          "en": "Locate lost keys, wallets, or glasses in your house within five seconds",
+          "ru": "За пять секунд находить в доме пропавшие ключи, кошелёк или очки"
+        },
+        {
+          "en": "Spot typos, math mistakes, and tricky clauses in any page at a glance",
+          "ru": "Одним взглядом замечать опечатки, ошибки в расчётах и подвохи в тексте"
+        },
+        {
+          "en": "Sense rain thirty minutes before the first drop hits your neighborhood",
+          "ru": "Точно чувствовать дождь за полчаса до первой капли в твоём районе"
+        },
+        {
+          "en": "Pick the sweetest melon, avocado, and tomatoes every single grocery trip",
+          "ru": "Безошибочно выбирать самые сладкие дыни, авокадо и помидоры в магазине"
+        },
+        {
+          "en": "Open any stubborn jar lid and untangle any knot in two seconds",
+          "ru": "Открывать любую тугую банку и распутывать любой узел за две секунды"
+        },
+        {
+          "en": "Hear the person across the table clearly even inside a loud restaurant",
+          "ru": "Чётко слышать собеседника даже в самом шумном баре или ресторане"
+        },
+        {
+          "en": "Parallel park into tight spots cleanly on the first move every time",
+          "ru": "Заезжать на параллельную парковку впритык с первого движения"
+        },
+        {
+          "en": "Convert any currency, unit, or tip percentage accurately in half a second",
+          "ru": "За полсекунды переводить в уме любую валюту, единицы измерения и чаевые"
+        },
+        {
+          "en": "Never drip coffee, grease, or pasta sauce onto a clean shirt",
+          "ru": "Никогда не сажать пятна от кофе, соуса или масла на чистую футболку"
+        },
+        {
+          "en": "Wake up naturally five minutes before any alarm with zero panic",
+          "ru": "Просыпаться за пять минут до будильника спокойно и без рывка"
+        },
+        {
+          "en": "Sense true north and keep perfect mental maps of unfamiliar neighborhoods",
+          "ru": "Всегда знать стороны света и не теряться даже в запутанных переулках"
+        },
+        {
+          "en": "Catch falling phones, glasses, or plates mid-air with effortless reflexes",
+          "ru": "Мгновенно ловить в воздухе падающий телефон, очки или тарелку"
+        },
+        {
+          "en": "Remember every face and first name accurately for years after one hello",
+          "ru": "На годы запоминать лицо и имя человека после одного короткого знакомства"
+        },
+        {
+          "en": "Calm anxious dogs and fussy babies almost immediately by holding them",
+          "ru": "Почти мгновенно успокаивать волнующихся собак и плачущих малышей"
+        },
+        {
+          "en": "Estimate grocery carts, luggage weight, and room sizes with uncanny accuracy",
+          "ru": "На глаз с поразительной точностью угадывать вес багажа и размеры комнаты"
+        },
+        {
+          "en": "Keep houseplants thriving even when you forget to water them all week",
+          "ru": "Выхаживать любые домашние растения, даже если забываешь их поливать"
+        },
+        {
+          "en": "Pull the exact right container lid from the cabinet without guessing",
+          "ru": "С первой попытки доставать из шкафа точную крышку для любого контейнера"
+        },
+        {
+          "en": "Pour liquids cleanly without a single dribble down the bottle spout",
+          "ru": "Наливать из любой бутылки и чайника аккуратно, без единой капли мимо"
+        },
+        {
+          "en": "Sense immediately when an email or text message needs a cooler pause first",
+          "ru": "Сразу чувствовать, когда перед ответом в чате лучше выдержать паузу"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-sleep-energy",
+      "prompt": {
+        "en": "Which sleep or energy upgrade would you pick for your body?",
+        "ru": "Какой апгрейд сна и бодрости ты бы выбрал для своего организма?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Fall into deep sleep within 90 seconds on planes, trains, or your own bed",
+          "ru": "Проваливаться в крепкий сон за полторы минуты в самолёте, поезде или дома"
+        },
+        {
+          "en": "Never feel morning grogginess—hit full mental clarity 60 seconds after waking",
+          "ru": "Просыпаться без утренней тяжести с ясной головой уже через минуту"
+        },
+        {
+          "en": "Take a 15-minute afternoon nap that restores you like three full hours",
+          "ru": "Восстанавливаться за 15 минут дневного сна так же сильно, как за три часа"
+        },
+        {
+          "en": "Erase jet lag completely no matter how many time zones you cross",
+          "ru": "Совсем не чувствовать джетлага при перелётах через любые часовые пояса"
+        },
+        {
+          "en": "Sleep peacefully right through street noise, sirens, and partner snoring",
+          "ru": "Крепко спать под любой шум за окном, сирены и чужой храп"
+        },
+        {
+          "en": "Get complete biological recovery from 5.5 hours of sleep every night",
+          "ru": "Полностью восстанавливать организм за 5,5 часов сна каждую ночь"
+        },
+        {
+          "en": "Maintain steady calm energy from 7 AM to 10 PM with zero afternoon dip",
+          "ru": "Держать ровную бодрость с семи утра до десяти вечера без провалов днём"
+        },
+        {
+          "en": "Bounce back 100% after an all-nighter in just one normal eight-hour night",
+          "ru": "Полностью отсыпаться после бессонной ночи за один обычный сон"
+        },
+        {
+          "en": "Never wake up with a stiff neck, numb arm, or lower-back ache",
+          "ru": "Никогда не просыпаться с затёкшей шеей, онемевшей рукой или больной спиной"
+        },
+        {
+          "en": "Keep your body at the ideal cozy sleep temperature under any blanket",
+          "ru": "Всегда сохранять комфортную температуру во сне под любым одеялом"
+        },
+        {
+          "en": "Turn off racing thoughts at bedtime the moment your head hits the pillow",
+          "ru": "Выключать поток тревожных мыслей, как только голова касается подушки"
+        },
+        {
+          "en": "Never wake up needing water or the bathroom between midnight and morning",
+          "ru": "Спать всю ночь до утра без единого пробуждения в туалет или попить"
+        },
+        {
+          "en": "Shift your sleep schedule earlier or later by four hours in a single day",
+          "ru": "За один день легко сдвигать режим сна на четыре часа в любую сторону"
+        },
+        {
+          "en": "Enjoy vivid, inspiring dreams without ever experiencing a nightmare again",
+          "ru": "Видеть яркие приятные сны и навсегда забыть про кошмары"
+        },
+        {
+          "en": "Feel energized right after gentle morning stretches without needing coffee",
+          "ru": "Заряжаться бодростью от короткой утренней разминки даже без кофе"
+        },
+        {
+          "en": "Sleep soundly in unfamiliar hotel beds as deeply as you do at home",
+          "ru": "Спать в чужих отелях и поездах так же глубоко, как в родной постели"
+        },
+        {
+          "en": "Keep crystal focus through long afternoon reading without eyelids getting heavy",
+          "ru": "Читать долгие тексты после обеда без слипающихся глаз и зевоты"
+        },
+        {
+          "en": "Wake up smiling even on dark, rainy November Mondays",
+          "ru": "Вставать в отличном настроении даже в тёмный дождливый понедельник"
+        },
+        {
+          "en": "Stop late-night screens from delaying your natural melatonin at all",
+          "ru": "Чтобы свет экранов вечером никак не сбивал твой естественный сон"
+        },
+        {
+          "en": "Stay calm and steady on tiny doses of caffeine without energy crashes later",
+          "ru": "Бодриться от маленькой чашки чая или кофе без резкого спада потом"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-health-longevity",
+      "prompt": {
+        "en": "Which realistic body or health perk would you lock in forever?",
+        "ru": "Какой бонус для здоровья и тела ты бы закрепил навсегда?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Sharp 20/20 vision without glasses, contacts, or tired dry eyes",
+          "ru": "Чёткое стопроцентное зрение без очков, линз и сухости в глазах"
+        },
+        {
+          "en": "Teeth and gums that stay cavity-free and strong with basic brushing",
+          "ru": "Здоровые зубы и дёсны без кариеса и пломб при обычной чистке"
+        },
+        {
+          "en": "Zero seasonal pollen allergies, pet dander reactions, or itchy eyes",
+          "ru": "Никакой аллергии на пыльцу, шерсть животных и весеннее цветение"
+        },
+        {
+          "en": "Knees and ankles that handle hikes, stairs, and runs without aching",
+          "ru": "Крепкие колени и лодыжки для походов, лестниц и бега без ноющей боли"
+        },
+        {
+          "en": "Calm, clear skin that never burns in sun or breaks out from stress",
+          "ru": "Спокойная чистая кожа без солнечных ожогов и высыпаний от стресса"
+        },
+        {
+          "en": "Stomach digestion that handles spicy street food and late dinners smoothly",
+          "ru": "Крепкое пищеварение для острой уличной еды и поздних ужинов без тяжести"
+        },
+        {
+          "en": "A resilient immune system that clears minor colds overnight",
+          "ru": "Сильный иммунитет, который гасит обычную простуду буквально за ночь"
+        },
+        {
+          "en": "Naturally supple shoulders and hips without stiff desk soreness",
+          "ru": "Подвижные плечи и спина без зажимов после долгого дня за компьютером"
+        },
+        {
+          "en": "Complete immunity to mosquito, flea, and gnat bites outdoors",
+          "ru": "Полная невосприимчивость к укусам комаров, мошек и слепней на природе"
+        },
+        {
+          "en": "Zero motion sickness on winding mountain roads, ferries, or VR headsets",
+          "ru": "Никакого укачивания на горных серпантинах, паромах и в VR-очках"
+        },
+        {
+          "en": "Clear sinuses and zero painful ear pressure during plane landings",
+          "ru": "Свободное дыхание и никакой боли в ушах при посадке самолёта"
+        },
+        {
+          "en": "Steady, healthy metabolism that stays balanced through holidays and winters",
+          "ru": "Стабильный обмен веществ, который спокойно переносит праздники и зиму"
+        },
+        {
+          "en": "Minor cuts, blisters, and bruised shins healing cleanly in two days",
+          "ru": "Мелкие порезы, мозоли и синяки, которые заживают бесследно за два дня"
+        },
+        {
+          "en": "Warm circulation so fingers and toes stay cozy in snowy weather",
+          "ru": "Отличное кровообращение: пальцы рук и ног не леденеют на морозе"
+        },
+        {
+          "en": "Strong, quiet lower back even when lifting luggage or moving boxes",
+          "ru": "Надёжная поясница, которая не ноет от чемоданов и переездов"
+        },
+        {
+          "en": "Healthy hair and nails that grow evenly without splitting or thinning",
+          "ru": "Крепкие густые волосы и ногти, которые не ломаются и не редеют"
+        },
+        {
+          "en": "Freedom from tension headaches and migraines during busy deadlines",
+          "ru": "Жизнь без мигреней и головных болей напряжения в самые загруженные дни"
+        },
+        {
+          "en": "Steady blood pressure and calm resting heart rate even during sprints",
+          "ru": "Ровное давление и выносливое сердце при любых нагрузках"
+        },
+        {
+          "en": "No lactose, gluten, or caffeine sensitivities anywhere you travel",
+          "ru": "Никакой непереносимости молока, глютена или кофе в любой стране"
+        },
+        {
+          "en": "Sharp hearing across crowded rooms without sensitivity to shrill sounds",
+          "ru": "Острый слух без звона в ушах и усталости от резких звуков"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-home-living",
+      "prompt": {
+        "en": "Which living setup would you happily move into tomorrow?",
+        "ru": "В каком жилье и районе ты бы с радостью поселился уже завтра?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A sunlit flat above a neighborhood bakery in a walkable old quarter",
+          "ru": "В светлой квартире над пекарней в тихом старом пешеходном квартале"
+        },
+        {
+          "en": "A spacious brick warehouse loft with tall arched windows and steel beams",
+          "ru": "В просторном кирпичном лофте с высокими арочными окнами"
+        },
+        {
+          "en": "A cozy cottage with a vegetable garden 15 minutes by train from downtown",
+          "ru": "В уютном домике с садом в 15 минутах на электричке от центра"
+        },
+        {
+          "en": "A modern timber-and-glass apartment overlooking a wide river park",
+          "ru": "В современной квартире с панорамой на большой парк у реки"
+        },
+        {
+          "en": "A narrow city townhouse with a private rooftop terrace and string lights",
+          "ru": "В городском таунхаусе со своей зелёной террасой на крыше"
+        },
+        {
+          "en": "A quiet courtyard apartment with thick stone walls and zero street traffic",
+          "ru": "В тихой квартире окнами в зелёный двор с толстыми каменными стенами"
+        },
+        {
+          "en": "A lakeside A-frame cabin with fast fiber internet and a wooden dock",
+          "ru": "В лесном треугольном домике у озера с быстрым интернетом и пирсом"
+        },
+        {
+          "en": "A bright top-floor studio with panoramic sunset views and a downstairs gym",
+          "ru": "В светлой студии на верхнем этаже с видом на закат и спортзалом в доме"
+        },
+        {
+          "en": "A suburban craftsman home with a woodworking garage and two cherry trees",
+          "ru": "В просторном доме с мастерской в гараже и вишнёвыми деревьями во дворе"
+        },
+        {
+          "en": "A breezy coastal flat three blocks from a sandy morning running boardwalk",
+          "ru": "В приморской квартире в трёх кварталах от песчаного пляжа и набережной"
+        },
+        {
+          "en": "A hillside home with terraced lemon trees overlooking a calm valley",
+          "ru": "В доме на склоне холма с террасой и видом на зелёную долину"
+        },
+        {
+          "en": "A historic corner flat with built-in bookshelves and a sunlit reading bay",
+          "ru": "В исторической квартире со встроенными стеллажами и эркером для чтения"
+        },
+        {
+          "en": "A minimalist Scandinavian-style flat steps from a clean tram line",
+          "ru": "В светлой скандинавской квартире в двух шагах от тихого трамвая"
+        },
+        {
+          "en": "A converted artist studio with skylights and space for hosting long dinners",
+          "ru": "В бывшей мастерской художника со стеклом в крыше и большим столом для друзей"
+        },
+        {
+          "en": "A quiet cul-de-sac home bordering a protected oak forest trail",
+          "ru": "В тихом тупике прямо у входа на лесную тропу среди дубов"
+        },
+        {
+          "en": "A sleek urban micro-home designed with clever hidden storage everywhere",
+          "ru": "В умной городской мини-квартире, где каждый метр продуман до мелочей"
+        },
+        {
+          "en": "A sun-drenched Mediterranean stone house with cool shutters and grapevines",
+          "ru": "В каменном южном доме со ставнями и виноградной лозой над крыльцом"
+        },
+        {
+          "en": "A bright apartment right beside a botanical garden and weekly street market",
+          "ru": "В квартире прямо напротив ботанического сада и субботнего рынка"
+        },
+        {
+          "en": "A peaceful mountain chalet with heated floors and crisp alpine air",
+          "ru": "В тёплом горном шале с подогревом полов и чистым альпийским воздухом"
+        },
+        {
+          "en": "A lively university-quarter flat surrounded by indie cinemas and used bookstores",
+          "ru": "В квартире в студенческом квартале среди кинотеатров и букинистических лавок"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-travel-upgrades",
+      "prompt": {
+        "en": "Which permanent travel perk would upgrade your trips most?",
+        "ru": "Какая постоянная привилегия в поездках улучшила бы твои путешествия сильнее всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "An empty middle seat guaranteed beside you on every flight you book",
+          "ru": "Гарантированное свободное кресло рядом с тобой на любом авиарейсе"
+        },
+        {
+          "en": "Checked bags that never get lost and hit the belt within two minutes",
+          "ru": "Багаж, который никогда не теряется и выезжает на ленту за две минуты"
+        },
+        {
+          "en": "Calm airport lounge access with hot showers and fresh food worldwide",
+          "ru": "Вход в тихие бизнес-залы с душем и горячей едой в любом аэропорту"
+        },
+        {
+          "en": "Skip every security, passport, and customs line legally everywhere",
+          "ru": "Проход через досмотр, паспортный контроль и таможню без очередей по всему миру"
+        },
+        {
+          "en": "Early 9 AM hotel check-in and late 4 PM checkout on every stay",
+          "ru": "Ранний заезд с 9 утра и поздний выезд в 4 дня в каждом отеле"
+        },
+        {
+          "en": "Instant local fluency when ordering, asking directions, or chatting on trips",
+          "ru": "Мгновенное знание местного языка для заказов, дороги и общения в любой стране"
+        },
+        {
+          "en": "Automatic first-class upgrades on every intercity train and coastal ferry",
+          "ru": "Автоматический первый класс на всех скоростных поездах и морских паромах"
+        },
+        {
+          "en": "Zero currency exchange markups and authentic local prices everywhere you go",
+          "ru": "Никаких наценок за обмен валюты и местные цены вместо туристических"
+        },
+        {
+          "en": "Reliable unlimited high-speed roaming data the moment you land anywhere",
+          "ru": "Быстрый безлимитный интернет на телефоне с первой секунды после посадки"
+        },
+        {
+          "en": "Automatic rebooking onto the next departing airline whenever yours delays 30+ minutes",
+          "ru": "Мгновенная пересадка на ближайший рейс другой авиакомпании при задержке"
+        },
+        {
+          "en": "One trustworthy local friend in every city ready to show hidden cafés",
+          "ru": "Хороший местный знакомый в каждом городе, который показывает нетуристические места"
+        },
+        {
+          "en": "Free private airport transfers straight to your hotel door on every trip",
+          "ru": "Бесплатный комфортный трансфер от трапа прямо до двери отеля"
+        },
+        {
+          "en": "Instant visa-free entry into every country on Earth with zero paperwork",
+          "ru": "Безвизовый въезд в любую страну мира вообще без анкет и справок"
+        },
+        {
+          "en": "Extra legroom and quiet cabin placement on every bus, train, and flight",
+          "ru": "Увеличенное место для ног и тихий салон в любом поезде, автобусе и самолёте"
+        },
+        {
+          "en": "Full instant refunds whenever bad weather or illness forces a trip cancellation",
+          "ru": "Полный мгновенный возврат денег при отмене поездки из-за погоды или болезни"
+        },
+        {
+          "en": "Carry-on luggage that stays featherlight through long terminal walks",
+          "ru": "Ручная кладь, которая ощущается невесомой при долгих пересадках"
+        },
+        {
+          "en": "Clear sunny skies guaranteed on at least 80% of every vacation you take",
+          "ru": "Солнечная комфортная погода минимум 80% времени в каждом твоём отпуске"
+        },
+        {
+          "en": "Clean drinking water and zero stomach trouble in every street market",
+          "ru": "Никаких проблем с водой и желудком даже на самых экзотических рынках"
+        },
+        {
+          "en": "Zero tourist-trap scams, rigged taxi meters, or surprise resort fees",
+          "ru": "Никаких туристических разводов, накрученных счётчиков такси и скрытых сборов"
+        },
+        {
+          "en": "Guaranteed scenic window seats on every coastal rail and mountain flight",
+          "ru": "Гарантированное место у окна с лучшим видом на всех горных и морских маршрутах"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-privacy-convenience",
+      "prompt": {
+        "en": "Which digital tradeoff would you accept in everyday life?",
+        "ru": "На какой цифровой компромисс ты бы согласился в повседневной жизни?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Use private encrypted apps everywhere while giving up smart personalized feeds",
+          "ru": "Пользоваться шифрованными приложениями, но отказаться от умных лент рекомендаций"
+        },
+        {
+          "en": "Keep effortless instant autocomplete while an encrypted local model reads your drafts",
+          "ru": "Сохранить умный автодобор текста, но с локальной моделью внутри телефона"
+        },
+        {
+          "en": "Erase yourself from all data brokers even if signing up for new services takes longer",
+          "ru": "Удалить себя из всех баз данных, даже если регистрации станут дольше"
+        },
+        {
+          "en": "Verify one government digital key for an ad-free, bot-free social internet",
+          "ru": "Пройти одну верификацию по паспорту ради интернета без ботов и спама"
+        },
+        {
+          "en": "Pay only with cash and offline cards for complete privacy with zero loyalty points",
+          "ru": "Платить только наличными ради приватности, забыв о кэшбэке и бонусах"
+        },
+        {
+          "en": "Turn off all location history permanently and plan trips with offline downloaded maps",
+          "ru": "Навсегда выключить историю геолокации и ездить по офлайн-картам"
+        },
+        {
+          "en": "Own DRM-free music and movies locally instead of renting cheap streaming catalogs",
+          "ru": "Покупать и хранить музыку и фильмы локально вместо дешёвых подписок"
+        },
+        {
+          "en": "Run slower private AI solely on your laptop rather than faster cloud models",
+          "ru": "Запускать приватный ИИ только на своём ноутбуке, даже если он медленнее облака"
+        },
+        {
+          "en": "Allow smart transit tracking to erase city traffic jams while anonymizing your ID",
+          "ru": "Делиться анонимной геолокацией в пути ради города без пробок"
+        },
+        {
+          "en": "Keep an unsearchable analog paper diary instead of cloud notes you can grep",
+          "ru": "Вести обычный бумажный дневник без облака, но и без мгновенного поиска"
+        },
+        {
+          "en": "Give up smart-home voice speakers completely so no microphone listens at home",
+          "ru": "Отказаться от умных колонок, чтобы дома не было постоянно включённых микрофонов"
+        },
+        {
+          "en": "Accept targeted ads from two trusted brands in exchange for zero paywalls online",
+          "ru": "Видеть аккуратную рекламу двух брендов в обмен на бесплатный доступ ко всем статьям"
+        },
+        {
+          "en": "Let your phone verify real humans in video calls so deepfakes are impossible",
+          "ru": "Подтверждать личность при видеозвонках ради полной защиты от дипфейков"
+        },
+        {
+          "en": "Trade instant face-unlock convenience for long passphrases and physical security keys",
+          "ru": "Отказаться от входа по лицу в пользу длинных паролей и аппаратного ключа"
+        },
+        {
+          "en": "Never post photos of yourself online while keeping zero digital trace of travel",
+          "ru": "Вообще не выкладывать свои фото в сеть ради полной цифровой тишины"
+        },
+        {
+          "en": "Share anonymous health metrics with doctors to catch illnesses years earlier",
+          "ru": "Делиться анонимной статистикой здоровья ради раннего выявления болезней"
+        },
+        {
+          "en": "Use strict ephemeral messages that auto-delete after 24 hours across every chat",
+          "ru": "Переписываться только исчезающими сообщениями, которые удаляются через сутки"
+        },
+        {
+          "en": "Use separate burner emails for every website at the cost of extra inbox setup",
+          "ru": "Заводить отдельный одноразовый ящик под каждый сайт вместо входа в один клик"
+        },
+        {
+          "en": "Block all third-party cookies permanently even if websites forget your cart and theme",
+          "ru": "Запретить все куки, даже если сайты будут забывать твою корзину и тему"
+        },
+        {
+          "en": "Keep smart camera doorbells off residential streets in favor of quiet privacy",
+          "ru": "Убрать уличные умные камеры со всех дворов ради спокойного приватного района"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-time-focus",
+      "prompt": {
+        "en": "Which productivity habit would become effortless for you?",
+        "ru": "Какая полезная привычка для времени и фокуса стала бы для тебя автоматической?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Start hard or boring tasks within two minutes with zero procrastination",
+          "ru": "Начинать сложные или скучные дела за две минуты без откладывания"
+        },
+        {
+          "en": "Shut your laptop at 6 PM cleanly without sneaking checks on work messages",
+          "ru": "Закрывать ноутбук ровно в 6 вечера и больше не заглядывать в рабочие чаты"
+        },
+        {
+          "en": "Keep your inbox and desktop completely clear at the end of every day",
+          "ru": "Заканчивать каждый день с пустым входящим списком и чистым рабочим столом"
+        },
+        {
+          "en": "Estimate accurately how long errands and projects actually take",
+          "ru": "Всегда точно оценивать, сколько реального времени займёт задача или дорога"
+        },
+        {
+          "en": "Drop into ninety minutes of deep flow on command even in open spaces",
+          "ru": "Входить в 90 минут глубокого потока по желанию даже в шумном месте"
+        },
+        {
+          "en": "Say a warm, polite 'no' to extra favors that would wreck your week",
+          "ru": "Вежливо и спокойно отказывать в лишних просьбах, чтобы не заваливать неделю"
+        },
+        {
+          "en": "Knock out all weekly errands, bills, and groceries in one smooth Saturday hour",
+          "ru": "Разбираться со всеми счетами и покупками за один чёткий час в субботу"
+        },
+        {
+          "en": "Switch smoothly between meetings and creative work with zero mental fog",
+          "ru": "Мгновенно переключаться между созвонами и творческими задачами без тумана"
+        },
+        {
+          "en": "Leave home ten minutes early every single time without rushing for keys",
+          "ru": "Выходить из дома на десять минут раньше каждый раз без судорожных сборов"
+        },
+        {
+          "en": "Finish every book and course you start instead of leaving ten half-done",
+          "ru": "Дочитывать каждую начатую книгу и доделывать курсы до конца"
+        },
+        {
+          "en": "Break intimidating huge goals into calm fifteen-minute next steps automatically",
+          "ru": "Сразу делить любую огромную задачу на понятные шаги по пятнадцать минут"
+        },
+        {
+          "en": "Read emails and Slack messages once and act right away without rereading",
+          "ru": "Прочитывать письмо один раз и сразу решать вопрос, не откладывая на потом"
+        },
+        {
+          "en": "Take genuine five-minute screen breaks every hour without getting pulled into feeds",
+          "ru": "Делать спокойные пятиминутные паузы каждый час без залипания в ленту"
+        },
+        {
+          "en": "Do the hardest priority before checking news or messages every morning",
+          "ru": "Делать главную задачу утра ещё до того, как откроешь новости и чаты"
+        },
+        {
+          "en": "Leave work stress at the door and stay 100% present at dinner",
+          "ru": "Оставлять рабочие заботы за порогом и полностью быть с близкими за ужином"
+        },
+        {
+          "en": "Plan trips, packing, and paperwork weeks ahead instead of midnight panic",
+          "ru": "Готовить поездки, вещи и бумаги за пару недель, а не в панике ночью"
+        },
+        {
+          "en": "Keep browser tabs under five at all times with clear saved bookmarks",
+          "ru": "Держать открытыми не больше пяти вкладок и всё нужное в аккуратных закладках"
+        },
+        {
+          "en": "Notice quickly when a task is good enough instead of over-polishing for hours",
+          "ru": "Вовремя видеть, что работа уже сделана отлично, и не шлифовать её лишние часы"
+        },
+        {
+          "en": "Protect Sunday evenings for calm weekly reset instead of worrying about Monday",
+          "ru": "Спокойно планировать неделю в воскресенье вечером без тревоги о понедельнике"
+        },
+        {
+          "en": "Capture every fleeting bright idea cleanly into one trusted notebook",
+          "ru": "Собирать все удачные идеи в один надёжный блокнот, а не терять в голове"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-tech-detox",
+      "prompt": {
+        "en": "Which tech boundary would make your week feel calmer?",
+        "ru": "Какое правило с гаджетами сделало бы твою неделю спокойнее?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Keep phones outside the bedroom and charge them in the hallway overnight",
+          "ru": "Оставлять телефон заряжаться в прихожей и никогда не брать в кровать"
+        },
+        {
+          "en": "Delete all short-form vertical video feeds across every device permanently",
+          "ru": "Навсегда убрать ленты коротких вертикальных видео со всех устройств"
+        },
+        {
+          "en": "Bundle non-urgent notifications into two calm check-ins at noon and 6 PM",
+          "ru": "Получать несрочные уведомления только два раза в день — в полдень и в 6 вечера"
+        },
+        {
+          "en": "Spend every Sunday completely screen-free with books, walks, and friends",
+          "ru": "Проводить каждое воскресенье совсем без экранов — с книгами и прогулками"
+        },
+        {
+          "en": "Switch every phone and laptop screen to calm grayscale after 8 PM",
+          "ru": "Автоматически переводить все экраны в чёрно-белый режим после восьми вечера"
+        },
+        {
+          "en": "Leave work chat and email strictly off your personal phone forever",
+          "ru": "Никогда не ставить рабочую почту и чаты на свой личный телефон"
+        },
+        {
+          "en": "Keep only five essential apps on your phone home screen with zero badges",
+          "ru": "Оставить на главном экране пять нужных программ и убрать все красные кружки"
+        },
+        {
+          "en": "Spend the first full hour of every morning completely offline before checking feeds",
+          "ru": "Проводить первый час после пробуждения полностью офлайн без новостей и чатов"
+        },
+        {
+          "en": "Require a peaceful phone-basket rule whenever friends gather for dinner",
+          "ru": "Складывать все телефоны в стопку на время дружеских ужинов и встреч"
+        },
+        {
+          "en": "Replace late-night mindless scrolling with calm radio or audiobooks in bed",
+          "ru": "Заменить ночную ленту в кровати спокойным радио или аудиокнигами"
+        },
+        {
+          "en": "Use a barebones e-ink reader for news and articles instead of glowing tabs",
+          "ru": "Читать новости и статьи с электронной бумаги вместо яркого экрана браузера"
+        },
+        {
+          "en": "Mute every group chat permanently except direct calls and three close circles",
+          "ru": "Навсегда отключить звук во всех групповых чатах, кроме трёх самых близких"
+        },
+        {
+          "en": "Block online shopping sites after 9 PM so late-night impulse buys vanish",
+          "ru": "Блокировать все магазины после девяти вечера, чтобы не покупать лишнее ночью"
+        },
+        {
+          "en": "Take one full offline weekend trip into nature every single month",
+          "ru": "Раз в месяц уезжать на выходные на природу в режим полной тишины"
+        },
+        {
+          "en": "Keep all social feeds off your phone and browse them only on a weekend laptop",
+          "ru": "Удалить соцсети с телефона и открывать их только на ноутбуке по выходным"
+        },
+        {
+          "en": "Swap algorithmic autoplay queues for intentional playlists you pick yourself",
+          "ru": "Отключить автовоспроизведение и включать только ту музыку и видео, что выбрал сам"
+        },
+        {
+          "en": "Use a dedicated physical alarm clock and paper notebook beside your bed",
+          "ru": "Держать у кровати обычный будильник и бумажный блокнот вместо смартфона"
+        },
+        {
+          "en": "Disable breaking-news push alerts permanently and read one clean morning digest",
+          "ru": "Отключить срочные пуш-новости и читать одну спокойную утреннюю сводку"
+        },
+        {
+          "en": "Limit streaming shows to two episodes per evening with automatic screen shutoff",
+          "ru": "Смотреть максимум две серии за вечер, а затем выключать телевизор"
+        },
+        {
+          "en": "Keep cameras and microphones physically covered whenever you are off calls",
+          "ru": "Закрывать камеру и отключать микрофон на ноутбуке сразу после окончания созвона"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-practical-crafts",
+      "prompt": {
+        "en": "Which practical hands-on skill would you instantly gain?",
+        "ru": "Что из полезных дел руками ты бы освоил за один день?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Tailor and hem your own shirts, coats, and trousers to fit like custom wear",
+          "ru": "Ушивать и подгонять любую одежду идеально по своей фигуре"
+        },
+        {
+          "en": "Diagnose and repair laptops, phones, and sluggish home Wi-Fi effortlessly",
+          "ru": "Легко находить и чинить поломки ноутбуков, телефонов и домашней сети"
+        },
+        {
+          "en": "Build sturdy solid-wood bookshelves, dining tables, and clean cabinetry",
+          "ru": "Мастерить крепкие деревянные полки, столы и аккуратные шкафы"
+        },
+        {
+          "en": "Bake blistered sourdough loaves, flaky croissants, and crisp pizza dough",
+          "ru": "Печь дома хрустящий хлеб на закваске, круассаны и тонкое тесто для пиццы"
+        },
+        {
+          "en": "Give genuinely therapeutic deep-tissue neck and shoulder massages",
+          "ru": "Делать по-настоящему крутой расслабляющий массаж шеи и плеч"
+        },
+        {
+          "en": "Service bicycles, swap brakes, and handle basic car maintenance yourself",
+          "ru": "Самостоятельно обслуживать велосипед, менять колодки и следить за машиной"
+        },
+        {
+          "en": "Shoot warm, flattering candid portraits of friends in any messy lighting",
+          "ru": "Снимать живые красивые портреты друзей на любой свет и камеру"
+        },
+        {
+          "en": "Grow abundant herbs, crisp greens, and sweet tomatoes on a small balcony",
+          "ru": "Выращивать ароматную зелень, салаты и сладкие помидоры прямо на балконе"
+        },
+        {
+          "en": "Pull rich café-grade espresso and silky pour-over coffee every morning",
+          "ru": "Варить дома насыщенный эспрессо и чистый фильтр-кофе не хуже кофейни"
+        },
+        {
+          "en": "Pack a single sleek carry-on bag for three weeks abroad with room to spare",
+          "ru": "Укладывать вещи на три недели поездки в одну компактную ручную кладь"
+        },
+        {
+          "en": "Negotiate calmly and save 20% on apartments, cars, and repair quotes",
+          "ru": "Спокойно торговаться и сбивать цену на жильё, авто и ремонт на 20%"
+        },
+        {
+          "en": "Fix leaky faucets, clogged drains, and faulty light switches in twenty minutes",
+          "ru": "Чинить текущие краны, засоры и розетки за двадцать минут без мастера"
+        },
+        {
+          "en": "Sharpen kitchen knives cleanly and cook full weeknight dinners in 15 minutes",
+          "ru": "Идеально точить ножи и готовить вкусный ужин за пятнадцать минут"
+        },
+        {
+          "en": "Restore scuffed leather shoes, jackets, and vintage wooden chairs like new",
+          "ru": "Восстанавливать кожаную обувь, куртки и старые стулья до вида новых"
+        },
+        {
+          "en": "Cut and style your own hair cleanly without ever getting a bad trim",
+          "ru": "Аккуратно подстригать и укладывать себя сам без неудачных походов в салон"
+        },
+        {
+          "en": "Administer calm, textbook-clean first aid in outdoor or kitchen emergencies",
+          "ru": "Хладнокровно и грамотно оказывать первую помощь в быту и походе"
+        },
+        {
+          "en": "Read architectural floor plans and arrange any room for light and flow",
+          "ru": "Чувствовать пространство и расставлять мебель так, чтобы комната дышала"
+        },
+        {
+          "en": "Tie rock-solid sailing, camping, and cargo knots that untie with one tug",
+          "ru": "Вязать надёжные морские и походные узлы, которые развязываются одним рывком"
+        },
+        {
+          "en": "Cleanly paint interior rooms, trim, and cabinets with zero drips or tape bleed",
+          "ru": "Красить стены, плинтусы и мебель идеально ровно без единого подтёка"
+        },
+        {
+          "en": "Spot mushrooms, wild herbs, and edible berries safely on autumn forest hikes",
+          "ru": "Безошибочно разбираться в съедобных грибах, травах и ягодах в лесу"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-city-tradeoffs",
+      "prompt": {
+        "en": "Which neighborhood feature would matter most within a five-minute walk?",
+        "ru": "Какое место в пяти минутах пешком от дома радовало бы тебя больше всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A quiet shaded park with gravel running paths and tall century-old trees",
+          "ru": "Тихий тенистый парк с беговыми дорожками и вековыми деревьями"
+        },
+        {
+          "en": "An express underground train stop reaching anywhere downtown in ten minutes",
+          "ru": "Станция скоростного метро, откуда за десять минут доедешь в центр"
+        },
+        {
+          "en": "A bright local grocery market with fresh bread, ripe produce, and hot soup",
+          "ru": "Светлый продуктовый рынок со свежим хлебом, фруктами и готовой едой"
+        },
+        {
+          "en": "A sunlit independent café with big wooden tables and zero rush",
+          "ru": "Уютная кофейня с большими деревянными столами, где никто не торопит"
+        },
+        {
+          "en": "A spotless neighborhood athletic club with a 25-meter lap pool and sauna",
+          "ru": "Чистый спортивный клуб с длинным бассейном и хорошей сауной"
+        },
+        {
+          "en": "A pedestrian market street filled with bakeries, cheese shops, and flower stalls",
+          "ru": "Пешеходная улочка с булочными, сырными лавками и цветочными киосками"
+        },
+        {
+          "en": "A silent public library open late with deep armchairs and warm lamps",
+          "ru": "Тихая городская библиотека до позднего вечера с удобными креслами"
+        },
+        {
+          "en": "A reliable 24-hour walk-in clinic and well-stocked neighborhood pharmacy",
+          "ru": "Надёжная круглосуточная клиника и хорошая аптека прямо за углом"
+        },
+        {
+          "en": "A scenic car-free river promenade built for sunset walks and morning jogs",
+          "ru": "Красивая пешеходная набережная вдоль реки для пробежек и прогулок"
+        },
+        {
+          "en": "An intimate neighborhood cinema screening new indie films and restored classics",
+          "ru": "Камерный кинотеатр у дома со свежими новинками и классикой кино"
+        },
+        {
+          "en": "A safe separated bike network connecting your block to the entire city",
+          "ru": "Сеть безопасных велодорожек прямо от подъезда в любой конец города"
+        },
+        {
+          "en": "An indoor climbing gym and outdoor basketball courts lit until midnight",
+          "ru": "Отличный скалодром и уличные площадки с освещением до полуночи"
+        },
+        {
+          "en": "A calm community garden with shared tool sheds and weekend swaps",
+          "ru": "Уютный соседский сад с общими инструментами и встречами по выходным"
+        },
+        {
+          "en": "An independent bookstore hosting thoughtful evening author talks",
+          "ru": "Живой книжный магазин с тёплыми вечерними встречами и лекциями"
+        },
+        {
+          "en": "A clean sandy dog park and fenced green lawn where neighbors actually chat",
+          "ru": "Чистый зелёный сквер, где приятно гулять с собакой и знать соседей"
+        },
+        {
+          "en": "A casual noodle and dumpling bar open past midnight with fair prices",
+          "ru": "Вкусное недорогое бистро с горячей лапшой, открытое за полночь"
+        },
+        {
+          "en": "A sunny public plaza with fountain benches and weekend acoustic street music",
+          "ru": "Солнечная площадь с лавочками у фонтана и живой музыкой по выходным"
+        },
+        {
+          "en": "A clean dry cleaner, tailor, and reliable parcel locker all on one corner",
+          "ru": "Отличная химчистка, ателье и круглосуточный постамат в соседнем доме"
+        },
+        {
+          "en": "A direct regional train station whisking you to beaches or trails in 35 minutes",
+          "ru": "Станция электрички, которая за полчаса увозит к лесу или морю"
+        },
+        {
+          "en": "A cozy craft workshop with shared pottery wheels and woodworking benches",
+          "ru": "Мастерская рядом с домом со столами для столярки и гончарным кругом"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-subscription-bundle",
+      "prompt": {
+        "en": "Which recurring expense would you erase from your budget forever?",
+        "ru": "Какой регулярный платёж ты бы убрал из своего бюджета навсегда?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "All home electricity, heating, cooling, and water utility bills",
+          "ru": "Все счета за электричество, отопление, воду и прочую коммуналку"
+        },
+        {
+          "en": "High-speed home fiber internet and unlimited global mobile data",
+          "ru": "Домашний скоростной интернет и безлимитную мобильную связь по миру"
+        },
+        {
+          "en": "Every local metro ride, bus ticket, commuter train, and city taxi",
+          "ru": "Проезд на метро, электричках, автобусах и городском такси"
+        },
+        {
+          "en": "All dental cleanings, fillings, eye exams, and prescription glasses",
+          "ru": "Приёмы стоматолога, чистки, проверку зрения и новые очки"
+        },
+        {
+          "en": "Gym memberships, yoga studios, swimming pools, and fitness classes",
+          "ru": "Абонементы в спортзал, бассейн, на йогу и любые тренировки"
+        },
+        {
+          "en": "Dry cleaning, garment alterations, laundry detergent, and shoe repair",
+          "ru": "Химчистку, подгонку одежды, порошки и ремонт любимой обуви"
+        },
+        {
+          "en": "All music, movie, audiobook, cloud storage, and news subscriptions",
+          "ru": "Все подписки на музыку, кино, книги, облачные диски и прессу"
+        },
+        {
+          "en": "Haircuts, salon visits, skincare essentials, and sunscreen all year",
+          "ru": "Стрижки, уход за волосами и качественную базовую косметику"
+        },
+        {
+          "en": "Professional house cleaning twice a month from top to bottom",
+          "ru": "Генеральную уборку квартиры дважды в месяц от проверенного сервиса"
+        },
+        {
+          "en": "Car insurance, parking garages, highway tolls, and annual registration",
+          "ru": "Страховку, платные парковки, платные трассы и техосмотр машины"
+        },
+        {
+          "en": "All pet food, litter, grooming, and routine veterinary checkups",
+          "ru": "Корма, груминг и плановые визиты к ветеринару для питомцев"
+        },
+        {
+          "en": "Shipping fees, express delivery charges, and online return labels",
+          "ru": "Плату за курьерскую доставку и оформление возвратов в магазинах"
+        },
+        {
+          "en": "Daily coffee shop stops and fresh bakery pastries on morning walks",
+          "ru": "Ежедневный кофе навынос и свежую выпечку в утренней кофейне"
+        },
+        {
+          "en": "Homeowners or renters insurance plus emergency appliance service calls",
+          "ru": "Страховку жилья и любой срочный вызов мастера по поломкам дома"
+        },
+        {
+          "en": "Work software tools, photo editors, cloud backups, and domain renewals",
+          "ru": "Рабочие программы, облачные бэкапы, домены и графические редакторы"
+        },
+        {
+          "en": "Fresh bedsheets, bath towels, and kitchen basics replaced whenever worn",
+          "ru": "Обновление постельного белья, полотенец и базовой утвари по мере износа"
+        },
+        {
+          "en": "All bottled water, sparkling water, tea leaves, and coffee beans at home",
+          "ru": "Любую питьевую воду, хороший листовой чай и зерновой кофе домой"
+        },
+        {
+          "en": "Annual health checkups, blood panels, and physical therapy sessions",
+          "ru": "Ежегодные чекапы здоровья, анализы и сеансы лечебного массажа"
+        },
+        {
+          "en": "Airport parking, checked baggage fees, and hotel resort surcharges",
+          "ru": "Парковку в аэропорту, доплаты за багаж и курортные сборы отелей"
+        },
+        {
+          "en": "Birthday wrapping, greeting cards, flowers, and host gifts year-round",
+          "ru": "Букеты цветов, открытки и приятные гостинцы на все праздники в году"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-commute-mobility",
+      "prompt": {
+        "en": "How would you commute if every option took the exact same time?",
+        "ru": "Как бы ты добирался по делам, если бы дорога занимала одинаковое время?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Walking briskly along a shaded pedestrian avenue lined with bakeries",
+          "ru": "Бодрым шагом по зелёному пешеходному бульвару мимо пекарен"
+        },
+        {
+          "en": "Gliding smoothly on an electric bike down a dedicated tree-lined lane",
+          "ru": "С ветерком на электровелосипеде по отдельной ровной дорожке"
+        },
+        {
+          "en": "Riding a quiet modern tram with huge windows and a guaranteed seat",
+          "ru": "На тихом современном трамвае с большими окнами и свободным местом"
+        },
+        {
+          "en": "Cruising alone in a whisper-quiet electric car along a scenic river road",
+          "ru": "За рулём тихого электромобиля по красивой дороге вдоль реки"
+        },
+        {
+          "en": "Taking an express commuter ferry across open water with hot coffee on deck",
+          "ru": "На быстром пароме по реке с чашкой горячего кофе на открытой палубе"
+        },
+        {
+          "en": "Reading uninterrupted in a clean, uncrowded underground metro car",
+          "ru": "В чистом спокойном вагоне метро с книгой и без толкучки"
+        },
+        {
+          "en": "Carpooling with one witty friend who loves driving and plays great playlists",
+          "ru": "На пассажирском сиденье у весёлого друга с крутым плейлистом"
+        },
+        {
+          "en": "Taking a regional double-decker train where you sit upstairs watching gardens",
+          "ru": "На втором этаже тихой пригородной электрички с видом на сады"
+        },
+        {
+          "en": "Zipping through warm, dry mornings on a nimble vintage Vespa scooter",
+          "ru": "На юрком ретро-скутере по сухим тёплым улицам с утренним солнцем"
+        },
+        {
+          "en": "Walking down three flights of stairs straight into a sunny courtyard studio",
+          "ru": "Спускаться по лестнице пешком прямо во двор-студию своего дома"
+        },
+        {
+          "en": "Sitting in the front upper seat of a quiet electric double-decker bus",
+          "ru": "На переднем сиденье второго этажа бесшумного электробуса"
+        },
+        {
+          "en": "Riding a swift cable car gliding smoothly over red rooftops and hills",
+          "ru": "В панорамной кабинке канатной дороги над крышами и холмами"
+        },
+        {
+          "en": "Skating or longboarding smoothly along a spotless riverside concrete path",
+          "ru": "На лонгборде или роликах по идеальной гладкой набережной"
+        },
+        {
+          "en": "Sharing a calm quiet shuttle van with neighbors who never talk before 9 AM",
+          "ru": "В комфортном микроавтобусе с соседями, которые уважают утреннюю тишину"
+        },
+        {
+          "en": "Taking an automated driverless pod while knocking out five emails peacefully",
+          "ru": "В личной беспилотной капсуле, спокойно допивая утренний чай"
+        },
+        {
+          "en": "Pedaling a classic Dutch upright bike with a wide wooden basket up front",
+          "ru": "На удобном городском велосипеде с прямой посадкой и большой корзиной"
+        },
+        {
+          "en": "Jogging cleanly with a light backpack then stepping into a hot office shower",
+          "ru": "Лёгкой пробежкой на работу с тёплым душем и свежей одеждой на месте"
+        },
+        {
+          "en": "Being chauffeured calmly in a comfortable sedan while listening to podcasts",
+          "ru": "На заднем сиденье тихого седана с любимым подкастом и без пробок"
+        },
+        {
+          "en": "Crossing a wide stone bridge on foot watching rowers and morning fog",
+          "ru": "Пешком через широкий каменный мост с видом на воду и утренний туман"
+        },
+        {
+          "en": "Riding an elevated monorail weaving gently above city parks",
+          "ru": "На плавном монорельсе прямо над кронами городских парков"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-social-superpowers",
+      "prompt": {
+        "en": "Which social skill would make conversations way smoother?",
+        "ru": "Какое умение в общении сделало бы твои разговоры намного легче?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Think of the clever, kind comeback right in the moment instead of hours later",
+          "ru": "Находить остроумный и точный ответ прямо в разговоре, а не вечером в душе"
+        },
+        {
+          "en": "Read the mood and unspoken tension of any room within ten seconds",
+          "ru": "За десять секунд считывать атмосферу и скрытое напряжение в любой компании"
+        },
+        {
+          "en": "Exit long meandering conversations gracefully without hurting anyone's feelings",
+          "ru": "Красиво и тепло выходить из затянувшейся болтовни без обид"
+        },
+        {
+          "en": "Turn heated group arguments back into calm practical teamwork effortlessly",
+          "ru": "Мягко переводить горячий спор в спокойный и конструктивный разговор"
+        },
+        {
+          "en": "Deliver crisp five-minute talks completely without notes or shaky hands",
+          "ru": "Уверенно выступать пять минут перед залом без шпаргалок и волнения"
+        },
+        {
+          "en": "Ask the exact thoughtful follow-up question that makes people feel heard",
+          "ru": "Задавать точный вопрос, от которого собеседник сразу чувствует искренний интерес"
+        },
+        {
+          "en": "Tell instantly whether a short text message is playful teasing or real annoyance",
+          "ru": "Точно понимать по короткому сообщению, шутит человек или реально сердится"
+        },
+        {
+          "en": "Break heavy awkward silences with a warm, funny remark everyone enjoys",
+          "ru": "Разряжать неловкую паузу живой и уместной шуткой для всех за столом"
+        },
+        {
+          "en": "State firm personal boundaries warmly without sounding defensive or harsh",
+          "ru": "Спокойно отстаивать личные границы без резкости и оправданий"
+        },
+        {
+          "en": "Blend easily into any unfamiliar dinner party and connect shy guests together",
+          "ru": "Легко знакомить стеснительных гостей и создавать уют в любой новой компании"
+        },
+        {
+          "en": "Give sincere, specific compliments that stick with someone all month",
+          "ru": "Делать такие точные и искренние комплименты, что человек помнит их месяц"
+        },
+        {
+          "en": "Hold steady, relaxed eye contact without feeling stiff or self-conscious",
+          "ru": "Держать спокойный живой зрительный контакт без скованности"
+        },
+        {
+          "en": "Tell a two-minute story with crisp pacing so nobody interrupts or drifts off",
+          "ru": "Рассказывать любую историю так увлекательно, что все слушают до финала"
+        },
+        {
+          "en": "Deliver tricky constructive feedback so the other person feels supported",
+          "ru": "Говорить о чужих ошибках бережно и по делу, не вызывая обиды"
+        },
+        {
+          "en": "Spot hidden sincerity and genuine kindness behind quiet, awkward strangers",
+          "ru": "Сразу видеть надёжных и добрых людей за внешней застенчивостью"
+        },
+        {
+          "en": "Apologize cleanly without rambling excuses when you genuinely messed up",
+          "ru": "Уметь искренне и достойно извиниться без длинных оправданий"
+        },
+        {
+          "en": "Ask for favors, raises, or extensions directly without sweating through your shirt",
+          "ru": "Прямо и спокойно просить о повышении или помощи без лишней неловкости"
+        },
+        {
+          "en": "Connect comfortably across generations with both kids and grandparents",
+          "ru": "С лёгкостью находить общий язык и с малышами, и со старшим поколением"
+        },
+        {
+          "en": "Catch subtle social cues that a guest is tired and wrap up hosting on time",
+          "ru": "Вовремя замечать, что гости устали, и мягко завершать вечер на хорошей ноте"
+        },
+        {
+          "en": "Keep a poker face during absurd negotiations while staying friendly inside",
+          "ru": "Держать спокойное доброжелательное лицо на самых странных переговорах"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-learning-shortcuts",
+      "prompt": {
+        "en": "Which mental ability would you unlock permanently?",
+        "ru": "Какую способность ума ты бы открыл для себя навсегда?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Reach smooth everyday fluency in any new language within six weeks",
+          "ru": "Осваивать любой новый язык до уверенного общения всего за шесть недель"
+        },
+        {
+          "en": "Read dense non-fiction at double speed while retaining every core insight",
+          "ru": "Читать сложные книги вдвое быстрее и надолго запоминать главные идеи"
+        },
+        {
+          "en": "Spot misleading charts, cherry-picked stats, and fake claims in seconds",
+          "ru": "За секунды видеть манипуляции в графиках, цифрах и громких заголовках"
+        },
+        {
+          "en": "Compute percentages, compound interest, and mental math in half a second",
+          "ru": "Мгновенно считать в уме проценты, сложные ставки и сдачу"
+        },
+        {
+          "en": "Master unfamiliar professional software shortcuts in a single afternoon",
+          "ru": "Осваивать сложные рабочие программы и горячие клавиши за один вечер"
+        },
+        {
+          "en": "Remember key takeaways from every podcast, lecture, and documentary cleanly",
+          "ru": "Чётко запоминать суть из каждого прослушанного подкаста и лекции"
+        },
+        {
+          "en": "Shift seamlessly between big-picture creative ideas and tiny spreadsheet details",
+          "ru": "Легко переключаться между широкими идеями и мелкой работой в таблицах"
+        },
+        {
+          "en": "Visualize 3D layouts, packing spaces, and floor plans accurately in your head",
+          "ru": "Точно прикидывать объём, габариты мебели и планировку комнаты в голове"
+        },
+        {
+          "en": "Draft crisp, persuasive writing in half the normal time with zero fluff",
+          "ru": "Писать ясные и убедительные тексты вдвое быстрее без воды"
+        },
+        {
+          "en": "Think three moves ahead effortlessly in chess, strategy games, and planning",
+          "ru": "Просчитывать на три хода вперёд в шахматах, играх и сложных планах"
+        },
+        {
+          "en": "Recall exact book quotes, dates, and geography facts you learned years ago",
+          "ru": "Вспоминать точные цитаты, даты и факты спустя годы после чтения"
+        },
+        {
+          "en": "Pick up physical coordination skills like skiing, dancing, or swimming twice as fast",
+          "ru": "Вдвое быстрее схватывать движения в танцах, плавании или горных лыжах"
+        },
+        {
+          "en": "Listen to complex instructions once and follow every step cleanly without notes",
+          "ru": "Запоминать сложные инструкции с первого раза и делать всё без записей"
+        },
+        {
+          "en": "Distill messy hour-long debates into the two real disagreements at the center",
+          "ru": "Сводить часовой спор к двум реальным пунктам, из-за которых все спорят"
+        },
+        {
+          "en": "Read musical sheet notation as smoothly as plain English text",
+          "ru": "Читать ноты с листа так же свободно, как обычный текст в книге"
+        },
+        {
+          "en": "Learn people's cultural etiquette quickly so you blend naturally anywhere",
+          "ru": "Быстро схватывать местные обычаи и вести себя естественно в любой стране"
+        },
+        {
+          "en": "Stay mentally sharp during late-evening problem solving without brain fog",
+          "ru": "Сохранять ясную и быструю голову даже при решении задач поздним вечером"
+        },
+        {
+          "en": "Connect seemingly unrelated ideas from history, science, and everyday work",
+          "ru": "Находить неожиданные точные связи между историей, наукой и своей работой"
+        },
+        {
+          "en": "Teach tricky concepts to beginners in simple pictures they grasp instantly",
+          "ru": "Объяснять сложные темы новичкам на простых примерах за пару минут"
+        },
+        {
+          "en": "Catch subtle logic flaws in your own assumptions before committing months to them",
+          "ru": "Вовремя замечать слабые места в своих планах ещё до старта большого дела"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-weather-seasons",
+      "prompt": {
+        "en": "Which climate rhythm would you happily live in year-round?",
+        "ru": "Какая погода и смена сезонов за окном радовали бы тебя круглый год?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Crisp sunny autumn afternoons at 15°C with dry golden leaves underfoot",
+          "ru": "Сухие солнечные осенние дни около +15 и шуршащие золотые листья"
+        },
+        {
+          "en": "Mild ocean spring hovering near 20°C with gentle salty coastal breezes",
+          "ru": "Мягкая весна у океана около +20 с лёгким свежим морским бризом"
+        },
+        {
+          "en": "Four distinct seasons with snowy December mornings and warm July evenings",
+          "ru": "Четыре чётких сезона со снежным декабрём и тёплыми летними вечерами"
+        },
+        {
+          "en": "Warm dry Mediterranean days cooled every night by gentle mountain air",
+          "ru": "Тёплые сухие средиземноморские дни с прохладным горным воздухом по ночам"
+        },
+        {
+          "en": "Misty pine-scented mountain mornings clearing into bright blue skies by noon",
+          "ru": "Прохладное утро в хвойном тумане и ясное синее небо ровно к полудню"
+        },
+        {
+          "en": "Lush tropical warmth cooled reliably by a brief refreshing 4 PM rain shower",
+          "ru": "Тёплое лето круглый год с коротким освежающим ливнем ровно в четыре дня"
+        },
+        {
+          "en": "Long bright northern June nights and cozy frost-free candlelit winters",
+          "ru": "Долгие светлые белые ночи летом и мягкая уютная зима без слякоти"
+        },
+        {
+          "en": "Sunny dry high-desert warmth by day and crisp sweater weather under bright stars",
+          "ru": "Сухое солнце днём и прохладные звёздные вечера под тёплый свитер"
+        },
+        {
+          "en": "Steady year-round 22°C comfort where you rarely need a heavy coat or AC",
+          "ru": "Ровные +22 круглый год, когда почти не нужны ни пуховик, ни кондиционер"
+        },
+        {
+          "en": "Bright blue winter mornings with powdery snow that melts cleanly off sidewalks",
+          "ru": "Морозное солнечное утро с пушистым снегом и всегда чистым сухим асфальтом"
+        },
+        {
+          "en": "Warm summer days broken weekly by dramatic evening thunderstorms and cool air",
+          "ru": "Тёплое лето с редкими красивыми вечерними грозами и свежестью после них"
+        },
+        {
+          "en": "Early spring blossoms for six months and crisp late-September weather for six",
+          "ru": "Полгода цветущей весны и полгода сухого, свежего раннего сентября"
+        },
+        {
+          "en": "Calm foggy mornings beside coastal cliffs clearing into sunny afternoon hikes",
+          "ru": "Утренний туман над морскими скалами и солнечный день для прогулок"
+        },
+        {
+          "en": "Breezy island climate where trade winds keep humidity pleasantly low",
+          "ru": "Островная погода, где постоянный лёгкий ветер не даёт удушливой жары"
+        },
+        {
+          "en": "Dry sunny days Monday through Friday and soft cozy rain every Sunday afternoon",
+          "ru": "Ясная сухая погода всю неделю и тихий уютный дождик днём в воскресенье"
+        },
+        {
+          "en": "Short lively winters just long enough for skiing followed by eight warm months",
+          "ru": "Короткая снежная зима ровно на лыжный сезон и восемь тёплых месяцев"
+        },
+        {
+          "en": "Gentle golden hour light lasting two full hours every clear evening",
+          "ru": "Мягкий золотой закат, который тянется по два часа каждый ясный вечер"
+        },
+        {
+          "en": "Cool 12°C mornings perfect for coffee and sweaters warming gently to 23°C",
+          "ru": "Бодрые +12 утром для кофе в свитере и комфортные +23 к обеду"
+        },
+        {
+          "en": "Rain that falls strictly overnight from midnight to 5 AM leaving bright mornings",
+          "ru": "Дожди, которые идут строго с полуночи до пяти утра, оставляя ясное утро"
+        },
+        {
+          "en": "Mild rainy autumn weeks in cozy cafés paired with cloudless beach summers",
+          "ru": "Уютная дождливая осень с кофейнями и полностью солнечное пляжное лето"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-career-paths",
+      "prompt": {
+        "en": "Which alternate job would you gladly do for five years at high pay?",
+        "ru": "Что из этого ты бы выбрал новой профессией на пять лет за высокую зарплату?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Restore classic wooden sailboats inside a sunlit harbor workshop",
+          "ru": "Реставрировать деревянные парусники в светлой мастерской у залива"
+        },
+        {
+          "en": "Design calm acoustic libraries and intimate concert halls around the world",
+          "ru": "Проектировать тихие библиотеки и камерные концертные залы по миру"
+        },
+        {
+          "en": "Curate hands-on exhibits for a major national science and space museum",
+          "ru": "Создавать интерактивные выставки для крупного музея науки и космоса"
+        },
+        {
+          "en": "Run a cozy independent corner bookshop with an espresso bar inside",
+          "ru": "Управлять уютным независимым книжным магазином с кофейней внутри"
+        },
+        {
+          "en": "Scout scenic small towns, mountain passes, and old cafés for film directors",
+          "ru": "Искать красивые городки, перевалы и старые кафе для съёмок кино"
+        },
+        {
+          "en": "Design clever compact tiny homes out of warm sustainable timber",
+          "ru": "Придумывать умные компактные дома из натурального дерева"
+        },
+        {
+          "en": "Host a calm late-night radio show sharing stories behind classic records",
+          "ru": "Вести ночное музыкальное радиошоу с историями о любимых пластинках"
+        },
+        {
+          "en": "Test and anonymously review boutique hotels and sleeper train routes",
+          "ru": "Тайно проверять и оценивать бутик-отели и красивые железнодорожные маршруты"
+        },
+        {
+          "en": "Teach practical personal finance, cooking, and life skills to high-school seniors",
+          "ru": "Учить старшеклассников финансам, готовке и полезным взрослым навыкам"
+        },
+        {
+          "en": "Craft fine mechanical watches and repair heirloom clocks in a quiet studio",
+          "ru": "Собирать и чинить тонкие механические часы в спокойной мастерской"
+        },
+        {
+          "en": "Map alpine hiking trails and restore wooden footbridges in national parks",
+          "ru": "Прокладывать горные маршруты и обновлять мостики в национальных парках"
+        },
+        {
+          "en": "Produce calm documentary shorts highlighting traditional artisans worldwide",
+          "ru": "Снимать короткие документальные фильмы о редких мастерах по всему миру"
+        },
+        {
+          "en": "Lead small friendly food-market walking tours in historic coastal neighborhoods",
+          "ru": "Водить небольшие гастрономические прогулки по старым рынкам у моря"
+        },
+        {
+          "en": "Design clean public parks, shade trees, and walkable plazas for mid-sized cities",
+          "ru": "Проектировать удобные городские парки, аллеи и пешеходные площади"
+        },
+        {
+          "en": "Help overwhelmed families organize chaotic attics and digitize old albums",
+          "ru": "Помогать семьям разбирать старые архивы и оцифровывать редкие фотоальбомы"
+        },
+        {
+          "en": "Roast small-batch specialty coffee and source beans directly from small farms",
+          "ru": "Обжаривать редкий кофе и ездить за зерном прямо к фермерам"
+        },
+        {
+          "en": "Build board games and tactile wooden puzzles tested in neighborhood game nights",
+          "ru": "Придумывать настольные игры и деревянные головоломки с тестами по вечерам"
+        },
+        {
+          "en": "Manage a coastal botanical conservatory packed with rare ferns and orchids",
+          "ru": "Ухаживать за оранжереей у моря с редкими папоротниками и орхидеями"
+        },
+        {
+          "en": "Advise young indie creators on fair contracts and healthy creative business models",
+          "ru": "Помогать молодым авторам с честными договорами и устойчивыми проектами"
+        },
+        {
+          "en": "Lead evening astronomy walks and stargazing camps under dark desert skies",
+          "ru": "Проводить вечерние экскурсии по звёздному небу в горах и пустынях"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-household-automation",
+      "prompt": {
+        "en": "Which annoying household chore would you erase forever?",
+        "ru": "Какую рутину по дому ты бы навсегда убрал из жизни?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Scrubbing greasy baking trays, burnt pans, and unloading the dishwasher",
+          "ru": "Мытьё жирных противней, пригоревших сковородок и разбор посудомойки"
+        },
+        {
+          "en": "Folding laundry piles, matching lost socks, and putting clothes away",
+          "ru": "Складывание гор чистого белья, поиск пар носков и разбор шкафа"
+        },
+        {
+          "en": "Scrubbing shower glass, bathroom grout, sinks, and stubborn soap buildup",
+          "ru": "Чистку душевой кабины, плиточных швов, раковины и налёта в ванной"
+        },
+        {
+          "en": "Weekly supermarket aisles, hauling heavy grocery bags, and unpacking shelves",
+          "ru": "Походы в супермаркет, таскание тяжёлых пакетов и разбор покупок"
+        },
+        {
+          "en": "Dusting baseboards, window blinds, shelves, and tight corners behind sofas",
+          "ru": "Вытирание пыли с плинтусов, жалюзи, полок и углов за шкафами"
+        },
+        {
+          "en": "Vacuuming stubborn pet hair off rugs and mopping kitchen tile floors",
+          "ru": "Уборку шерсти с ковров пылесосом и регулярное мытьё полов"
+        },
+        {
+          "en": "Sorting recycling bins, rinsing jars, and hauling leaky trash bags downstairs",
+          "ru": "Сортировку вторсырья, мытьё банок и вынос тяжёлых пакетов с мусором"
+        },
+        {
+          "en": "Stripping bedsheets and wrestling a king-size duvet into its cover",
+          "ru": "Смену постельного белья и борьбу с заправкой одеяла в пододеяльник"
+        },
+        {
+          "en": "Clearing expired condiment jars and scrubbing sticky refrigerator shelves",
+          "ru": "Разбор старых банок и мытьё липких полок в холодильнике"
+        },
+        {
+          "en": "Ironing crisp work shirts and steaming wrinkled linen dresses and coats",
+          "ru": "Глажку деловых рубашек и отпаривание мятых льняных вещей"
+        },
+        {
+          "en": "Weeding garden beds, raking wet autumn leaves, and shoveling icy driveways",
+          "ru": "Прополку сорняков, уборку мокрых листьев и чистку снега у порога"
+        },
+        {
+          "en": "Assembling flat-pack furniture with tiny hex wrenches and confusing diagrams",
+          "ru": "Сборку новой мебели по запутанным схемам с маленьким шестигранником"
+        },
+        {
+          "en": "Scrubbing baked-on oven splatters, range hoods, and microwave ceilings",
+          "ru": "Оттирание духовки, жирных фильтров вытяжки и стенок микроволновки"
+        },
+        {
+          "en": "Washing high outside windows and wiping streaky glass balcony railings",
+          "ru": "Мытьё высоких окон снаружи и стеклянных перил без разводов"
+        },
+        {
+          "en": "Unclogging shower hair drains and tightening wobbly kitchen cabinet hinges",
+          "ru": "Прочистку слива в ванной и подкручивание расшатанных дверок шкафа"
+        },
+        {
+          "en": "Deep-cleaning winter salt mud from entry mats and wiping dusty shoes",
+          "ru": "Отмывание зимней грязи и соли с ковриков и уличной обуви"
+        },
+        {
+          "en": "Defrosting icy freezer drawers and wiping condensation drip trays",
+          "ru": "Разморозку ледяной морозилки и сушку поддонов с водой"
+        },
+        {
+          "en": "Untangling holiday lights and hauling heavy storage bins up attic ladders",
+          "ru": "Распутывание гирлянд и перетаскивание сезонных коробок в кладовку"
+        },
+        {
+          "en": "Sorting old paper mail, shredding junk flyers, and organizing drawer cables",
+          "ru": "Разбор бумажных квитанций, макулатуры и клубка проводов в ящике"
+        },
+        {
+          "en": "Packing up empty cardboard shipping boxes and breaking them down cleanly",
+          "ru": "Разрезание и вынос десятков картонных коробок от посылок"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-weekend-rituals",
+      "prompt": {
+        "en": "Which guaranteed weekend ritual would recharge you best?",
+        "ru": "Какой идеальный ритуал выходного дня заряжал бы тебя лучше всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A slow Saturday farmers market walk with hot coffee and warm pastries",
+          "ru": "Неспешная субботняя прогулка на фермерский рынок с горячим кофе и выпечкой"
+        },
+        {
+          "en": "A brisk three-hour hike up to a quiet hilltop overlook with thermos tea",
+          "ru": "Бодрый трёхчасовой поход на тихую вершину холма с горячим чаем в термосе"
+        },
+        {
+          "en": "Hosting an unhurried board-game night with snacks and close friends",
+          "ru": "Уютный вечер настольных игр с вкусными закусками и близкими друзьями"
+        },
+        {
+          "en": "Hopping on a morning train to explore a nearby historic town until dusk",
+          "ru": "Спонтанная утренняя поездка на поезде в красивый соседний городок до заката"
+        },
+        {
+          "en": "Three uninterrupted afternoon hours reading a great book in a hammock",
+          "ru": "Три спокойных часа с хорошей книгой в гамаке или глубоком кресле"
+        },
+        {
+          "en": "Cooking a slow Sunday dinner from scratch with favorite records playing",
+          "ru": "Неторопливая воскресная готовка сложного ужина под любимые альбомы"
+        },
+        {
+          "en": "Biking thirty kilometers along a car-free coastal or riverside greenway",
+          "ru": "Велопрогулка на тридцать километров по ровной зелёной дорожке у воды"
+        },
+        {
+          "en": "Hunting for vintage prints and rare books at a sunlit weekend flea market",
+          "ru": "Поиск редких книг и винтажных мелочей на уютном уличном маркете"
+        },
+        {
+          "en": "Four silent hours cycling between hot saunas, cold plunges, and tea rooms",
+          "ru": "Четыре спокойных часа в бане, тёплых бассейнах и комнате отдыха с чаем"
+        },
+        {
+          "en": "Catching a Saturday matinee indie movie and debating it over late lunch",
+          "ru": "Дневной сеанс авторского кино и долгое обсуждение за вкусным обедом"
+        },
+        {
+          "en": "Volunteering Sunday mornings walking rescue dogs at a sunny local shelter",
+          "ru": "Воскресное утро в приюте на прогулке с весёлыми собаками"
+        },
+        {
+          "en": "Swimming long laps in an outdoor heated pool before the city wakes up",
+          "ru": "Долгое плавание в открытом тёплом бассейне, пока город ещё спит"
+        },
+        {
+          "en": "Pottering in a sunlit garden or balcony planting herbs and repotting greens",
+          "ru": "Тихая возня с растениями и пересадкой зелени на солнечном балконе"
+        },
+        {
+          "en": "Sketching old street corners in a pocket notebook over slow café lunches",
+          "ru": "Зарисовки красивых старых улочек в блокноте за неспешным обедом в кафе"
+        },
+        {
+          "en": "Meeting friends for casual Saturday pickup basketball, tennis, or volleyball",
+          "ru": "Дружеская игра в теннис, баскетбол или волейбол на открытой площадке"
+        },
+        {
+          "en": "Baking fresh cinnamon rolls and watching Sunday morning clouds roll past",
+          "ru": "Утренняя выпечка булочек с корицей и тихий завтрак с видом на небо"
+        },
+        {
+          "en": "Driving scenic back roads with zero destination and stopping at roadside stands",
+          "ru": "Поездка по красивым загородным дорогам без цели с остановками у фермеров"
+        },
+        {
+          "en": "Spending two quiet hours at a calm art museum followed by hot soup nearby",
+          "ru": "Два спокойных часа в музее без спешки и горячий суп в бистро рядом"
+        },
+        {
+          "en": "Turning off every phone all Saturday afternoon for music, naps, and daydreaming",
+          "ru": "Полная тишина без телефонов на полсубботы с музыкой, дремотой и мечтами"
+        },
+        {
+          "en": "Throwing an impromptu backyard acoustic jam or campfire singalong",
+          "ru": "Душевные посиделки во дворе или у костра под гитару и живые разговоры"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-risk-safety",
+      "prompt": {
+        "en": "Which everyday mishap would you permanently eliminate from your life?",
+        "ru": "Какую неприятную случайность ты бы навсегда вычеркнул из своей жизни?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Losing your wallet, passport, house keys, or bank cards anywhere",
+          "ru": "Потерю кошелька, загранпаспорта, ключей от дома или банковских карт"
+        },
+        {
+          "en": "Having your car or bike break down unexpectedly far from home",
+          "ru": "Внезапную поломку машины или велосипеда далеко от дома"
+        },
+        {
+          "en": "Moving into an apartment with loud upstairs neighbors or hidden mold",
+          "ru": "Переезд в квартиру со скрытой плесенью или шумными соседями сверху"
+        },
+        {
+          "en": "Falling victim to online identity theft, card fraud, or leaked passwords",
+          "ru": "Кражу данных карты, взлом аккаунтов и утечку паролей"
+        },
+        {
+          "en": "Having a laptop crash and wipe unsaved work, photos, or tax files",
+          "ru": "Внезапную поломку ноутбука с потерей несохранённой работы и фото"
+        },
+        {
+          "en": "Signing a lease, loan, or job contract containing a sneaky unfair trap",
+          "ru": "Подписание аренды, кредита или договора со скрытой неприятной ловушкой"
+        },
+        {
+          "en": "Missing a major flight, train connection, or wedding due to transit delays",
+          "ru": "Опоздание на важный рейс, поезд или праздник из-за сбоя транспорта"
+        },
+        {
+          "en": "Waking up to a burst pipe, flooded kitchen floor, or blown electrical panel",
+          "ru": "Прорыв трубы под раковиной, потоп на кухне или короткое замыкание"
+        },
+        {
+          "en": "Dropping a brand-new phone face-down onto rough concrete pavement",
+          "ru": "Падение нового телефона экраном вниз прямо на грубый асфальт"
+        },
+        {
+          "en": "Getting locked outside your front door in winter without shoes or phone",
+          "ru": "Захлопнувшуюся дверь в подъезд зимой без ключей, куртки и телефона"
+        },
+        {
+          "en": "Discovering an unexpected giant surprise bill right after getting home from vacation",
+          "ru": "Неожиданный огромный счёт или штраф сразу по возвращении из отпуска"
+        },
+        {
+          "en": "Clicking send on a sensitive message meant for someone completely different",
+          "ru": "Случайную отправку личного сообщения совсем не тому человеку или в рабочий чат"
+        },
+        {
+          "en": "Getting stranded outdoors in freezing rain with a dead phone battery",
+          "ru": "Попадание под ледяной дождь в незнакомом месте с севшим телефоном"
+        },
+        {
+          "en": "Ruining favorite clothes in the wash with a stray red sock or melted pen",
+          "ru": "Испорченную в стирке любимую одежду из-за забытой ручки или краски"
+        },
+        {
+          "en": "Buying concert or travel tickets from a convincing seller that turn out fake",
+          "ru": "Покупку билетов у убедительного продавца, которые на входе оказываются фальшивкой"
+        },
+        {
+          "en": "Getting food poisoning on the very first evening of a long-awaited trip",
+          "ru": "Тяжёлое отравление в первый же вечер долгожданного отпуска"
+        },
+        {
+          "en": "Showing up to an important interview or dinner with a broken zipper or ripped seam",
+          "ru": "Порванный шов или сломанную молнию прямо перед важным ужином или встречей"
+        },
+        {
+          "en": "Scratching a borrowed or rental car in a tight dark parking garage",
+          "ru": "Царапину на чужой или прокатной машине на тесной тёмной парковке"
+        },
+        {
+          "en": "Leaving your stove burner, curling iron, or front tap running when leaving town",
+          "ru": "Забытую включённую плиту или открытый кран перед отъездом из города"
+        },
+        {
+          "en": "Having a toothache flare up painfully on a Saturday night in a tiny town",
+          "ru": "Внезапную зубную боль в субботу вечером в маленьком городке"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-gift-of-time",
+      "prompt": {
+        "en": "How would you spend two guaranteed extra hours every single day?",
+        "ru": "Как бы ты проводил два лишних свободных часа каждый день?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Reading classic novels, biographies, and history books completely unhurried",
+          "ru": "Спокойно читать художественную классику, биографии и историю без спешки"
+        },
+        {
+          "en": "Training steadily at swimming, mobility, and strength without rushing out",
+          "ru": "Вдумчиво заниматься плаванием, растяжкой и силой в комфортном темпе"
+        },
+        {
+          "en": "Practicing a second or third foreign language daily with real native tutors",
+          "ru": "Учить второй или третий иностранный язык каждый день с живым носителем"
+        },
+        {
+          "en": "Building an independent software tool, book, or creative business calmly",
+          "ru": "Без суеты развивать собственный проект, книгу или небольшое дело"
+        },
+        {
+          "en": "Cooking fresh, flavorful multi-course meals from scratch instead of rushing takeout",
+          "ru": "Готовить свежую домашнюю еду с нуля вместо быстрой доставки на бегу"
+        },
+        {
+          "en": "Seeing close friends in person and calling parents without glancing at the clock",
+          "ru": "Чаще встречаться с друзьями и звонить родным без оглядки на часы"
+        },
+        {
+          "en": "Taking long sunlit walks through parks without headphones or podcasts",
+          "ru": "Гулять по два часа по паркам при свете дня без наушников и подкастов"
+        },
+        {
+          "en": "Practicing piano, guitar, painting, or pottery steadily every single afternoon",
+          "ru": "Каждый день заниматься музыкой, рисованием или лепкой для души"
+        },
+        {
+          "en": "Adding two full restorative hours of unhurried sleep and slow mornings",
+          "ru": "Спокойно досыпать и устраивать неторопливое, мягкое утро без будильника"
+        },
+        {
+          "en": "Learning carpentry, sewing, electronics tinkering, or photography hands-on",
+          "ru": "Осваивать столярку, шитьё, электронику или фотографию руками"
+        },
+        {
+          "en": "Tutoring neighborhood kids or mentoring young folks starting their careers",
+          "ru": "Помогать подросткам с учёбой или делиться опытом с новичками в профессии"
+        },
+        {
+          "en": "Keeping a spotless garden, fermenting foods, and baking bread slowly",
+          "ru": "Заниматься садом, домашней выпечкой и неспешными кулинарными опытами"
+        },
+        {
+          "en": "Writing thoughtful letters, essays, or personal memoirs nobody rushes you to finish",
+          "ru": "Писать длинные тёплые письма, эссе или личные заметки в своё удовольствие"
+        },
+        {
+          "en": "Exploring quiet neighborhoods, small museums, and hidden cafés around your city",
+          "ru": "Исследовать незнакомые тихие районы, маленькие музеи и кофейни города"
+        },
+        {
+          "en": "Playing co-op games or chess matches calmly without sacrificing sleep",
+          "ru": "Спокойно играть в шахматы или любимые игры вечером не в ущерб сну"
+        },
+        {
+          "en": "Meditating, journaling, and sitting quietly on a balcony watching dusk settle",
+          "ru": "Вести дневник, медитировать и просто сидеть на балконе, глядя на закат"
+        },
+        {
+          "en": "Studying astronomy, botany, or local history purely out of curiosity",
+          "ru": "Изучать астрономию, ботанику или историю родного края чисто из интереса"
+        },
+        {
+          "en": "Training a clever rescue dog new tricks along long forest trails",
+          "ru": "Долго гулять с собакой по лесным тропам и учить её новым трюкам"
+        },
+        {
+          "en": "Attending evening lectures, improv classes, or community choir rehearsals",
+          "ru": "Ходить на вечерние лекции, курсы импровизации или репетиции любительского хора"
+        },
+        {
+          "en": "Doing zero productive tasks—just lounging shamelessly with tea and music",
+          "ru": "Не делать ничего «полезного» — просто отдыхать с чаем и хорошей музыкой"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-shopping-minimalism",
+      "prompt": {
+        "en": "Which wardrobe or gear upgrade would simplify your mornings?",
+        "ru": "Какое обновление вещей и гардероба упростило бы твои сборы?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Everyday shoes that feel broken-in, waterproof, breathable, and clean year-round",
+          "ru": "Повседневная обувь, которая всегда сухая, мягкая, дышащая и чистая"
+        },
+        {
+          "en": "A capsule wardrobe where every top, jacket, and pair of pants matches automatically",
+          "ru": "Капсульный гардероб, где любая вещь идеально сочетается со всеми остальными"
+        },
+        {
+          "en": "Shirts and trousers that resist wrinkles, coffee drips, and static cling permanently",
+          "ru": "Рубашки и брюки, которые не мнутся, не электризуются и не боятся пятен"
+        },
+        {
+          "en": "Sunglasses and compact umbrellas that reliably return to your coat pocket",
+          "ru": "Очки и складной зонт, которые сами возвращаются в карман и никогда не теряются"
+        },
+        {
+          "en": "Socks that stay soft, never slip down your heel, and never lose their match",
+          "ru": "Носки, которые не сползают в обуви, не протираются и всегда лежат парами"
+        },
+        {
+          "en": "A featherlight weatherproof backpack that distributes weight cleanly off your shoulders",
+          "ru": "Лёгкий непромокаемый рюкзак, в котором тяжесть почти не ощущается на плечах"
+        },
+        {
+          "en": "One tailored all-weather coat that keeps you cozy at 0°C yet cool at 18°C",
+          "ru": "Одно универсальное пальто, в котором тепло в ноль градусов и не жарко в +18"
+        },
+        {
+          "en": "Zippered pockets deep enough that phones and keys never slide out on sofas",
+          "ru": "Удобные глубокие карманы, из которых телефон и ключи не выпадают даже лёжа"
+        },
+        {
+          "en": "Durable zippers, buttons, and seams that never snag or pop off in a rush",
+          "ru": "Молнии, пуговицы и швы, которые никогда не расходятся и не отрываются в спешке"
+        },
+        {
+          "en": "Featherlight noise-canceling earbuds with a battery that lasts an entire month",
+          "ru": "Невесомые наушники с тихим шумодавом, которые держат заряд целый месяц"
+        },
+        {
+          "en": "A sleek insulated bottle that keeps water ice-cold for 48 hours and never leaks",
+          "ru": "Надёжная термобутылка, которая держит температуру двое суток и не протекает"
+        },
+        {
+          "en": "Compact travel toiletries that restock themselves cleanly after every trip",
+          "ru": "Аккуратная дорожная косметичка, которая сама пополняется после каждой поездки"
+        },
+        {
+          "en": "Glasses that never fog up when stepping from cold streets into warm cafés",
+          "ru": "Очки, которые не запотевают, когда заходишь с мороза в тёплое кафе"
+        },
+        {
+          "en": "Soft breathable gym wear that dries completely in ten minutes without odor",
+          "ru": "Лёгкая спортивная форма, которая высыхает за десять минут и не пахнет"
+        },
+        {
+          "en": "Leather belts and watch straps that fit comfortably even after big holiday meals",
+          "ru": "Удобные ремни и обувь, которые нигде не жмут даже после долгой прогулки"
+        },
+        {
+          "en": "A slim wallet that fits every card cleanly without bulging in front pockets",
+          "ru": "Тонкий компактный кошелёк, который вообще не выпирает в кармане брюк"
+        },
+        {
+          "en": "Warm merino gloves thin enough to type smoothly on your phone in January",
+          "ru": "Тёплые тонкие перчатки, в которых удобно печатать на телефоне даже в январе"
+        },
+        {
+          "en": "One sturdy rolling suitcase whose wheels glide silently over cobblestones",
+          "ru": "Крепкий чемодан, чьи колёса тихо и плавно катятся даже по брусчатке"
+        },
+        {
+          "en": "Spotless white T-shirts whose collars never stretch, yellow, or warp in wash",
+          "ru": "Идеальные белые футболки, у которых ворот не вытягивается и не сереет"
+        },
+        {
+          "en": "Zero-glare prescription sunglasses that adapt instantaneously indoors and outdoors",
+          "ru": "Лёгкие очки, которые мгновенно подстраиваются под яркое солнце и помещение"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-cultural-access",
+      "prompt": {
+        "en": "Which lifetime cultural pass would bring you the most joy?",
+        "ru": "Какой безлимитный пропуск в мир культуры радовал бы тебя больше всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Prime acoustic seats at any live concert, orchestra, or jazz club worldwide",
+          "ru": "Лучшие по звуку места на любом концерте, оркестре или в джаз-клубе мира"
+        },
+        {
+          "en": "Opening-night tickets to any play, musical, opera, or contemporary dance show",
+          "ru": "Билеты на премьеру любого спектакля, оперы, мюзикла или балета"
+        },
+        {
+          "en": "Walk-in access to every art museum, sculpture park, and historic palace globally",
+          "ru": "Свободный вход без очереди во все музеи искусства, галереи и дворцы мира"
+        },
+        {
+          "en": "Unlimited cinema screenings including IMAX premieres, repertory houses, and festivals",
+          "ru": "Безлимит в любой кинотеатр мира, включая кинофестивали и залы IMAX"
+        },
+        {
+          "en": "Every newly published hardcover novel, art book, and audiobook delivered free",
+          "ru": "Любые новые книги в твёрдом переплёте, альбомы по искусству и аудиокниги"
+        },
+        {
+          "en": "Quiet after-hours private gallery tours once a month when crowds have gone home",
+          "ru": "Вечерние прогулки по тихим музеям раз в месяц, когда посетителей уже нет"
+        },
+        {
+          "en": "Great seats at major sports finals, Wimbledon matches, and Olympic ceremonies",
+          "ru": "Отличные места на финалах чемпионатов, теннисных турнирах и Олимпиадах"
+        },
+        {
+          "en": "Free hands-on weekend workshops with master ceramicists, chefs, and photographers",
+          "ru": "Бесплатные мастер-классы у лучших керамистов, шефов и фотографов"
+        },
+        {
+          "en": "Reading-room access to rare historic archives, old maps, and manuscript libraries",
+          "ru": "Доступ в закрытые читальные залы с редкими старинными картами и книгами"
+        },
+        {
+          "en": "Season passes to standout comedy clubs, improv theaters, and live storytelling",
+          "ru": "Сезонные абонементы на лучшие стендап-клубы, театры импровизации и лекции"
+        },
+        {
+          "en": "Every summer outdoor music festival and botanical garden lantern concert",
+          "ru": "Все летние музыкальные фестивали на природе и концерты в садах"
+        },
+        {
+          "en": "Curated monthly vinyl records and restored film Blu-rays sent to your shelf",
+          "ru": "Ежемесячные подборки редких виниловых пластинок и классики кино на дом"
+        },
+        {
+          "en": "Guided architectural walks inside private landmark homes and studios anywhere",
+          "ru": "Архитектурные прогулки внутри знаменитых исторических зданий и студий"
+        },
+        {
+          "en": "Backstage Q&A meetups with directors, novelists, and indie musicians after shows",
+          "ru": "Тёплые неформальные беседы за кулисами с режиссёрами, писателями и музыкантами"
+        },
+        {
+          "en": "Unlimited entries to planetariums, science domes, aquariums, and night observatories",
+          "ru": "Безлимитный вход в планетарии, обсерватории, океанариумы и научные центры"
+        },
+        {
+          "en": "Every major city's bike-share, museum boat tour, and heritage streetcar free",
+          "ru": "Бесплатный прокат велосипедов, речные трамвайчики и исторические маршруты в городах"
+        },
+        {
+          "en": "All indie video games, soundtracks, and tabletop board-game expansions on launch",
+          "ru": "Все яркие инди-игры, саундтреки и лучшие настолки в день выхода"
+        },
+        {
+          "en": "Annual pass to regional food festivals, harvest tastings, and night markets",
+          "ru": "Безлимитный вход на гастрофестивали, осенние ярмарки и ночные маркеты"
+        },
+        {
+          "en": "Live masterclasses in cooking, woodworking, or watercolor whenever you travel",
+          "ru": "Уроки местной кухни, ремесла или живописи в каждом новом городе"
+        },
+        {
+          "en": "Full access to restored silent films with live orchestra accompaniment",
+          "ru": "Показы отреставрированного старого кино с живым оркестром в зале"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-tech-fixes",
+      "prompt": {
+        "en": "Which everyday tech headache would you permanently delete?",
+        "ru": "Какой цифровой раздражитель ты бы удалил из своей жизни навсегда?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Forgotten passwords, broken two-factor codes, and endless CAPTCHA puzzles",
+          "ru": "Забытые пароли, зависшие смс-коды и бесконечные проверки на робота"
+        },
+        {
+          "en": "Home printers jamming five minutes before you have to leave the house",
+          "ru": "Принтер, который жуёт бумагу ровно за пять минут до выхода из дома"
+        },
+        {
+          "en": "Low-battery anxiety when your phone drops to 4% far from any outlet",
+          "ru": "Тревогу от 4% заряда на телефоне далеко от розетки и пауэрбанка"
+        },
+        {
+          "en": "Robocalls, spoofed bank texts, and sketchy phishing links in your inbox",
+          "ru": "Спам-звонки, фейковые сообщения от имени банков и фишинговые письма"
+        },
+        {
+          "en": "Tangled charging cables and packing four different bricks for every trip",
+          "ru": "Запутанные провода и необходимость таскать четыре разные зарядки в дорогу"
+        },
+        {
+          "en": "Forced laptop updates restarting right in the middle of urgent work",
+          "ru": "Внезапную перезагрузку ноутбука ради обновления прямо посреди срочного дела"
+        },
+        {
+          "en": "Frozen video calls, garbled robotic audio, and 'can you hear me now?' delays",
+          "ru": "Зависающий экран, булькающий звук и вечное «меня слышно?» на созвоне"
+        },
+        {
+          "en": "Constant cloud-storage warnings demanding upgrades just to receive emails",
+          "ru": "Навязчивые уведомления о забитом облаке, которые мешают даже получать письма"
+        },
+        {
+          "en": "Aggressive cookie consent banners and auto-playing noisy video ads on articles",
+          "ru": "Огромные окна про куки и громкую видеорекламу, прыгающую посреди статьи"
+        },
+        {
+          "en": "Scrolling across six separate streaming apps just to find where one movie lives",
+          "ru": "Бесконечный поиск одного нужного фильма по шести разным онлайн-кинотеатрам"
+        },
+        {
+          "en": "Smart bulbs and speakers disconnecting whenever your router blips for two seconds",
+          "ru": "Умные лампочки и колонки, которые отваливаются от любого чиха роутера"
+        },
+        {
+          "en": "Obnoxious AI customer-service loops that refuse to connect you to a human",
+          "ru": "Тупых чат-ботов в поддержке, которые не дают позвать живого оператора"
+        },
+        {
+          "en": "Software moving familiar buttons around overnight just to call it a redesign",
+          "ru": "Внезапный редизайн программ, когда привычные кнопки прячут в другое меню"
+        },
+        {
+          "en": "Over-aggressive autocorrect turning normal words into bizarre typos mid-send",
+          "ru": "Упрямую автозамену, которая меняет нормальное слово на ерунду в момент отправки"
+        },
+        {
+          "en": "Tiny free-trial traps that quietly auto-bill you a full year without warning",
+          "ru": "Скрытое автопродление пробного периода сразу на год без предупреждения"
+        },
+        {
+          "en": "Phone screens going unreadable in bright sunlight when checking maps outdoors",
+          "ru": "Слепой экран телефона на ярком солнце, когда пытаешься разглядеть карту"
+        },
+        {
+          "en": "Public Wi-Fi login portals that fail to pop up when you actually need tickets",
+          "ru": "Страницу входа в публичный Wi-Fi, которая не открывается, когда срочно нужен билет"
+        },
+        {
+          "en": "Slow Bluetooth pairing that connects to someone else's speaker instead of your earbuds",
+          "ru": "Капризный Bluetooth, который упорно цепляется к чужой колонке вместо наушников"
+        },
+        {
+          "en": "Massive bloated file downloads just to open a two-page scanned PDF",
+          "ru": "Тяжёлые кривые файлы и ссылки, которые просят скачать три программы ради одной страницы"
+        },
+        {
+          "en": "Loud phone audio playing automatically in a quiet train car despite silent mode",
+          "ru": "Случайно орущий звук видео в тихом вагоне, даже если вроде включил беззвучный"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-mindset-clarity",
+      "prompt": {
+        "en": "Which mindset upgrade would make daily life feel lighter?",
+        "ru": "Какой внутренний навык сделал бы твою повседневную жизнь легче?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Stop replaying minor awkward remarks from five years ago at 2 AM",
+          "ru": "Перестать прокручивать в голове неловкие фразы пятилетней давности в два часа ночи"
+        },
+        {
+          "en": "Enjoy quiet solo evenings thoroughly without feeling lonely or restless",
+          "ru": "С искренним удовольствием проводить тихие вечера наедине с собой"
+        },
+        {
+          "en": "Stop measuring your career or life pace against polished highlights online",
+          "ru": "Перестать сравнивать свой темп жизни с чужими идеальными картинками в сети"
+        },
+        {
+          "en": "Forgive your own honest mistakes within ten minutes and adjust smoothly",
+          "ru": "Спокойно прощать себе честные ошибки за десять минут и двигаться дальше"
+        },
+        {
+          "en": "Celebrate real milestones warmly instead of rushing straight to the next goal",
+          "ru": "Уметь искренне радоваться своим победам, не обесценивая их на следующий день"
+        },
+        {
+          "en": "Stay calm and resourceful during sudden flight cancellations or flat tires",
+          "ru": "Сохранять ясную спокойную голову при отмене рейса или внезапной поломке"
+        },
+        {
+          "en": "Trust quiet early instincts about sketchy people instead of making excuses for them",
+          "ru": "Доверять первому трезвому чутью о человеке, не придумывая ему оправданий"
+        },
+        {
+          "en": "Feel genuine gratitude on ordinary sunny Tuesdays, not only on big vacations",
+          "ru": "Ловить вкус жизни в обычный спокойный вторник, а не только раз в год в отпуске"
+        },
+        {
+          "en": "Hear helpful criticism without feeling personally attacked or defensive",
+          "ru": "Принимать деловую критику спокойно, не принимая её на свой счёт"
+        },
+        {
+          "en": "Let go of buying things strictly to impress strangers who barely notice",
+          "ru": "Освободиться от желания покупать статусные вещи ради чужого одобрения"
+        },
+        {
+          "en": "Wait peacefully in slow lines without checking your phone out of boredom",
+          "ru": "Спокойно стоять в редкой очереди и просто отдыхать глазами без телефона"
+        },
+        {
+          "en": "Make firm everyday decisions in ten seconds without endless menu overthinking",
+          "ru": "Принимать мелкие бытовые решения за десять секунд без мучительных сомнений"
+        },
+        {
+          "en": "Separate a friend's bad mood from worrying you somehow caused it",
+          "ru": "Не думать автоматически, что чужое плохое настроение связано именно с тобой"
+        },
+        {
+          "en": "Be genuinely thrilled when close friends succeed wildly before you do",
+          "ru": "Искренне радоваться большим успехам друзей без капли скрытой зависти"
+        },
+        {
+          "en": "Speak kindly to yourself in your own head like you would to a good friend",
+          "ru": "Говорить с собой внутри так же бережно и поддерживающе, как с лучшим другом"
+        },
+        {
+          "en": "Walk past internet rage bait calmly without ever taking the hook",
+          "ru": "Спокойно пролистывать провокации в сети, вообще не тратя на них нервы"
+        },
+        {
+          "en": "Accept minor wrinkles, gray hairs, and passing birthdays with relaxed humor",
+          "ru": "Принимать возраст и перемены внешности легко и с тёплой самоиронией"
+        },
+        {
+          "en": "Leave unfinished chores cleanly for tomorrow once evening relaxation starts",
+          "ru": "Спокойно оставлять недоделанные бытовые мелочи на завтра ради вечернего отдыха"
+        },
+        {
+          "en": "Try beginner hobbies cheerfully without feeling silly for sucking at first",
+          "ru": "Весело пробовать новые хобби с нуля и не стыдиться первых неуклюжих шагов"
+        },
+        {
+          "en": "Feel completely confident dining alone, seeing movies solo, or traveling alone",
+          "ru": "Чувствовать себя абсолютно уверенно и уютно в кафе, кино или поездке в одиночку"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-community-neighbors",
+      "prompt": {
+        "en": "Which neighborhood and social circle vibe fits you best?",
+        "ru": "Какая атмосфера среди соседей и знакомых подходит тебе ближе всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Friendly hallway smiles where everyone respects quiet walls and privacy",
+          "ru": "Дружелюбные соседи с тёплым «привет» у двери и полным уважением к тишине"
+        },
+        {
+          "en": "A tight-knit street with seasonal courtyard potlucks and shared ladders",
+          "ru": "Сплочённый двор с общими ужинами летом и взаимной выручкой по мелочам"
+        },
+        {
+          "en": "Living within a ten-minute walk of your three closest lifelong friends",
+          "ru": "Жизнь в десяти минутах пешком от трёх самых близких друзей"
+        },
+        {
+          "en": "An international creative quarter buzzing with artists, students, and cafés",
+          "ru": "Разноязыкий творческий район с художниками, студентами и живыми кофейнями"
+        },
+        {
+          "en": "A calm multi-generational block where neighbors collect each other's parcels",
+          "ru": "Спокойная улица с разными поколениями, где всегда присмотрят за посылкой"
+        },
+        {
+          "en": "A modern co-living building with shared rooftop dinners and quiet private flats",
+          "ru": "Современный дом с уютными личными квартирами и общими ужинами на крыше"
+        },
+        {
+          "en": "A cheerful small coastal town where shopkeepers and dog walkers know your name",
+          "ru": "Тёплый приморский городок, где тебя по имени знают в булочной и на прогулке"
+        },
+        {
+          "en": "Living fifteen minutes from family for Sunday lunches while keeping full independence",
+          "ru": "Пятнадцать минут до родных ради воскресных обедов при полной самостоятельности"
+        },
+        {
+          "en": "A lively weekly club circle centered on cycling, running, or board games",
+          "ru": "Активное сообщество по интересам с еженедельными велозаездами или играми"
+        },
+        {
+          "en": "Quiet rural neighbors separated by orchards who wave warmly from passing tractors",
+          "ru": "Тихие загородные соседи за яблоневыми садами без шума и лишних визитов"
+        },
+        {
+          "en": "A historic courtyard where musicians practice gently and kids play safely",
+          "ru": "Старый зелёный двор, где безопасно бегают дети и тихо играет пианино из окна"
+        },
+        {
+          "en": "A mix of curious scientists, bookworms, and builders meeting at local talks",
+          "ru": "Соседство с любопытными инженерами, книголюбами и мастерами на местных лекциях"
+        },
+        {
+          "en": "Complete big-city anonymity paired with three deep friendships across town",
+          "ru": "Анонимность большого города среди незнакомцев и три крепкие дружбы по всему городу"
+        },
+        {
+          "en": "A block with a shared tool library, seed swap box, and friendly repair nights",
+          "ru": "Район с общим шкафом инструментов, обменом книгами и соседскими мастерскими"
+        },
+        {
+          "en": "A sunny Mediterranean square where three generations linger outside every evening",
+          "ru": "Уютная южная площадь, где вечером спокойно сидят и общаются люди всех возрастов"
+        },
+        {
+          "en": "A dog-loving street where quick morning walks spark effortless five-minute chats",
+          "ru": "Улица собачников, где на утренней прогулке всегда перекинешься парой лёгких фраз"
+        },
+        {
+          "en": "An eco-village cluster of twenty modern cabins sharing a sauna and forest path",
+          "ru": "Небольшой экопосёлок из двадцати современных домов с общей баней у леса"
+        },
+        {
+          "en": "Living near an international university campus full of open concerts and lectures",
+          "ru": "Соседство с открытым университетским кампусом, концертами и библиотекой"
+        },
+        {
+          "en": "A quiet cul-de-sac of gardeners constantly dropping off extra zucchini and figs",
+          "ru": "Тихий переулок садоводов, где соседи угощают свежими ягодами и зеленью"
+        },
+        {
+          "en": "A close digital-nomad base town where familiar friends cycle back every autumn",
+          "ru": "Уютный курортный городок, куда каждую осень возвращаются знакомые со всего мира"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-memory-archive",
+      "prompt": {
+        "en": "Which personal memory archive would you keep crystal-clear forever?",
+        "ru": "Какой личный архив воспоминаний ты бы сохранил в идеальном виде навсегда?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Vivid mental replays of your happiest childhood summer afternoons",
+          "ru": "Яркие живые воспоминания о самых счастливых летних днях детства"
+        },
+        {
+          "en": "Every handwritten postcard, birthday card, and personal letter you ever received",
+          "ru": "Все бумажные письма, открытки и тёплые записки, которые тебе дарили"
+        },
+        {
+          "en": "Exact word-for-word recall of every movie scene and book passage that shaped you",
+          "ru": "Точные цитаты из любимых книг и фильмы, которые когда-то сильно тронули"
+        },
+        {
+          "en": "Every travel photo and short video clip neatly sorted by trip, date, and place",
+          "ru": "Все фото и короткие видео из поездок, идеально рассортированные по годам и местам"
+        },
+        {
+          "en": "The exact aroma, warmth, and flavors of beloved home-cooked family dishes",
+          "ru": "Точный запах и вкус любимых домашних блюд, которые готовили близкие"
+        },
+        {
+          "en": "Clear recordings and exact stories told in your grandparents' natural voices",
+          "ru": "Живые голоса, шутки и семейные истории бабушек и дедушек в деталях"
+        },
+        {
+          "en": "A concise daily journal holding one honest sentence from every day you lived",
+          "ru": "Короткий дневник, где сохранилась одна честная строчка о каждом прожитом дне"
+        },
+        {
+          "en": "Every clever joke, late-night epiphany, and creative idea before it slipped away",
+          "ru": "Каждую удачную шутку и яркую идею, которая мелькала перед сном"
+        },
+        {
+          "en": "Sharp sensory memories of every live concert and road trip without fuzzy gaps",
+          "ru": "Чёткие воспоминания о каждом живом концерте и долгой дороге с друзьями"
+        },
+        {
+          "en": "Every meaningful conversation with mentors and close friends preserved verbatim",
+          "ru": "Важные ночные разговоры с близкими друзьями и наставниками почти дословно"
+        },
+        {
+          "en": "All the funny early scribbles, art projects, and school essays from age seven",
+          "ru": "Смешные детские рисунки, поделки и первые школьные сочинения"
+        },
+        {
+          "en": "The exact soundtracks and songs linked to every distinct chapter of your life",
+          "ru": "Полный музыкальный саундтрек каждого периода жизни с точными датами"
+        },
+        {
+          "en": "Clear memories of every snowy winter morning and seaside sunset you loved",
+          "ru": "Яркие картины любимых заснеженных утр и тёплых закатов у моря"
+        },
+        {
+          "en": "Every inside joke shared with your closest circle so none are ever forgotten",
+          "ru": "Все локальные шутки твоей компании, чтобы ни одна не стёрлась со временем"
+        },
+        {
+          "en": "Every honest lesson learned from hard mistakes so you never repeat them",
+          "ru": "Чёткие выводы из трудных ошибок прошлого, чтобы больше на них не наступать"
+        },
+        {
+          "en": "Every pet's quirky habits, favorite walks, and happy greetings preserved vividly",
+          "ru": "Привычки, повадки и радостные встречи с каждым твоим любимым питомцем"
+        },
+        {
+          "en": "Every surprise party, graduation, and small milestone captured cleanly from your view",
+          "ru": "Все праздники, неожиданные сюрпризы и важные вехи глазами тебя самого"
+        },
+        {
+          "en": "Every local trail, shortcut, and tiny backstreet café you discovered in past cities",
+          "ru": "Все потайные дворики, тропы и маленькие кофейни из прежних путешествий"
+        },
+        {
+          "en": "Every handwritten recipe, marginalia note, and underlined book you passed along",
+          "ru": "Рукописные семейные рецепты и заметки на полях любимых книг"
+        },
+        {
+          "en": "Calm memory of ordinary cozy family Sundays that felt uneventful at the time",
+          "ru": "Тёплые воспоминания об обычных тихих воскресеньях в кругу близких"
+        }
+      ]
+    },
+    {
+      "themeId": "classic-legacy-impact",
+      "prompt": {
+        "en": "If you received a secret million strictly to help others, where would it go?",
+        "ru": "Если бы тебе выдали тайный миллион строго на добрые дела, на что бы он пошёл?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Fund full trade-school and college scholarships for sharp first-gen students",
+          "ru": "На полные стипендии для способных ребят из простых семей на обучение профессии"
+        },
+        {
+          "en": "Pay off overdue school lunch balances and buy sturdy winter coats for kids",
+          "ru": "На оплату школьных обедов и тёплой зимней одежды для детей в своём районе"
+        },
+        {
+          "en": "Build shaded pocket parks with clean benches and cold drinking fountains",
+          "ru": "На тенистые скверы с удобными скамейками и питьевыми фонтанчиками в городе"
+        },
+        {
+          "en": "Sponsor no-kill animal rescues with free spay-neuter clinics and adoption care",
+          "ru": "На приюты для бездомных животных, лечение и помощь в поиске дома"
+        },
+        {
+          "en": "Upgrade local neighborhood libraries with bright reading rooms and fast laptops",
+          "ru": "На обновление районных библиотек с уютными залами и новой техникой"
+        },
+        {
+          "en": "Anonymously pay off crushing medical and dental bills for struggling families",
+          "ru": "На тайную оплату тяжёлых счетов за лечение и стоматологию для нуждающихся семей"
+        },
+        {
+          "en": "Plant ten thousand native shade trees along hot city streets and schoolyards",
+          "ru": "На посадку десяти тысяч взрослых деревьев вдоль жарких улиц и школьных дворов"
+        },
+        {
+          "en": "Fund free community music lessons, instruments, and art studios for teenagers",
+          "ru": "На бесплатные музыкальные классы, инструменты и студии для подростков"
+        },
+        {
+          "en": "Issue zero-interest microloans to neighborhood bakers, tailors, and bike shops",
+          "ru": "На беспроцентные займы для местных пекарей, мастерских и маленьких лавок"
+        },
+        {
+          "en": "Modernize rural school science labs, sports fields, and clean bus routes",
+          "ru": "На оснащение научных классов, спортплощадок и автобусов для сельских школ"
+        },
+        {
+          "en": "Build well-lit accessible ramps, tactile sidewalks, and calm transit stops",
+          "ru": "На удобные пандусы, освещение переходов и тёплые остановки для маломобильных людей"
+        },
+        {
+          "en": "Stock community kitchens with fresh produce and free hot evening meals",
+          "ru": "На свежие продукты и бесплатные горячие ужины в общественных столовых"
+        },
+        {
+          "en": "Support quiet burnout recovery retreats for exhausted nurses and firefighters",
+          "ru": "На бесплатные недели отдыха и восстановления для уставших врачей и спасателей"
+        },
+        {
+          "en": "Equip local volunteer search-and-rescue teams with modern gear and radios",
+          "ru": "На современное снаряжение, дроны и связь для добровольных поисковых отрядов"
+        },
+        {
+          "en": "Preserve endangered small-town theaters, murals, and neighborhood archives",
+          "ru": "На спасение старых кинотеатров, мозаик и локальной истории в малых городах"
+        },
+        {
+          "en": "Provide free eye exams and durable prescription glasses for elderly residents",
+          "ru": "На бесплатную проверку зрения и качественные очки для одиноких пенсионеров"
+        },
+        {
+          "en": "Clean up polluted riverbanks and build safe wooden footbridges over trails",
+          "ru": "На очистку берегов рек и обустройство удобных лесных троп с мостиками"
+        },
+        {
+          "en": "Sponsor legal aid clinics helping renters and workers fight unfair scams",
+          "ru": "На бесплатную юридическую помощь людям, пострадавшим от нечестных сделок"
+        },
+        {
+          "en": "Build free neighborhood repair cafés with tools and volunteer mentors",
+          "ru": "На открытые районные мастерские, где помогают чинить технику и вещи бесплатно"
+        },
+        {
+          "en": "Fund early-detection cancer and heart screenings in underserved towns",
+          "ru": "На бесплатную раннюю диагностику сердца и здоровья в отдалённых посёлках"
+        }
+      ]
+    }
+  ]
+}

@@ -16,14 +16,14 @@ describe('bilingual question bank integrity', () => {
     const allQuestions = await loadAllQuestions();
     expect(CATEGORIES).toHaveLength(7);
     expect(allQuestions).toHaveLength(TOTAL_QUESTION_COUNT);
-    expect(allQuestions.length).toBeGreaterThanOrEqual(25000);
+    expect(allQuestions.length).toBeGreaterThanOrEqual(40000);
 
     for (const category of CATEGORIES) {
       const count = allQuestions.filter(
         (q) => q.category === category.id
       ).length;
       expect(count).toBe(CATEGORY_TOTAL_COUNTS[category.id]);
-      expect(count).toBeGreaterThanOrEqual(500);
+      expect(count).toBeGreaterThanOrEqual(3000);
     }
   });
 
@@ -72,5 +72,20 @@ describe('bilingual question bank integrity', () => {
       expect(q.seedVotesA).toBeGreaterThan(0);
       expect(q.seedVotesB).toBeGreaterThan(0);
     }
-  }, 15_000);
+  }, 30_000);
+
+  it('includes hydrated expansion questions across every category', async () => {
+    const allQuestions = await loadAllQuestions();
+
+    for (const category of CATEGORIES) {
+      const expCount = allQuestions.filter(
+        (q) => q.category === category.id && q.id.startsWith(`${category.id}-exp-`)
+      ).length;
+      expect(expCount).toBeGreaterThanOrEqual(1500);
+
+      const firstExp = getQuestionById(`${category.id}-exp-0001`);
+      expect(firstExp).not.toBeNull();
+      expect(firstExp?.category).toBe(category.id);
+    }
+  });
 });

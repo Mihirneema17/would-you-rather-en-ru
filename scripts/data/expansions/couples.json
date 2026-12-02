@@ -1,0 +1,3978 @@
+{
+  "standalone": [
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get five-minute voice notes from your partner all afternoon",
+        "ru": "Получать пятиминутные голосовые сообщения от партнёра весь день"
+      },
+      "b": {
+        "en": "Have a quick twenty-minute phone call on the commute home",
+        "ru": "Созваниваться на двадцать минут по дороге домой с работы"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Communicate mostly through inside-joke memes during busy workdays",
+        "ru": "Общаться в разгар рабочего дня в основном мемами и шутками"
+      },
+      "b": {
+        "en": "Send one thoughtful check-in paragraph at lunchtime every day",
+        "ru": "Отправлять друг другу одно тёплое сообщение в обед каждый день"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Start every deep conversation on a long walk side by side",
+        "ru": "Начинать все серьёзные разговоры на прогулке плечом к плечу"
+      },
+      "b": {
+        "en": "Have serious talks sitting across from each other over tea",
+        "ru": "Обсуждать важные темы дома за столом с чашками чая"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Receive instant replies that are two words long",
+        "ru": "Получать мгновенные ответы в пару слов без смайликов"
+      },
+      "b": {
+        "en": "Wait three hours for a warm, detailed reply with emojis",
+        "ru": "Ждать по три часа тёплого и подробного ответа со смайликами"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Hear every spontaneous thought your partner has while watching movies",
+        "ru": "Слушать все живые комментарии партнёра прямо во время фильма"
+      },
+      "b": {
+        "en": "Watch in total silence and debrief for an hour afterward",
+        "ru": "Смотреть кино в полной тишине, а потом час его обсуждать"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Meet a partner who texts 'We need to talk' with zero context",
+        "ru": "Получать сообщение «нам надо поговорить» без каких-либо пояснений"
+      },
+      "b": {
+        "en": "Meet a partner who leaves you on read until they arrive home",
+        "ru": "Видеть статус «прочитано» и ждать ответа до самого вечера"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always know the real reason when your partner says 'I'm fine'",
+        "ru": "Сразу понимать истинную причину, когда партнёр говорит «всё нормально»"
+      },
+      "b": {
+        "en": "Always know how to cheer your partner up in thirty seconds",
+        "ru": "Всегда безошибочно знать, как поднять партнёру настроение за полминуты"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a weekly Sunday check-in where you rate your week honestly",
+        "ru": "Проводить по воскресеньям честный разбор недели и настроения друг друга"
+      },
+      "b": {
+        "en": "Keep things spontaneous and only bring up feelings when they come up",
+        "ru": "Не устраивать планёрок и обсуждать чувства только по мере появления"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Date someone who remembers every tiny story you told months ago",
+        "ru": "Встречаться с человеком, который помнит каждую твою историю полугодовой давности"
+      },
+      "b": {
+        "en": "Date someone who gets excited hearing your favorite stories all over again",
+        "ru": "Встречаться с человеком, который искренне смеётся над твоими рассказами заново"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be with a partner who asks twenty follow-up questions about your day",
+        "ru": "Быть с партнёром, который расспрашивает про каждую мелочь твоего дня"
+      },
+      "b": {
+        "en": "Be with a partner who mostly listens quietly while rubbing your shoulders",
+        "ru": "Быть с партнёром, который молча слушает тебя и делает массаж плеч"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take turns planning mystery dates with a strict thirty-dollar cap",
+        "ru": "По очереди придумывать тайные свидания с бюджетом не дороже пары тысяч"
+      },
+      "b": {
+        "en": "Save up together for one big fancy night out every quarter",
+        "ru": "Копить вдвоём на один шикарный выход в свет раз в три месяца"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who is hopelessly bad at keeping secrets about gifts",
+        "ru": "Иметь партнёра, который от волнения всегда проговаривается про свой подарок"
+      },
+      "b": {
+        "en": "Have a partner who keeps a poker face so well you forget it's your birthday",
+        "ru": "Иметь партнёра с таким невозмутимым лицом, что до вечера не ждёшь сюрприза"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Discuss big life decisions over a pro-and-con spreadsheet together",
+        "ru": "Принимать крупные решения вдвоём по табличке с плюсами и минусами"
+      },
+      "b": {
+        "en": "Trust your shared gut feeling and figure out details later",
+        "ru": "Довериться общему чутью и разбираться с деталями уже по ходу"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get a sweet good-morning selfie every day you are apart",
+        "ru": "Получать милое утреннее селфи каждый день, когда вы в разных городах"
+      },
+      "b": {
+        "en": "Get a sleepy good-night call before drifting off when apart",
+        "ru": "Созваниваться перед самым сном, когда вы спите в разных местах"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never lose a playful flirting streak even ten years in",
+        "ru": "Сохранить лёгкий флирт и заигрывание даже через десять лет вместе"
+      },
+      "b": {
+        "en": "Finish each other's sentences effortlessly in front of everyone",
+        "ru": "Понимать друг друга с полувзгляда и заканчивать фразы за другого"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live with a partner who hits snooze six times every morning",
+        "ru": "Жить с партнёром, который переставляет будильник по шесть раз за утро"
+      },
+      "b": {
+        "en": "Live with a partner who leaps out of bed at 6:00 a.m. wide awake",
+        "ru": "Жить с партнёром, который бодро вскакивает в шесть утра в выходной"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend Saturday morning deep-cleaning while blasting upbeat playlists",
+        "ru": "Устраивать субботнюю уборку вдвоём под громкий танцевальный плейлист"
+      },
+      "b": {
+        "en": "Hire a cleaner once a month and ban chores on weekends",
+        "ru": "Вызывать клининг раз в месяц и вообще не трогать швабру по выходным"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Share a closet where your partner borrows your hoodies constantly",
+        "ru": "Делить шкаф с партнёром, который постоянно уносит твои любимые худи"
+      },
+      "b": {
+        "en": "Have completely separate closets and strictly never touch each other's clothes",
+        "ru": "Держать отдельные шкафы и никогда не брать одежду друг друга"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Do grocery shopping together every week and debate every snack",
+        "ru": "Ходить за продуктами вдвоём и спорить у каждой полки со вкусняшками"
+      },
+      "b": {
+        "en": "Order groceries online in ten minutes while lying on the couch",
+        "ru": "Оформлять доставку продуктов за десять минут, не вставая с дивана"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who treats loading the dishwasher like competitive Tetris",
+        "ru": "Жить с партнёром, который складывает посуду в посудомойку как профи в тетрис"
+      },
+      "b": {
+        "en": "Have a partner who stacks plates anywhere and runs it half-empty",
+        "ru": "Жить с партнёром, который запускает полупустую посудомойку с горой кружек"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Decorate your apartment in calm minimalist beige and wood",
+        "ru": "Оформить общую квартиру в спокойном скандинавском стиле без лишнего декора"
+      },
+      "b": {
+        "en": "Fill every shelf with plants, travel magnets, and colorful art",
+        "ru": "Заставить все полки растениями, сувенирами из поездок и яркими постерами"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live with someone who leaves cabinet doors half-open every time",
+        "ru": "Мириться с партнёром, который постоянно оставляет дверцы шкафов открытыми"
+      },
+      "b": {
+        "en": "Live with someone who puts nearly empty milk cartons back in the fridge",
+        "ru": "Мириться с партнёром, который возвращает в холодильник пакет с глотком молока"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Sleep on an ultra-firm mattress so your partner's back stays happy",
+        "ru": "Спать на жёстком ортопедическом матрасе ради здоровой спины партнёра"
+      },
+      "b": {
+        "en": "Sleep on a plush cloud mattress that swallows you both whole",
+        "ru": "Спать на слишком мягком матрасе, в котором вы оба утопаете к середине ночи"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep the house bright with overhead lights on in every room",
+        "ru": "Жить при ярком верхнем свете во всех комнатах до самой ночи"
+      },
+      "b": {
+        "en": "Live exclusively by warm lamps, fairy lights, and scented candles",
+        "ru": "Жить только при тёплых торшерах, гирляндах и приглушённом свете"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always eat dinner together at the dining table with real plates",
+        "ru": "Всегда ужинать вместе за обеденным столом и без гаджетов рядом"
+      },
+      "b": {
+        "en": "Eat cozy bowls of food curled up on the sofa watching comedy",
+        "ru": "Ужинать с мисками на коленях, устроившись на диване под лёгкий сериал"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who folds laundry immediately straight out of the dryer",
+        "ru": "Жить с партнёром, который складывает бельё в ту же секунду после сушки"
+      },
+      "b": {
+        "en": "Share 'the chair' piled high with clean clothes all week long",
+        "ru": "Держать вдвоём «то самое кресло» с горой чистых вещей до выходных"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Agree to foster rescue kittens together every couple of months",
+        "ru": "Регулярно брать котят на передержку домой и пристраивать их в добрые руки"
+      },
+      "b": {
+        "en": "Adopt one lazy senior dog who naps eighteen hours a day",
+        "ru": "Завести одного спокойного взрослого пса, который спит по восемнадцать часов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Give each other one closed-door solo evening at home every week",
+        "ru": "Устраивать раз в неделю личный вечер тишины в разных комнатах без обид"
+      },
+      "b": {
+        "en": "Coexist in the living room doing totally separate hobbies side by side",
+        "ru": "Сидеть в одной комнате и заниматься каждый своим делом в уютной тишине"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Split chores strictly by who hates each task the least",
+        "ru": "Поделить быт по принципу «кто меньше ненавидит это дело, тот и делает»"
+      },
+      "b": {
+        "en": "Tackle all chores together in one fast forty-minute weekend blitz",
+        "ru": "Разбирать все домашние дела вдвоём за сорок минут в ударном темпе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who always leaves half a glass of water by the bed",
+        "ru": "Видеть на тумбочке партнёра по три недопитых стакана воды каждое утро"
+      },
+      "b": {
+        "en": "Have a partner who hoards twenty half-used lip balms in every jacket",
+        "ru": "Находить по три гигиенических помады в каждом кармане одежды партнёра"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep your relationship completely off social media except rare milestones",
+        "ru": "Почти не выкладывать общие фото в соцсети и оставлять личную жизнь при себе"
+      },
+      "b": {
+        "en": "Post cute weekend dumps and inside jokes together every Sunday",
+        "ru": "Делать милые подборки фото с каждых выходных и отмечать друг друга"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Let your partner post hilarious unflattering candid photos of you",
+        "ru": "Разрешать партнёру выкладывать твои самые смешные и нелепые случайные кадры"
+      },
+      "b": {
+        "en": "Require mutual photo approval before either of you posts anything",
+        "ru": "Договориться согласовывать любое совместное фото перед публикацией в сети"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Ban phones from the bedroom overnight using old-school alarm clocks",
+        "ru": "Убрать телефоны из спальни на ночь и купить обычный настольный будильник"
+      },
+      "b": {
+        "en": "Scroll side by side for twenty minutes before sleeping and swap funny reels",
+        "ru": "Двадцать минут перед сном листать ленты рядом и показывать друг другу смешные видео"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your partner answer your phone politely when you're in the shower",
+        "ru": "Чтобы партнёр спокойно отвечал на твои звонки, пока ты в душе"
+      },
+      "b": {
+        "en": "Never touch each other's ringing phones unless asked explicitly",
+        "ru": "Вообще никогда не брать чужой телефон в руки без прямой просьбы"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Share one combined streaming profile and mess up each other's algorithm",
+        "ru": "Смотреть фильмы с одного профиля и постоянно портить друг другу рекомендации"
+      },
+      "b": {
+        "en": "Maintain strictly separate profiles so nobody spoils your recommendations",
+        "ru": "Держать строго раздельные аккаунты, чтобы сериалы не перемешивались"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who takes twenty photos before letting you eat brunch",
+        "ru": "Ждать пять минут за завтраком, пока партнёр снимет идеальный кадр для блога"
+      },
+      "b": {
+        "en": "Have a partner who literally never takes photos even on dream trips",
+        "ru": "Ездить с партнёром в отпуск и возвращаться домой почти без общих фотографий"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Put both phones face-down in the middle of the table on date nights",
+        "ru": "Класть оба телефона экраном вниз в центр стола на каждом свидании"
+      },
+      "b": {
+        "en": "Use phones freely on dates only to look up trivia or book dessert spots",
+        "ru": "Доставать телефон на свидании только ради карты, фактов или брони десерта"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your partner watch short videos with headphones always on",
+        "ru": "Чтобы партнёр дома всегда смотрел короткие ролики строго в наушниках"
+      },
+      "b": {
+        "en": "Play reels out loud on the couch as background noise for both",
+        "ru": "Смотреть весёлые ролики вслух на диване, чтобы сразу смеяться вдвоём"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Give your partner full access to your shared family photo cloud",
+        "ru": "Вести общий семейный фотоархив в облаке, куда автоматически летят все кадры"
+      },
+      "b": {
+        "en": "Curate a small shared album once a month with only your top ten shots",
+        "ru": "Раз в месяц выбирать десять лучших снимков и складывать в общий альбом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who sends you thirty links a day and asks if you watched them",
+        "ru": "Получать по тридцать ссылок в день с вопросом «ну как, смешно или ерунда?»"
+      },
+      "b": {
+        "en": "Have a partner who only texts practical logistics like 'Need milk?'",
+        "ru": "Получать днём только деловые сообщения в духе «купить молоко по пути?»"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Turn off read receipts and last-seen status for everyone including each other",
+        "ru": "Отключить статус «в сети» и отчёты о прочтении для всех, включая пару"
+      },
+      "b": {
+        "en": "Keep read receipts on for your partner so you always know they got home safe",
+        "ru": "Оставить уведомления о прочтении для спокойствия, когда кто-то поздно едет домой"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your partner always read the comments section out loud during dinner",
+        "ru": "Слушать за ужином смешные комментарии из интернета в исполнении партнёра"
+      },
+      "b": {
+        "en": "Have a zero-internet-drama rule after 8:00 p.m. in your home",
+        "ru": "Ввести правило не обсуждать новости и споры из сети после восьми вечера"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Let your partner reply to group chats on your behalf when you're driving",
+        "ru": "Доверять партнёру отвечать в твоих чатах, пока ты за рулём"
+      },
+      "b": {
+        "en": "Let messages wait until you park, even in urgent friend threads",
+        "ru": "Никому не отвечать в чатах до остановки, даже если друзья засыпали вопросами"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Agree that exes get muted online once things become serious",
+        "ru": "Договориться убрать бывших из активных подписок, когда отношения стали серьёзными"
+      },
+      "b": {
+        "en": "Stay chill about friendly likes on old acquaintances' posts",
+        "ru": "Спокойно относиться к обычным лайкам старым знакомым и бывшим коллегам"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Plan trips down to the hour with restaurant reservations locked in",
+        "ru": "Расписывать путешествие по часам с заранее забронированными столиками"
+      },
+      "b": {
+        "en": "Pick a neighborhood, wander aimlessly, and eat wherever looks busy",
+        "ru": "Выбрать район наугад, гулять без карты и заходить в первые уютные кафе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Catch a 6:00 a.m. flight to squeeze every extra hour out of vacation",
+        "ru": "Брать вылет в шесть утра, чтобы не потерять ни одного часа отпуска"
+      },
+      "b": {
+        "en": "Pay extra for noon flights so nobody starts the trip grumpy",
+        "ru": "Переплатить за дневной рейс, чтобы начать отдых выспавшимися и добрыми"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Travel carry-on only for two weeks and wash socks in the sink",
+        "ru": "Ездить на две недели только с ручной кладью и лёгкими рюкзаками"
+      },
+      "b": {
+        "en": "Check a giant shared suitcase packed with five outfit options per day",
+        "ru": "Сдавать огромный чемодан с нарядами на любую погоду и случай"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend a cozy four-day staycation doing city tours as tourists at home",
+        "ru": "Устроить четырёхдневный отпуск в родном городе и сходить на все экскурсии"
+      },
+      "b": {
+        "en": "Drive four hours to the nearest sea or lake with zero itinerary",
+        "ru": "Сорваться на машине к ближайшему озеру или морю безо всякого плана"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Walk twenty thousand steps a day seeing every landmark on the map",
+        "ru": "Нахаживать по двадцать тысяч шагов в день ради всех главных видов города"
+      },
+      "b": {
+        "en": "Pick one museum a day and spend three hours people-watching at cafés",
+        "ru": "Заглянуть в один музей, а потом три часа сидеть в уличной кофейне"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Stay in charming local guesthouses with quirky hosts and homemade jam",
+        "ru": "Снимать милые гостевые домики у местных жителей с домашним завтраком"
+      },
+      "b": {
+        "en": "Book modern chain hotels with blackout curtains and crisp white sheets",
+        "ru": "Выбирать понятные современные отели с плотными шторами и шведским столом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Rent bikes and explore every hidden alley in a new European town",
+        "ru": "Арендовать велосипеды и объехать все тихие улочки незнакомого города"
+      },
+      "b": {
+        "en": "Rent a convertible and drive scenic coastal cliffs with playlists loud",
+        "ru": "Взять машину напрокат и колесить вдоль побережья под любимую музыку"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get to the airport three hours early and browse duty-free unhurriedly",
+        "ru": "Приезжать в аэропорт за три часа и неспешно пить кофе у гейта"
+      },
+      "b": {
+        "en": "Arrive just in time to breeze through security without waiting around",
+        "ru": "Приезжать впритык ко времени посадки, чтобы не скучать в зале ожидания"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Book a winter cabin with a fireplace, snow outside, and board games",
+        "ru": "Снять зимой домик с камином среди сугробов и набрать настольных игр"
+      },
+      "b": {
+        "en": "Escape winter completely for a sunny beach shack and fresh mangoes",
+        "ru": "Сбежать от зимы на тёплый пляж за свежими фруктами и солнцем"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take an unforgettable overnight sleeper train across scenic mountains",
+        "ru": "Поехать на ночном поезде с панорамными окнами через горные перевалы"
+      },
+      "b": {
+        "en": "Take a short direct flight and maximize pool time on day one",
+        "ru": "Выбрать быстрый прямой перелёт и уже через три часа лежать у бассейна"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Try weird street-food stalls every evening on vacation together",
+        "ru": "Пробовать на отдыхе самую необычную уличную еду каждый вечер"
+      },
+      "b": {
+        "en": "Research the best local trattorias and book cozy sit-down dinners",
+        "ru": "Заранее искать лучшие семейные ресторанчики и ужинать без спешки"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Join a lively small-group tour and make vacation friends along the way",
+        "ru": "Поехать в авторский тур небольшой компанией и завести новых друзей"
+      },
+      "b": {
+        "en": "Keep the whole trip strictly just the two of you in quiet bliss",
+        "ru": "Ездить в отпуск строго вдвоём без лишней компании и групповых гидов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend your staycation transforming your living room into a home spa",
+        "ru": "Превратить квартиру на длинных выходных в домашний спа-курорт с массажем"
+      },
+      "b": {
+        "en": "Spend your staycation tackling a fun DIY project like painting a wall",
+        "ru": "Посвятить длинные выходные творческому ремонту или перестановке вдвоём"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always bring home quirky magnets and local spices as trip souvenirs",
+        "ru": "Привозить из каждой поездки специи, чай и забавные магниты на холодильник"
+      },
+      "b": {
+        "en": "Skip souvenirs completely and buy one nice ceramic mug per city",
+        "ru": "Не покупать безделушки и собирать коллекцию красивых кружек из разных городов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take a three-day digital-detox camping trip under clear desert stars",
+        "ru": "Провести три дня в кемпинге под звёздным небом вообще без связи"
+      },
+      "b": {
+        "en": "Book a city boutique hotel with rooftop drinks and room-service breakfast",
+        "ru": "Выбрать стильный городской отель с завтраком в номер и видом с крыши"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take a twenty-minute breather in separate rooms before talking things out",
+        "ru": "Разойтись на двадцать минут по разным комнатам, остыть и спокойно поговорить"
+      },
+      "b": {
+        "en": "Talk through a disagreement right away until the air feels clear",
+        "ru": "Разобрать недопонимание сразу на месте, не откладывая разговор на потом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Use a gentle inside-joke code word when a tiny fight gets too silly",
+        "ru": "Использовать смешное кодовое слово, когда мелкий спор заходит слишком далеко"
+      },
+      "b": {
+        "en": "Stay completely serious during conflict so nobody feels brushed off",
+        "ru": "Обсуждать любые обиды максимально серьёзно, без шуток и иронии"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Send a quick heartfelt text apology right after realizing you snapped",
+        "ru": "Сразу написать тёплое извинение, как только поймёшь, что слова вышли резкими"
+      },
+      "b": {
+        "en": "Wait to apologize in person with a long hug and eye contact",
+        "ru": "Дождаться встречи дома и извиниться лично с крепкими объятиями"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Make peace after an argument by quietly bringing your partner tea",
+        "ru": "Начинать перемирие после ссоры с тихо поставленной перед партнёром кружки чая"
+      },
+      "b": {
+        "en": "Make peace by clearly saying what you noticed and how you want to fix it",
+        "ru": "Мириться прямыми словами, честно проговаривая, что именно тебя задело"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Address small annoyances the same day so nothing piles up quietly",
+        "ru": "Проговаривать мелкое раздражение в тот же день, чтобы оно не копилось"
+      },
+      "b": {
+        "en": "Sleep on small irritations first to see if they still matter tomorrow",
+        "ru": "Переспать с мелкой обидой до утра, чтобы понять, стоит ли она спора"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Do occasional couples therapy check-ins even when things are great",
+        "ru": "Ходить к семейному психологу на профилактику, даже когда всё прекрасно"
+      },
+      "b": {
+        "en": "Handle rough patches privately between the two of you unless stuck",
+        "ru": "Решать все сложности только вдвоём и обращаться к специалисту лишь в тупике"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who admits 'You were totally right' with a grin",
+        "ru": "Слышать от партнёра честное и улыбчивое «да, тут твоя правда на сто процентов»"
+      },
+      "b": {
+        "en": "Have a partner who immediately fixes the problem without making it dramatic",
+        "ru": "Видеть, как партнёр без лишних слов сразу исправляет ошибку на деле"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Pause any heavy debate whenever either person gets hungry or exhausted",
+        "ru": "Ставить любой серьёзный спор на паузу, если кто-то из вас голоден или устал"
+      },
+      "b": {
+        "en": "Order snacks right away and keep talking gently while eating together",
+        "ru": "Быстро заказать вкусную еду и продолжить спокойный разговор уже за столом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Know right away whether your partner wants advice or just to vent",
+        "ru": "Сразу уточнять у партнёра, нужен сейчас совет или просто выслушать"
+      },
+      "b": {
+        "en": "Brainstorm five practical solutions together the second a problem pops up",
+        "ru": "Сразу набрасывать пять практичных решений, как только появляется проблема"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Hug for a full thirty seconds first whenever tension feels high",
+        "ru": "Обниматься тридцать секунд молча перед началом любого трудного разговора"
+      },
+      "b": {
+        "en": "Go for a brisk drive with quiet music to reset the mood together",
+        "ru": "Прокатиться вечером по городу под спокойную музыку, чтобы сбросить напряжение"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never bring up past resolved arguments again once forgiven",
+        "ru": "Договориться никогда не припоминать старые прощённые ссоры в новых спорах"
+      },
+      "b": {
+        "en": "Keep a lighthearted tally of silly minor wins like who picked the better movie",
+        "ru": "Вести шутливый счёт только по несерьёзным спорам вроде выбора фильма"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Write down thorny feelings in a calm note before talking them through",
+        "ru": "Записывать сложные переживания в заметку, чтобы спокойно донести мысль"
+      },
+      "b": {
+        "en": "Talk things out face to face right there even if words come out messy",
+        "ru": "Говорить всё вживую сразу, даже если фразы выходят немного сумбурными"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Celebrate making up with your favorite takeout and a comedy rewatch",
+        "ru": "Отмечать примирение любимой доставкой еды и пересмотром старой комедии"
+      },
+      "b": {
+        "en": "Take a quiet evening walk holding hands after resolving a disagreement",
+        "ru": "Выйти вдвоём на спокойную прогулку за руку после сложного разговора"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Ask 'Are we on the same team?' whenever stress makes you snappy",
+        "ru": "Напоминать друг другу «мы в одной команде», когда оба на взводе"
+      },
+      "b": {
+        "en": "Give each other an automatic pass for grumpy comments before morning coffee",
+        "ru": "Списывать всю утреннюю ворчливость до первого кофе без обид"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Never vent about relationship fights to friends so your partner looks bad",
+        "ru": "Не жаловаться на партнёра друзьям в порыве злости, чтобы не портить о нём мнение"
+      },
+      "b": {
+        "en": "Have one trusted wise friend each you can ask for fair perspective",
+        "ru": "Иметь по одному мудрому близкому другу, который честно остудит эмоции"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Split big shared bills proportionally based on what each person earns",
+        "ru": "Делить крупные общие траты пропорционально доходу каждого из вас"
+      },
+      "b": {
+        "en": "Split fixed household bills straight down the middle fifty-fifty",
+        "ru": "Делить обязательные домашние счета строго пополам независимо от зарплат"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Give each partner monthly guilt-free fun money with zero questions asked",
+        "ru": "Выделять каждому личную сумму на любые прихоти без отчётов и упрёков"
+      },
+      "b": {
+        "en": "Run every impulse buy over fifty bucks past each other first",
+        "ru": "Согласовывать любую спонтанную покупку дороже пары тысяч заранее"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take turns picking up dinner tabs naturally without keeping score",
+        "ru": "Платить в кафе по очереди по настроению, не считая каждую копейку"
+      },
+      "b": {
+        "en": "Use a shared expenses app so everything stays crystal clear and fair",
+        "ru": "Вести общие траты в специальном приложении для полной прозрачности"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live modestly for five years to pay off your home way ahead of schedule",
+        "ru": "Жить скромно пять лет, чтобы закрыть ипотеку намного раньше срока"
+      },
+      "b": {
+        "en": "Pay the normal mortgage pace and enjoy great trips and concerts in your thirties",
+        "ru": "Платить обычный взнос без спешки и тратить свободное на путешествия сейчас"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Review your shared monthly budget together over wine and pizza",
+        "ru": "Разбирать семейный бюджет раз в месяц за вкусной пиццей и бокалом вина"
+      },
+      "b": {
+        "en": "Automate every saving and bill transfer so you barely talk about money",
+        "ru": "Настроить автоплатежи на счета и копилки, чтобы почти не спорить о деньгах"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Pool spare cash into a shared travel jar for spontaneous getaways",
+        "ru": "Складывать весь кэшбэк и премии в общую банку на спонтанные поездки"
+      },
+      "b": {
+        "en": "Keep personal savings completely separate for your own peace of mind",
+        "ru": "Держать личные накопления отдельно для спокойствия и независимости"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always splurge on quality groceries and save money on clothes",
+        "ru": "Не экономить на хороших продуктах, но спокойно покупать базовую одежду"
+      },
+      "b": {
+        "en": "Keep groceries simple and splurge on memorable concert tickets and travel",
+        "ru": "Питаться дома попроще, но не жалеть денег на концерты и поездки"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Partner up with a natural saver who keeps your impulse buys grounded",
+        "ru": "Жить с экономным партнёром, который мягко тормозит твои лишние траты"
+      },
+      "b": {
+        "en": "Partner up with a generous spender who always says 'Life is short, get it'",
+        "ru": "Жить с щедрым партнёром, который всегда говорит «живём один раз, бери»"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Agree on a clear ceiling for birthday gifts so nobody overspends awkwardly",
+        "ru": "Договориться о потолке бюджета на подарки, чтобы не ставить никого в неловкость"
+      },
+      "b": {
+        "en": "Have zero price rules on gifts and surprise each other from the heart",
+        "ru": "Не ставить никаких рамок по цене подарков и радовать от души"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Share all streaming, gym, and cloud subscriptions to cut costs neatly",
+        "ru": "Объединить все подписки в семейные тарифы ради порядка и экономии"
+      },
+      "b": {
+        "en": "Pay for your own apps and hobbies individually with zero overlap",
+        "ru": "Оплачивать свои сервисы и увлечения самостоятельно без привязки к общему счёту"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Invest together in shared long-term index funds and discuss goals yearly",
+        "ru": "Копить на далёкое будущее в одном общем портфеле и сверять цели раз в год"
+      },
+      "b": {
+        "en": "Keep investments separate while sharing one rainy-day emergency fund",
+        "ru": "Инвестировать отдельно, но держать общую подушку безопасности на чёрный день"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend a windfall bonus on upgrading your everyday bed, couch, and coffee maker",
+        "ru": "Потратить внезапную премию на крутой матрас, диван и кофемашину домой"
+      },
+      "b": {
+        "en": "Spend a windfall bonus on a once-in-a-lifetime week abroad together",
+        "ru": "Потратить внезапную премию на яркую неделю вдвоём в стране мечты"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always tell your partner upfront if money is tight this month",
+        "ru": "Сразу честно предупреждать партнёра, если в этом месяце нужно ужать траты"
+      },
+      "b": {
+        "en": "Suggest free picnic or movie-night dates smoothly without stressing them",
+        "ru": "Мягко предлагать бесплатные прогулки и кино дома, не нагружая партнёра цифрами"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Support your partner's risky career pivot financially for a full year",
+        "ru": "Взять на себя основные расходы на год ради смены профессии партнёра"
+      },
+      "b": {
+        "en": "Both keep steady jobs while building passion projects slowly on weekends",
+        "ru": "Обоим держать стабильную работу и развивать проекты мечты по выходным"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your partner fill up your car tank and check tire pressure silently",
+        "ru": "Чтобы партнёр молча заправлял твою машину и проверял колёса перед дорогой"
+      },
+      "b": {
+        "en": "Have your partner write tiny encouraging sticky notes inside your lunchbox",
+        "ru": "Находить тёплые записки с поддержкой в сумке или в контейнере с обедом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get a long twenty-second hug the moment either of you walks through the door",
+        "ru": "Получать долгие двадцатисекундные объятия каждый раз при возвращении домой"
+      },
+      "b": {
+        "en": "Be greeted with your favorite warm drink already waiting on the counter",
+        "ru": "Заходить домой и сразу видеть на столе кружку свежезаваренного любимого напитка"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who gives spontaneous ten-minute shoulder rubs while watching TV",
+        "ru": "Получать спонтанный массаж шеи и плеч прямо во время вечернего сериала"
+      },
+      "b": {
+        "en": "Have a partner who listens intently without glancing at their phone once",
+        "ru": "Видеть, как партнёр откладывает телефон и слушает тебя с полным вниманием"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Hear specific compliments about things you worked hard on",
+        "ru": "Слышать от партнёра искреннюю похвалу за твои конкретные успехи и старания"
+      },
+      "b": {
+        "en": "Hear sweet playful compliments just for how cute you look in sweatpants",
+        "ru": "Слышать милые комплименты даже в старой домашней футболке и без укладки"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your partner handle the boring errands you always dread doing",
+        "ru": "Чтобы партнёр брал на себя самые скучные дела и звонки, которые тебя выматывают"
+      },
+      "b": {
+        "en": "Have your partner turn boring errands into a coffee-and-playlist mini-date",
+        "ru": "Превращать скучные поездки по делам в мини-свидание с кофе и песнями в машине"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Always hold hands walking down the street, even carrying groceries",
+        "ru": "Всегда держаться за руки на прогулке, даже если вторая рука занята пакетами"
+      },
+      "b": {
+        "en": "Always rest a hand or foot gently against each other on the couch",
+        "ru": "Всегда соприкасаться хотя бы плечом или ступнёй на диване во время отдыха"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Receive a voice message out of nowhere just saying why they're proud of you",
+        "ru": "Получить посреди дня короткое голосовое со словами о том, как тобой гордятся"
+      },
+      "b": {
+        "en": "Have your partner brag about your achievements warmly to their friends",
+        "ru": "Слышать со стороны, как партнёр с теплотой хвалит тебя перед своими друзьями"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your partner automatically pick up your favorite snack at every gas station",
+        "ru": "Всегда получать от партнёра свой любимый батончик с каждой заправки"
+      },
+      "b": {
+        "en": "Have your partner save you the crispy corner brownie or best bite on their plate",
+        "ru": "Всегда получать от партнёра самый вкусный последний кусочек с его тарелки"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend thirty minutes every evening sharing the best part of your day",
+        "ru": "Каждый вечер перед сном делиться самым приятным моментом прошедшего дня"
+      },
+      "b": {
+        "en": "Slow-dance for one song in the kitchen while pasta water boils",
+        "ru": "Танцевать медленный танец на кухне под одну песню, пока закипает вода"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your partner warm up your towel on the radiator while you shower",
+        "ru": "Выходить из душа к тёплому полотенцу, которое партнёр заранее согрел для тебя"
+      },
+      "b": {
+        "en": "Have your partner scrape ice off your windshield before you leave for work",
+        "ru": "Садиться зимой в уже прогретую и очищенную от снега машину без просьб"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get a handmade playlist curated just for your current mood",
+        "ru": "Получить от партнёра личный плейлист, собранный специально под твоё настроение"
+      },
+      "b": {
+        "en": "Get a surprise book or podcast recommendation they know you'll obsess over",
+        "ru": "Получить книгу или фильм, подобранные так точно, что ты влюбляешься сразу"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who remembers your coworkers' names and office drama",
+        "ru": "Иметь партнёра, который помнит имена всех твоих коллег и следит за их историями"
+      },
+      "b": {
+        "en": "Have a partner who brings homemade soup the second you sniffle",
+        "ru": "Иметь партнёра, который варит бульон и приносит лимон при первом же чихе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get kissed on the forehead every time your partner leaves early for work",
+        "ru": "Чувствовать сонный поцелуй в лоб каждое утро, когда партнёр уходит раньше"
+      },
+      "b": {
+        "en": "Wake up to a quiet voice note wishing you a great day ahead",
+        "ru": "Просыпаться и находить тихое утреннее сообщение с пожеланием хорошего дня"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be tucked into bed properly when you fall asleep on the couch",
+        "ru": "Укрываться заботливым пледом, когда случайно засыпаешь на диване вечером"
+      },
+      "b": {
+        "en": "Have your phone plugged in and water glass filled while you nap",
+        "ru": "Просыпаться от сна и видеть заряженный телефон со стаканом свежей воды рядом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your partner always walk on the traffic side of the sidewalk automatically",
+        "ru": "Гулять с партнёром, который незаметно всегда идёт со стороны проезжей части"
+      },
+      "b": {
+        "en": "Have your partner check 'Text me when you get in' every single night",
+        "ru": "Знать, что партнёр не ляжет спать, пока ты не напишешь «я уже дома»"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Alternate holidays neatly so each family gets an equal turn every year",
+        "ru": "Чередовать праздники с семьями по очереди, чтобы никому не было обидно"
+      },
+      "b": {
+        "en": "Host one giant open-door holiday feast and invite both families together",
+        "ru": "Собирать обе семьи за одним большим праздничным столом у вас дома"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Start a new tradition of escaping to a cabin every New Year's Eve",
+        "ru": "Завести традицию каждый Новый год уезжать вдвоём в тихий лесной домик"
+      },
+      "b": {
+        "en": "Keep classic loud New Year's parties at home with friends and board games",
+        "ru": "Собирать шумную компанию друзей на каждый Новый год у себя дома"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Wear hilariously cheesy matching pajamas every winter holiday morning",
+        "ru": "Надевать смешные парные пижамы каждое праздничное зимнее утро"
+      },
+      "b": {
+        "en": "Keep holiday mornings super relaxed in old sweatpants with leftover pie",
+        "ru": "Проводить праздничное утро в старых трениках с вчерашним пирогом на диване"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Skip big birthday parties and take a weekend road trip just the two of you",
+        "ru": "Вместо застолья на день рождения срываться вдвоём в поездку на пару дней"
+      },
+      "b": {
+        "en": "Throw a big backyard barbecue every birthday with all your favorite people",
+        "ru": "Собирать на каждый день рождения всех близких на весёлый пикник или ужин"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your partner quietly run interference when relatives ask invasive questions",
+        "ru": "Иметь партнёра, который мастерски переводит тему при неудобных вопросах родни"
+      },
+      "b": {
+        "en": "Turn awkward family dinners into a secret bingo game between you two",
+        "ru": "Превращать неловкие семейные застолья в вашу тайную игру с подмигиваниями"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Decorate the home early the first weekend of December with hot cocoa",
+        "ru": "Наряжать дом гирляндами в самые первые выходные декабря под горячий какао"
+      },
+      "b": {
+        "en": "Wait until three days before New Year's so the holiday spirit feels special",
+        "ru": "Украшать ёлку за три дня до праздника, чтобы ощущение волшебства не приелось"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Cook a signature dish together from scratch for every family gathering",
+        "ru": "Готовить ваше фирменное коронное блюдо на каждый семейный ужин у родных"
+      },
+      "b": {
+        "en": "Be the fun couple who always brings great wine and artisan bakery desserts",
+        "ru": "Быть той самой парой, которая просто приносит вкуснейшие десерты из пекарни"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Create an annual holiday ritual of writing predictions in envelopes for next year",
+        "ru": "Каждый год писать друг другу предсказания в конверт и открывать через год"
+      },
+      "b": {
+        "en": "Take one annual photo in the exact same pose every anniversary",
+        "ru": "Делать каждый год одно фото в абсолютно одинаковой позе на память"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Give experiences like concert tickets or cooking classes instead of wrapped boxes",
+        "ru": "Дарить на праздники впечатления вроде билетов или мастер-классов вместо вещей"
+      },
+      "b": {
+        "en": "Love unwrapping thoughtfully chosen physical gifts hidden around the apartment",
+        "ru": "Устраивать друг другу поиск красиво упакованных подарков по всей квартире"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a couple policy where each partner handles gifts for their own family",
+        "ru": "Договориться, что каждый сам выбирает подарки для своих родственников"
+      },
+      "b": {
+        "en": "Shop for both families' holiday presents together over one chaotic Saturday",
+        "ru": "Покупать подарки обеим семьям вместе за один весёлый предпраздничный день"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Celebrate half-birthdays and random weird holidays just as an excuse for cake",
+        "ru": "Отмечать полугодовщины и выдуманные поводы просто ради вкусного торта вечером"
+      },
+      "b": {
+        "en": "Keep celebrations strictly to big meaningful dates so they hit harder",
+        "ru": "Отмечать только главные даты года, чтобы каждый праздник ощущался масштабно"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Invite your parents over for casual Sunday lunches once a month",
+        "ru": "Звать родителей на простой воскресный обед к себе раз в месяц"
+      },
+      "b": {
+        "en": "Always meet parents out at cozy restaurants so nobody stresses over hosting",
+        "ru": "Встречаться с родными в уютном кафе, чтобы не стоять у плиты весь день"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Create your own quirky Valentine's tradition like homemade sushi and karaoke",
+        "ru": "Придумать свою странную традицию на 14 февраля вроде роллов и домашнего караоке"
+      },
+      "b": {
+        "en": "Skip Valentine's crowds completely and celebrate quietly the weekend after",
+        "ru": "Игнорировать ажиотаж в День влюблённых и устраивать ужин в следующие выходные"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Make one shared family photo calendar every December for the wall",
+        "ru": "Собирать каждый декабрь красивый настенный календарь из ваших лучших фото года"
+      },
+      "b": {
+        "en": "Print one tiny pocket photo book every year and stack them on the shelf",
+        "ru": "Печатать каждый год маленькую фотокнигу и собирать их коллекцию на полке"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who voices your pet's inner thoughts in a dramatic accent",
+        "ru": "Жить с партнёром, который озвучивает мысли вашего кота смешным голосом"
+      },
+      "b": {
+        "en": "Have a partner who sings passionately with completely wrong song lyrics",
+        "ru": "Жить с партнёром, который с чувством поёт песни, путая половину слов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Date someone who says 'I'm not hungry' and immediately steals half your fries",
+        "ru": "Заказывать еду с человеком, который «не голоден», но сразу съедает половину твоей порции"
+      },
+      "b": {
+        "en": "Date someone who always orders the weirdest dish and makes you swap halfway",
+        "ru": "Ужинать с человеком, который берёт самое странное блюдо и просит поменяться тарелками"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live with a partner who falls asleep ten minutes into every movie you pick",
+        "ru": "Смотреть фильмы с партнёром, который засыпает ровно на десятой минуте титров"
+      },
+      "b": {
+        "en": "Live with a partner who pauses every movie ten times to look up the actors",
+        "ru": "Смотреть кино с партнёром, который ставит паузу каждые пять минут ради фактов об актёрах"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who hoards ninety-four browser tabs open at all times",
+        "ru": "Делить компьютер с человеком, у которого вечно открыты девяносто вкладок сразу"
+      },
+      "b": {
+        "en": "Have a partner who has twelve thousand unread emails and feels zero stress",
+        "ru": "Жить с человеком, у которого двенадцать тысяч непрочитанных писем и ноль тревоги"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Date someone who collects a drawer full of takeaway sauce packets 'just in case'",
+        "ru": "Иметь на кухне ящик соусов и салфеток из доставки «на всякий случай»"
+      },
+      "b": {
+        "en": "Date someone who keeps every single shipping box because 'it's a really good box'",
+        "ru": "Хранить на балконе стопку картонных коробок, потому что «вдруг ещё пригодится»"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who turns every quick grocery run into a forty-minute chat with strangers",
+        "ru": "Ходить в магазин с партнёром, который разговорится с каждым прохожим на сорок минут"
+      },
+      "b": {
+        "en": "Have a partner who speed-walks through aisles like an Olympic sprinter",
+        "ru": "Ходить за покупками с партнёром, который пролетает супермаркет за три минуты как спринтер"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live with someone who invents ridiculous nicknames for every neighbor's dog",
+        "ru": "Слышать от партнёра смешные выдуманные клички для каждой соседской собаки во дворе"
+      },
+      "b": {
+        "en": "Live with someone who greets every stray cat on the street like an old friend",
+        "ru": "Останавливаться на каждой улице, чтобы партнёр поздоровался со всеми дворовыми котами"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who wears the exact same comfy hoodie until it practically dissolves",
+        "ru": "Уговаривать партнёра выбросить любимую выцветшую толстовку десятилетней давности"
+      },
+      "b": {
+        "en": "Have a partner who buys fifteen tiny novelty mugs you have nowhere to store",
+        "ru": "Искать место на полках для пятнадцатой забавной кружки, без которой нельзя было уйти"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Date someone who dramatically announces the weather every morning like a TV anchor",
+        "ru": "Слушать каждое утро прогноз погоды из окна в стиле драматичного диктора новостей"
+      },
+      "b": {
+        "en": "Date someone who checks three weather apps and still forgets an umbrella",
+        "ru": "Видеть, как партнёр сверяет три прогноза погоды и всё равно уходит без зонта"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who turns every kitchen mishap into a dramatic cooking-show narration",
+        "ru": "Смотреть, как партнёр комментирует подгоревшую яичницу голосом ведущего кулинарного шоу"
+      },
+      "b": {
+        "en": "Have a partner who refuses to follow any recipe and improvises wildly every time",
+        "ru": "Пробовать ужины партнёра, который принципиально не читает рецепты и сыплет специи на глаз"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live with someone who leaves cryptic half-finished notes like 'Call about thing'",
+        "ru": "Находить по всей квартире загадочные стикеры с надписью «позвонить насчёт штуки»"
+      },
+      "b": {
+        "en": "Live with someone who sets twenty loud phone reminders labeled 'Do stuff'",
+        "ru": "Слышать каждые полчаса напоминания на телефоне партнёра с текстом «сделать важное»"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who eats cereal out of a massive mixing bowl at midnight",
+        "ru": "Заставать партнёра в полночь на кухне с огромной миской хлопьев или пельменей"
+      },
+      "b": {
+        "en": "Have a partner who insists on arranging snacks on a plate like a fancy café",
+        "ru": "Видеть, как партнёр красиво выкладывает на тарелку даже обычные бутерброды ночью"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Date someone who always takes the scenic wrong turn and calls it 'a bonus tour'",
+        "ru": "Ездить с водителем, который пропустил поворот и гордо называет это «обзорной экскурсией»"
+      },
+      "b": {
+        "en": "Date someone who debates the GPS voice as if it personally offended them",
+        "ru": "Смеяться, когда партнёр всерьёз спорит с голосом навигатора на каждом перекрёстке"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who dances terribly in the supermarket aisles whenever a 90s hit plays",
+        "ru": "Смущённо смеяться, когда партнёр пританцовывает между рядами магазина под старый хит"
+      },
+      "b": {
+        "en": "Have a partner who narrates strangers' dogs' conversations in café windows",
+        "ru": "Придумывать за чашкой кофе диалоги прохожих за окном кофейни наперебой"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live with someone who owns forty reusable tote bags and always forgets them in the car",
+        "ru": "Хранить дома сорок шоперов и каждый раз покупать новый пакет у кассы"
+      },
+      "b": {
+        "en": "Live with someone who refuses to buy a bag and juggles twelve items in their arms",
+        "ru": "Тащить из магазина двенадцать покупок в руках до машины из чистого упрямства"
+      }
+    }
+  ],
+  "thematicPools": [
+    {
+      "themeId": "couples-sunday-rituals",
+      "prompt": {
+        "en": "Which Sunday morning ritual would you rather lock in every week?",
+        "ru": "Какой ритуал воскресного утра вы бы сделали постоянной привычкой?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Slow pour-over coffee and paper crosswords together in pajamas",
+          "ru": "Медленный кофе из воронки и бумажный кроссворд вдвоём в пижамах"
+        },
+        {
+          "en": "Walking to the corner bakery before the city fully wakes up",
+          "ru": "Пешая прогулка в ближайшую пекарню за горячими круассанами с утра"
+        },
+        {
+          "en": "Making stacked homemade pancakes while blasting nineties throwbacks",
+          "ru": "Приготовление пышных панкейков под любимые хиты девяностых на кухне"
+        },
+        {
+          "en": "Reading separate books silently in bed with feet tangled together",
+          "ru": "Тихое чтение разных книг в постели с тёплым пледом на двоих"
+        },
+        {
+          "en": "Browsing a sunny farmers market with two iced coffees in hand",
+          "ru": "Прогулка по воскресному рынку с двумя стаканами холодного кофе"
+        },
+        {
+          "en": "Doing a long gentle stretch session together in the living room",
+          "ru": "Спокойная утренняя растяжка вдвоём на ковриках под тихую музыку"
+        },
+        {
+          "en": "Watching comfort cartoons with cereal bowls like carefree kids",
+          "ru": "Просмотр любимых мультфильмов в кровати с большими мисками хлопьев"
+        },
+        {
+          "en": "Planning the coming week over poached eggs and fresh fruit",
+          "ru": "Неспешное планирование новой недели за тостами с яйцом пашот"
+        },
+        {
+          "en": "Taking an early neighborhood dog walk before grabbing warm bagels",
+          "ru": "Ранняя прогулка по тихому району и свежие бейглы на обратном пути"
+        },
+        {
+          "en": "Staying under the covers an extra hour just trading absurd dreams",
+          "ru": "Лишний час под одеялом с пересказом самых странных ночных снов"
+        },
+        {
+          "en": "Testing one fancy new brunch recipe from scratch together",
+          "ru": "Кулинарный эксперимент с новым сложным рецептом бранча на двоих"
+        },
+        {
+          "en": "Playing two competitive rounds of backgammon on the sunny balcony",
+          "ru": "Две азартные партии в нарды или шахматы на солнечном балконе"
+        },
+        {
+          "en": "Listening to an entire vinyl album from start to finish with tea",
+          "ru": "Прослушивание целого альбома с первой до последней песни за чаем"
+        },
+        {
+          "en": "Watering every houseplant together and repotting the overgrown ones",
+          "ru": "Совместный полив всех домашних цветов и пересадка подросших ростков"
+        },
+        {
+          "en": "Catching a sleepy noon matinee movie at a quiet indie theater",
+          "ru": "Утренний поход в маленький кинотеатр на первый пустой сеанс"
+        },
+        {
+          "en": "Driving to a scenic overlook just to drink thermos tea in the car",
+          "ru": "Выезд на видовую точку ради горячего чая из термоса прямо в машине"
+        },
+        {
+          "en": "Sorting through old trip photos and ordering a few small prints",
+          "ru": "Разбор старых снимков из поездок и выбор пары фото для печати"
+        },
+        {
+          "en": "Having a completely screen-free morning until noon every Sunday",
+          "ru": "Полное утро без телефонов и новостей как минимум до полудня"
+        },
+        {
+          "en": "Riding bikes along an empty park trail before crowds show up",
+          "ru": "Велопрогулка по пустой парковой дорожке до наплыва отдыхающих"
+        },
+        {
+          "en": "Sitting on the porch watching rain with fuzzy socks and hot cocoa",
+          "ru": "Тёплый какао в шерстяных носках под шум дождя за открытым окном"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-daily-care",
+      "prompt": {
+        "en": "Which small daily gesture from your partner melts you most?",
+        "ru": "Какой маленький жест заботы партнёра радует тебя сильнее всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Plugging in your dying phone silently after you fall asleep",
+          "ru": "Поставленный на зарядку телефон, когда ты уже спишь без задних ног"
+        },
+        {
+          "en": "Leaving your favorite snack hidden inside your work bag",
+          "ru": "Спрятанная в твоём рюкзаке или сумке любимая сладость на рабочий день"
+        },
+        {
+          "en": "Warming your side of the winter sheets ten minutes before bed",
+          "ru": "Заботливо согретая заранее твоя половина кровати в морозный вечер"
+        },
+        {
+          "en": "Making your coffee the exact shade you like without asking",
+          "ru": "Сваренный с утра кофе ровно с тем количеством молока, как ты любишь"
+        },
+        {
+          "en": "Stepping into traffic-side walking position without making a speech",
+          "ru": "Привычка незаметно идти со стороны дороги на каждой узкой улице"
+        },
+        {
+          "en": "Refilling your bedside water glass right before turning in",
+          "ru": "Свежий стакан прохладной воды на прикроватной тумбочке перед сном"
+        },
+        {
+          "en": "Saving you the crispiest corner slice of lasagna or brownie",
+          "ru": "Отложенный специально для тебя самый хрустящий кусочек запеканки"
+        },
+        {
+          "en": "Booking that dentist or car checkup you kept putting off",
+          "ru": "Запись к врачу или на техосмотр, которую ты неделями откладываешь"
+        },
+        {
+          "en": "Clearing snow off your windshield fifteen minutes before you leave",
+          "ru": "Очищенное от снега и льда лобовое стекло машины до твоего выхода"
+        },
+        {
+          "en": "Tucking a warm towel onto the radiator while you shower",
+          "ru": "Согретое на батарее мягкое полотенце, ждущее тебя после душа"
+        },
+        {
+          "en": "Sending a 'Text me when you get in' message every late night",
+          "ru": "Короткое сообщение «напиши, как доедешь» в каждый поздний вечер"
+        },
+        {
+          "en": "Swapping the nearly empty toilet paper roll before you notice",
+          "ru": "Своевременно поставленный новый рулон в ванной без единой просьбы"
+        },
+        {
+          "en": "Picking up fresh painkillers and ginger ale the second you sniffle",
+          "ru": "Аптечка с лимоном и мёдом, принесённая при первом же лёгком кашле"
+        },
+        {
+          "en": "Putting your chilly feet under their legs on the couch immediately",
+          "ru": "Готовность согреть твои ледяные ступни под своим пледом на диване"
+        },
+        {
+          "en": "Turning down the bright hallway lamp when you drift off early",
+          "ru": "Выключенный свет в коридоре и прикрытая дверь, когда ты спишь раньше"
+        },
+        {
+          "en": "Grabbing your umbrella by the door when afternoon clouds roll in",
+          "ru": "Взятый с собой запасной зонт ради тебя, если к вечеру обещают дождь"
+        },
+        {
+          "en": "Holding your hand softly during stressful doctor or flight moments",
+          "ru": "Спокойное сжатие твоей руки перед волнительным полётом или приёмом"
+        },
+        {
+          "en": "Dropping a short funny voice memo just to break up your dull shift",
+          "ru": "Короткое смешное голосовое в разгар самого скучного рабочего дня"
+        },
+        {
+          "en": "Quietly taking over dinner dishes on nights you look completely drained",
+          "ru": "Гора посуды, молча помытая за тебя в особенно тяжёлый вечер"
+        },
+        {
+          "en": "Remembering the small work presentation you worried about and asking how it went",
+          "ru": "Точный вопрос о том самом созвоне, из-за которого ты переживаешь с утра"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-harmless-quirks",
+      "prompt": {
+        "en": "Which harmless partner habit at home is easiest to smile past?",
+        "ru": "Какая безобидная бытовая привычка партнёра переносится легче всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Leaving upper kitchen cabinet doors ajar like a tiny ghost passed through",
+          "ru": "Приоткрытые дверцы кухонных шкафчиков после каждого перекуса"
+        },
+        {
+          "en": "Lining up three half-empty tea mugs on the home desk every day",
+          "ru": "Три наполовину допитые кружки с чаем на рабочем столе к вечеру"
+        },
+        {
+          "en": "Kicking off mismatched socks right beside the bedroom laundry basket",
+          "ru": "Снятые носки, лежащие в пяти сантиметрах от пустой корзины для белья"
+        },
+        {
+          "en": "Keeping seventeen open sauces in the fridge door with tiny leftovers",
+          "ru": "Семнадцать разных баночек с соусами на дверце холодильника «на пробу»"
+        },
+        {
+          "en": "Turning the bathroom mirror into a tiny museum of skincare bottles",
+          "ru": "Полка в ванной, полностью заставленная десятком разных флакончиков"
+        },
+        {
+          "en": "Dropping keys and sunglasses in a new random spot every evening",
+          "ru": "Ключи и очки, каждый вечер переезжающие на новую непредсказуемую полку"
+        },
+        {
+          "en": "Leaving hair ties or guitar picks tucked into every couch cushion",
+          "ru": "Резинки для волос или медиаторы, спрятанные под каждой подушкой дивана"
+        },
+        {
+          "en": "Singing dramatically off-key while rinsing shampoo out of their eyes",
+          "ru": "Громкое задушевное пение в душе с полностью перепутанными словами"
+        },
+        {
+          "en": "Making tiny origami boats out of every paper receipt on the counter",
+          "ru": "Скрученные бумажные чеки и фантики, забытые по краям обеденного стола"
+        },
+        {
+          "en": "Setting six morning alarms spaced three minutes apart every weekday",
+          "ru": "Шесть утренних будильников с интервалом в три минуты каждый будний день"
+        },
+        {
+          "en": "Stacking unopened mail neatly on the hallway shelf for two weeks",
+          "ru": "Аккуратная стопка неразобранных квитанций и писем в прихожей"
+        },
+        {
+          "en": "Keeping a blanket fort of decorative throw pillows piled on the floor",
+          "ru": "Гора декоративных подушек, каждую ночь переселяющаяся с кровати на пол"
+        },
+        {
+          "en": "Talking out loud to houseplants while watering them on Tuesday nights",
+          "ru": "Серьёзные разговоры с фикусом и монстерой во время вечернего полива"
+        },
+        {
+          "en": "Always cutting cheese slices slightly crooked so the block slopes wildly",
+          "ru": "Сыр, всегда отрезанный под странным углом, как горный склон"
+        },
+        {
+          "en": "Leaving a bookmark five pages behind where they actually fell asleep",
+          "ru": "Закладка в книге, вечно сдвинутая мимо нужной страницы перед сном"
+        },
+        {
+          "en": "Collecting empty glass pasta jars because 'they look too useful to recycle'",
+          "ru": "Коллекция красивых стеклянных банок от джема на всякий хозяйственный случай"
+        },
+        {
+          "en": "Shaking juice cartons enthusiastically without checking if the cap is tight",
+          "ru": "Энергичное взбалтывание пакета сока без проверки закрученной крышки"
+        },
+        {
+          "en": "Rolling toothpaste from the exact middle like chaos incarnate",
+          "ru": "Тюбик зубной пасты, скрученный и сдавленный ровно посередине"
+        },
+        {
+          "en": "Draping worn-once sweaters neatly over the dining chair back",
+          "ru": "Надетая один раз одежда, бережно повешенная на спинку стула"
+        },
+        {
+          "en": "Leaving exactly two sips of iced coffee in the fridge 'for later'",
+          "ru": "Два глотка вчерашнего кофе в холодильнике с пометкой «на потом»"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-cozy-dates",
+      "prompt": {
+        "en": "Which low-key date night idea sounds best right now?",
+        "ru": "Какой вариант уютного свидания нравится вам вдвоём больше всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A rainy-evening board-game marathon with homemade nachos",
+          "ru": "Вечер настольных игр под дождь с большой тарелкой домашних начос"
+        },
+        {
+          "en": "Blindfolded taste-testing five weird grocery store ice creams",
+          "ru": "Дегустация пяти необычных вкусов мороженого с закрытыми глазами"
+        },
+        {
+          "en": "Building a living-room pillow nest for an old favorite trilogy",
+          "ru": "Огромное гнездо из подушек в гостиной и марафон любимой кинотрилогии"
+        },
+        {
+          "en": "Having a late-night bookstore wander followed by warm diner pie",
+          "ru": "Вечерняя прогулка по книжному магазину и тёплый пирог в тихом кафе"
+        },
+        {
+          "en": "Cooking handmade dumplings together while listening to lo-fi jazz",
+          "ru": "Совместная лепка домашних пельменей или гёдза под спокойный джаз"
+        },
+        {
+          "en": "Spreading a blanket on a quiet hill with cheese and sunset views",
+          "ru": "Плед на тихом холме, лёгкие закуски и долгие разговоры на закате"
+        },
+        {
+          "en": "Doing a five-hundred-piece puzzle over mulled cider and acoustic folk",
+          "ru": "Сборка пазла на пятьсот деталей за кружкой пряного сидра вдвоём"
+        },
+        {
+          "en": "Hosting a two-person wine and cheese night on the apartment rug",
+          "ru": "Пикник с сырной тарелкой и виноградом прямо на ковре в гостиной"
+        },
+        {
+          "en": "Driving through twinkling winter streets sipping hot chocolate together",
+          "ru": "Неспешная поездка по вечерним огням города с горячим шоколадом"
+        },
+        {
+          "en": "Sharing a big sketchpad and drawing terrible portraits of each other",
+          "ru": "Соревнование по рисованию смешных портретов друг друга фломастерами"
+        },
+        {
+          "en": "Setting up fairy lights on the balcony for midnight tacos and playlists",
+          "ru": "Гирлянда на балконе, домашние тако и по очереди выбранные треки"
+        },
+        {
+          "en": "Taking turns reading weird trivia cards over freshly baked cookies",
+          "ru": "Домашняя викторина с забавными вопросами за тёплым печеньем из духовки"
+        },
+        {
+          "en": "Playing nostalgic two-player couch co-op video games until 1:00 a.m.",
+          "ru": "Кооперативная видеоигра на одном экране с пиццей до самой ночи"
+        },
+        {
+          "en": "Browsing an antique flea market and inventing backstories for weird lamps",
+          "ru": "Прогулка по блошиному рынку с придумыванием историй про старые вещи"
+        },
+        {
+          "en": "Making homemade personal pizzas with absurdly specific toppings",
+          "ru": "Выпечка двух домашних пицц с максимально разными начинками на вкус"
+        },
+        {
+          "en": "Checking out a tiny neighborhood comedy open-mic on a Tuesday",
+          "ru": "Поход на камерный стендап в соседний бар посреди обычной недели"
+        },
+        {
+          "en": "Sitting by a small fire pit roasting marshmallows and trading memories",
+          "ru": "Вечер у небольшого костра с маршмеллоу и тёплыми воспоминаниями"
+        },
+        {
+          "en": "Having an at-home spa night with face masks, tea, and neck massages",
+          "ru": "Домашний спа-вечер с масками для лица, травяным чаем и массажем"
+        },
+        {
+          "en": "Strolling along an empty riverside promenade with one shared earbud",
+          "ru": "Прогулка по ночной набережной с одной музыкой на двоих в наушниках"
+        },
+        {
+          "en": "Ordering three appetizers from three different spots for a tasting crawl",
+          "ru": "Домашний дегустационный ужин из трёх любимых блюд из разных кафе"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-adventure-dates",
+      "prompt": {
+        "en": "Which unusual active date would you rather try together next?",
+        "ru": "Какой необычный формат свидания вы бы попробовали вдвоём в ближайшие выходные?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A beginners pottery wheel class where you both make lopsided mugs",
+          "ru": "Мастер-класс на гончарном круге, где вы слепите две кривые кружки"
+        },
+        {
+          "en": "Kayaking across a calm misty lake at sunrise with thermos coffee",
+          "ru": "Сплав на каяках по тихому утреннему озеру с кофе из термоса"
+        },
+        {
+          "en": "An indoor rock-climbing session cheering each other up tricky walls",
+          "ru": "Тренировка на скалодроме с весёлой поддержкой на сложных трассах"
+        },
+        {
+          "en": "A twilight street-food walking tour in a neighborhood you rarely visit",
+          "ru": "Вечерний гастротур по скрытым улочкам незнакомого района города"
+        },
+        {
+          "en": "A salsa or swing dance drop-in class with zero prior rhythm",
+          "ru": "Пробный урок сальсы или свинга без малейшего танцевального опыта"
+        },
+        {
+          "en": "Renting a tandem bicycle on a coastal boardwalk for maximum teamwork",
+          "ru": "Прогулка на двухместном велосипеде по набережной с проверкой командности"
+        },
+        {
+          "en": "Taking a neon-lit roller skating night straight out of the eighties",
+          "ru": "Вечер на роликах под неоновыми огнями и дискотеку восьмидесятых"
+        },
+        {
+          "en": "Booking an escape room for two and racing the sixty-minute clock",
+          "ru": "Сложный квест в реальности вдвоём наперегонки с таймером"
+        },
+        {
+          "en": "A beginner archery lesson to see who secretly has movie-hero aim",
+          "ru": "Урок стрельбы из лука с проверкой, у кого меткость как в кино"
+        },
+        {
+          "en": "Going sunrise mushroom or berry foraging with a friendly local guide",
+          "ru": "Утренний выезд в лес за ягодами или грибами с местным проводником"
+        },
+        {
+          "en": "Trying a glass-blowing or stained-glass workshop side by side",
+          "ru": "Занятие в стеклодувной мастерской по созданию маленького сувенира"
+        },
+        {
+          "en": "Renting electric scooters to hunt down the coolest street murals in town",
+          "ru": "Охота за самыми яркими граффити города на самокатах или великах"
+        },
+        {
+          "en": "Taking a sunset harbor sailboat cruise with wind tangling your hair",
+          "ru": "Прогулка под парусом на закате с видом на город с воды"
+        },
+        {
+          "en": "Doing a chilly cold-plunge and wood-fired sauna afternoon together",
+          "ru": "Контрастная баня с ароматным паром и прохладной купелью под открытым небом"
+        },
+        {
+          "en": "Signing up for a Thai or ramen cooking workshop with a pro chef",
+          "ru": "Кулинарный мастер-класс по настоящему рамену или тайской кухне"
+        },
+        {
+          "en": "Trying indoor axe throwing or bowling with ridiculous losing-team stakes",
+          "ru": "Матч в боулинг или дартс со смешным фантом для проигравшего"
+        },
+        {
+          "en": "Booking an astronomy night walk through a dark-sky nature reserve",
+          "ru": "Ночная экскурсия с телескопами в заповедник вдали от городских огней"
+        },
+        {
+          "en": "Spending an afternoon volunteering together at a friendly animal shelter",
+          "ru": "Совместная прогулка с собаками из приюта в качестве волонтёров"
+        },
+        {
+          "en": "Going thrifting with a twenty-dollar limit to pick each other's dinner outfit",
+          "ru": "Игра в секонд-хенде: подобрать друг другу наряд на ужин за смешную сумму"
+        },
+        {
+          "en": "Hopping on a random commuter train to a tiny town just for ice cream",
+          "ru": "Поездка на электричке в незнакомый городок просто ради мороженого и прогулки"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-travel-styles",
+      "prompt": {
+        "en": "Which way of traveling together fits your dream getaway?",
+        "ru": "Какой стиль совместных поездок ближе вам обоим?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Booking only the first night and deciding the next town over breakfast",
+          "ru": "Бронь только на первую ночь и полная свобода с маршрутом утром"
+        },
+        {
+          "en": "Following a shared color-coded itinerary with every café pinned on maps",
+          "ru": "Подробный план поездки на карте со всеми лучшими кофейнями и точками"
+        },
+        {
+          "en": "Renting a cozy mountain cabin with zero plans beyond cooking and reading",
+          "ru": "Уединённый домик в горах без экскурсий — только прогулки, книги и камин"
+        },
+        {
+          "en": "Doing an energetic city-hop by fast train across three countries in ten days",
+          "ru": "Насыщенный маршрут на скоростных поездах через три города за неделю"
+        },
+        {
+          "en": "Renting a campervan and waking up beside a different fjord or lake",
+          "ru": "Путешествие в автодоме с новым видом на озеро или горы каждое утро"
+        },
+        {
+          "en": "Staying in one charming village for a full week and living like locals",
+          "ru": "Неделя в одной тихой деревне с утренним рынком и местной пекарней"
+        },
+        {
+          "en": "Planning an entire trip exclusively around legendary local food markets",
+          "ru": "Маршрут, построенный целиком вокруг уличных рынков и национальной кухни"
+        },
+        {
+          "en": "Splurging on a quiet boutique spa resort with fluffy robes and zero alarms",
+          "ru": "Спокойный спа-отель вдали от шума с халатами и полным отсутствием будильников"
+        },
+        {
+          "en": "Trekking hut-to-hut in alpine valleys carrying only light daypacks",
+          "ru": "Пеший поход по горным тропам с ночёвками в уютных альпийских приютах"
+        },
+        {
+          "en": "Taking an epic coastal road trip stopping at every quirky roadside diner",
+          "ru": "Большой автопробег вдоль моря с остановками в самых странных придорожных кафе"
+        },
+        {
+          "en": "Chasing music festivals and live outdoor concerts in new summer cities",
+          "ru": "Летняя поездка ради любимого музыкального фестиваля в новом городе"
+        },
+        {
+          "en": "Booking an off-season Mediterranean town where beaches are empty and calm",
+          "ru": "Южный приморский город не в сезон с пустыми пляжами и мягким солнцем"
+        },
+        {
+          "en": "Splitting a week cleanly: three high-energy sightseeing days, four pool days",
+          "ru": "Чёткий баланс: три дня активных прогулок и четыре дня ленивого пляжа"
+        },
+        {
+          "en": "Trading city hotels for a rural farmstay surrounded by sheep and vineyards",
+          "ru": "Отдых на тихой загородной ферме среди виноградников и оливковых рощ"
+        },
+        {
+          "en": "Joining a week-long surf or yoga retreat to learn something completely new",
+          "ru": "Недельный спортивный кемп на океане, чтобы освоить сёрфинг вдвоём"
+        },
+        {
+          "en": "Exploring snowy northern towns specifically to chase the northern lights",
+          "ru": "Зимнее путешествие на север в охоте за северным сиянием и упряжками"
+        },
+        {
+          "en": "Staying at historic bed-and-breakfasts and chatting with quirky local hosts",
+          "ru": "Ночёвки в старинных гостевых домах с домашними завтраками от хозяев"
+        },
+        {
+          "en": "Cruising down a calm European river on a slow sightseeing boat",
+          "ru": "Неспешный речной круиз между старинными городками без смены чемоданов"
+        },
+        {
+          "en": "Doing a long weekend hop to a nearby capital strictly for museums and theater",
+          "ru": "Культурные длинные выходные в соседней столице ради выставок и театра"
+        },
+        {
+          "en": "House-sitting a sunny apartment abroad and taking care of a friendly cat",
+          "ru": "Жизнь в чужой уютной квартире за границей с присмотром за милым котом"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-road-trip-rules",
+      "prompt": {
+        "en": "Which road-trip dynamic keeps the car happiest for both of you?",
+        "ru": "Какое правило в совместной поездке на машине делает дорогу самой приятной?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "One person drives nonstop while the other handles DJing and snack passing",
+          "ru": "Один уверенно рулит, а второй отвечает за музыку и подачу перекусов"
+        },
+        {
+          "en": "Swapping seats cleanly every two hours regardless of who feels tired",
+          "ru": "Смена водителя ровно каждые два часа, даже если никто не устал"
+        },
+        {
+          "en": "Mandatory detours for every absurd giant roadside statue or fruit stand",
+          "ru": "Обязательная остановка у каждого смешного придорожного рынка с ягодами"
+        },
+        {
+          "en": "Getting deep into gripping true-crime or mystery audiobooks together",
+          "ru": "Прослушивание захватывающего детектива или аудиокниги на всю дорогу"
+        },
+        {
+          "en": "Letting the passenger nap peacefully whenever they need without guilt",
+          "ru": "Полное право пассажира сладко уснуть на соседнем кресле без упрёков"
+        },
+        {
+          "en": "Holding karaoke concerts using only nostalgic childhood pop playlists",
+          "ru": "Громкое дорожное караоке под ностальгические хиты юности"
+        },
+        {
+          "en": "Packing an organized cooler of cold fruit, sandwiches, and iced tea",
+          "ru": "Собранная заранее сумка-холодильник с сэндвичами, фруктами и чаем"
+        },
+        {
+          "en": "Stopping only at local diners with handwritten specials instead of fast food",
+          "ru": "Обеды строго в местных придорожных кафе вместо сетевого фастфуда"
+        },
+        {
+          "en": "Turning off arrival time worries and taking scenic backroads instead of highways",
+          "ru": "Выбор красивых просёлочных дорог вместо скучных скоростных трасс"
+        },
+        {
+          "en": "Taking turns playing two songs each so neither music taste dominates",
+          "ru": "Поочерёдный выбор по два трека, чтобы никто не узурпировал магнитолу"
+        },
+        {
+          "en": "Keeping a shared car trivia game running whenever traffic slows down",
+          "ru": "Словесные игры и викторины в пробках вместо раздражённого молчания"
+        },
+        {
+          "en": "Making the driver immune to all navigation blame when a turn goes wrong",
+          "ru": "Полный иммунитет водителя и штурмана от упрёков за пропущенный поворот"
+        },
+        {
+          "en": "Always stopping for stretch breaks and iced lattes every ninety miles",
+          "ru": "Остановка каждые полтора-два часа ради разминки и вкусного кофе"
+        },
+        {
+          "en": "Leaving two hours earlier than needed just for unhurried sunrise coffee",
+          "ru": "Ранний выезд с запасом времени на неспешный кофе на рассвете"
+        },
+        {
+          "en": "Keeping total silence for one peaceful hour while watching passing scenery",
+          "ru": "Один спокойный час молчания в пути под шелест дороги и пейзажи"
+        },
+        {
+          "en": "Having a sacred rule that snacks bought on gas runs get shared 50-50",
+          "ru": "Железное правило делить все купленные на заправке вкусняшки пополам"
+        },
+        {
+          "en": "Recording funny two-minute voice updates at every state or region border",
+          "ru": "Забавные голосовые заметки о настроении при пересечении каждой области"
+        },
+        {
+          "en": "Agreeing upfront on cabin temperature so nobody freezes or sweats quietly",
+          "ru": "Заранее согласованная температура в салоне и плед на заднем сиденье"
+        },
+        {
+          "en": "Sticking exclusively to podcasts that spark lively two-hour debates",
+          "ru": "Подкасты с интересными дилеммами, которые потом хочется обсуждать два часа"
+        },
+        {
+          "en": "Always keeping wet wipes, trash bags, and extra phone cords within arm's reach",
+          "ru": "Идеальный порядок в салоне с салфетками, пакетом и двумя зарядками под рукой"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-communication-habits",
+      "prompt": {
+        "en": "Which communication habit keeps a couple closest during busy weeks?",
+        "ru": "Какая привычка в общении лучше всего сближает пару в загруженные недели?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A ten-minute phone-free tea debrief on the couch every evening",
+          "ru": "Десять минут вечернего чая на диване без телефонов для итогов дня"
+        },
+        {
+          "en": "Sharing 'high, low, and funny moment' right before turning off lights",
+          "ru": "Обмен лучшим, самым сложным и самым смешным моментом дня перед сном"
+        },
+        {
+          "en": "Sending a quick noon text asking how the morning actually felt",
+          "ru": "Короткое сообщение в обед с простым вопросом «как ты себя чувствуешь?»"
+        },
+        {
+          "en": "Asking upfront 'Do you need comfort, distraction, or solutions right now?'",
+          "ru": "Прямой вопрос перед жалобой: «тебя сейчас обнять, отвлечь или помочь советом?»"
+        },
+        {
+          "en": "Giving a clear heads-up whenever your social battery is at five percent",
+          "ru": "Честное предупреждение «у меня садится батарейка, нужно помолчать часок»"
+        },
+        {
+          "en": "Starting tough conversations with 'I love us and I'm nervous to say this'",
+          "ru": "Начало трудного разговора со слов «я на твоей стороне, просто хочу прояснить»"
+        },
+        {
+          "en": "Doing a Sunday evening calendar sync over coffee so nobody double-books",
+          "ru": "Воскресная сверка планов на неделю за кофе без сюрпризов и накладок"
+        },
+        {
+          "en": "Leaving warm handwritten notes on the bathroom mirror before early shifts",
+          "ru": "Короткие записки с добрыми словами на зеркале перед ранним уходом"
+        },
+        {
+          "en": "Taking a twenty-minute walk around the block whenever screens pull you apart",
+          "ru": "Короткая вечерняя прогулка вокруг дома, когда накопилась усталость от экранов"
+        },
+        {
+          "en": "Saying thank you out loud even for routine daily chores like taking out trash",
+          "ru": "Искреннее спасибо вслух даже за привычные мелочи вроде вынесенного мусора"
+        },
+        {
+          "en": "Trading short voice notes while commuting when typing feels too rushed",
+          "ru": "Короткие голосовые по дороге с работы вместо сухих переписок впопыхах"
+        },
+        {
+          "en": "Creating a shared 'brain-dump' note for random errands instead of nagging",
+          "ru": "Общая заметка для мелких дел по дому вместо постоянных напоминаний вслух"
+        },
+        {
+          "en": "Checking in gently if someone goes quiet: 'Everything okay in your head?'",
+          "ru": "Мягкий вопрос при затянувшейся тишине: «о чём сейчас задумался твой мозг?»"
+        },
+        {
+          "en": "Validating feelings first even when you see the practical situation differently",
+          "ru": "Поддержка эмоций партнёра в первую очередь, даже если взгляды на дело разные"
+        },
+        {
+          "en": "Using a playful code word to signal 'I need a hug immediately'",
+          "ru": "Секретное смешное слово-сигнал, означающее «срочно нужны крепкие объятия»"
+        },
+        {
+          "en": "Admitting right away when you spaced out instead of faking listening",
+          "ru": "Честное признание «прости, мысли улетели, повтори, пожалуйста» без фальши"
+        },
+        {
+          "en": "Pausing phone notifications during dinner prep so you actually talk while chopping",
+          "ru": "Отключённый звук уведомлений на время готовки, чтобы поболтать на кухне"
+        },
+        {
+          "en": "Sharing one thing you appreciated about your partner every Friday night",
+          "ru": "Тёплая привычка в пятницу называть одно дело, за которое благодарен за неделю"
+        },
+        {
+          "en": "Asking permission before unloading heavy work stress right at the doorway",
+          "ru": "Вопрос «у тебя есть силы послушать про рабочую драму прямо сейчас?» на пороге"
+        },
+        {
+          "en": "Checking your shared vibe weekly: 'Anything feeling unspoken between us lately?'",
+          "ru": "Спокойный вопрос раз в пару недель: «не осталось ли у нас недосказанностей?»"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-texting-moments",
+      "prompt": {
+        "en": "Which texting habit from a partner feels most endearing during the day?",
+        "ru": "Какое сообщение от партнёра посреди дня улыбает сильнее всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A blurry photo of a funny dog spotted on their lunch walk",
+          "ru": "Смешное размытое фото собаки или кота, встреченных по пути на обед"
+        },
+        {
+          "en": "A sudden meme that matches a random joke you made three weeks ago",
+          "ru": "Случайный мем, идеально попадающий в вашу шутку трёхнедельной давности"
+        },
+        {
+          "en": "A two-second text saying 'Just saw something cool and thought of you'",
+          "ru": "Короткое сообщение «пробегаю мимо и сразу думаю о тебе»"
+        },
+        {
+          "en": "A dramatic play-by-play of mild office kitchen drama over coffee",
+          "ru": "Забавный пересказ мелкой офисной истории с места событий в обед"
+        },
+        {
+          "en": "A quick voice note whispering 'I miss you' from an empty hallway",
+          "ru": "Тихое двухсекундное голосовое со словами «ужасно скучаю» посреди дня"
+        },
+        {
+          "en": "A screenshot of a weird cozy house listing for your 'someday dream board'",
+          "ru": "Ссылка на странный или уютный домик «в нашу будущую мечту»"
+        },
+        {
+          "en": "A photo of two bakery pastries asking 'Pick which one I bring home'",
+          "ru": "Фото двух пирожных с витрины с вопросом «какое везти тебе домой?»"
+        },
+        {
+          "en": "A silly poll voting on what movie or soup you want tonight",
+          "ru": "Шутливый опрос из двух пунктов с выбором фильма или ужина на вечер"
+        },
+        {
+          "en": "An unexpected compliment out of nowhere right before a nerve-wracking call",
+          "ru": "Неожиданный тёплый комплимент за пять минут до важного рабочего созвона"
+        },
+        {
+          "en": "A chaotic selfie making a funny face while stuck in slow traffic",
+          "ru": "Глупое селфи со смешной гримасой из долгой пробки по дороге домой"
+        },
+        {
+          "en": "A link to one song lyric saying 'Wait until the chorus at 1:15'",
+          "ru": "Ссылка на трек с пометкой «обязательно дослушай до припева»"
+        },
+        {
+          "en": "A reminder saying 'Drink some water and drop your shoulders right now'",
+          "ru": "Заботливое напоминание «попей воды и расслабь плечи прямо сейчас»"
+        },
+        {
+          "en": "A photo of a stray cat lounging dramatically on a sunny parked car",
+          "ru": "Снимок важного дворового кота, развалившегося на капоте машины"
+        },
+        {
+          "en": "A triumphant picture of the exact rare snack you mentioned craving",
+          "ru": "Победное фото той самой редкой вкусняшки, о которой шла речь вчера"
+        },
+        {
+          "en": "A playful countdown text saying 'Four hours until sweatpants and couch time'",
+          "ru": "Бодрый отсчёт вроде «осталось три часа до пижамы и нашего сериала»"
+        },
+        {
+          "en": "A voice note humming a song they cannot identify for you to guess",
+          "ru": "Напетая в голосовое мелодия с просьбой угадать застрявшую в голове песню"
+        },
+        {
+          "en": "A screenshot of a hilarious autocorrect fail from their own message",
+          "ru": "Смешная автозамена в переписке, над которой вы оба хохочете до слёз"
+        },
+        {
+          "en": "A sweet 'Good luck, you've got this!' ten minutes before your big moment",
+          "ru": "Тёплое «ты со всем справишься, я в тебя верю» перед важным делом"
+        },
+        {
+          "en": "A photo of a ridiculous misspelled sign spotted outside a corner shop",
+          "ru": "Снимок смешной вывески или объявления с соседнего подъезда"
+        },
+        {
+          "en": "A cozy weather check saying 'Grab a sweater, wind picked up outside'",
+          "ru": "Короткое предупреждение «оденься теплее, на улице поднялся сильный ветер»"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-making-up",
+      "prompt": {
+        "en": "Which healthy habit after a disagreement helps you two bounce back fastest?",
+        "ru": "Какой способ мириться после спора быстрее всего возвращает тепло в пару?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Taking a twenty-minute walk alone to cool down before finishing the talk",
+          "ru": "Двадцать минут прогулки поодиночке, чтобы остыть и договорить спокойно"
+        },
+        {
+          "en": "Sitting side by side on the floor instead of across a tense table",
+          "ru": "Разговор сидя плечом к плечу на диване, а не напротив за столом"
+        },
+        {
+          "en": "Making two cups of herbal tea as an instant unspoken peace flag",
+          "ru": "Две кружки тёплого чая, молча принесённые как первый знак примирения"
+        },
+        {
+          "en": "Starting the reset with 'Here is the part where I could have done better'",
+          "ru": "Честное признание своей доли ошибки без лишних оправданий и уколов"
+        },
+        {
+          "en": "Holding hands lightly while sorting out what actually triggered the fight",
+          "ru": "Лёгкое прикосновение рук даже в момент самого трудного прояснения чувств"
+        },
+        {
+          "en": "Pausing immediately for food if hunger clearly fueled half the snapping",
+          "ru": "Экстренный перерыв на перекус, если половина ссоры случилась от голода"
+        },
+        {
+          "en": "Writing down your side clearly in a calm message when speaking feels knotted",
+          "ru": "Спокойное письмо с мыслями без эмоций, когда вслух слова путаются"
+        },
+        {
+          "en": "Asking 'What did you hear me say?' to clear up accidental misreads fast",
+          "ru": "Уточняющий вопрос «а как тебе прозвучали мои слова?» для снятия обиды"
+        },
+        {
+          "en": "Giving a full thirty-second quiet hug once both voices drop back down",
+          "ru": "Долгие тридцатисекундные объятия без слов сразу после того, как оба остыли"
+        },
+        {
+          "en": "Laughing softly together the moment you both realize the trigger was tiny",
+          "ru": "Искренняя улыбка в тот миг, когда оба понимают, как мелок был повод"
+        },
+        {
+          "en": "Going for a slow neighborhood walk where fresh air softens every tone",
+          "ru": "Совместная спокойная прогулка по воздуху, где голос сам становится мягче"
+        },
+        {
+          "en": "Saying 'I'm still frustrated, but I love you and want to figure this out'",
+          "ru": "Честная фраза «мне всё ещё обидно, но мы на одной стороне и разберёмся»"
+        },
+        {
+          "en": "Making a clean deal never to bring up resolved mistakes in future debates",
+          "ru": "Чёткая договорённость закрыть тему навсегда и не доставать её впредь"
+        },
+        {
+          "en": "Taking a quick warm shower to wash off tension before reconvening gently",
+          "ru": "Тёплый душ для перезагрузки перед спокойным финальным разговором"
+        },
+        {
+          "en": "Ordering your comfort takeout once the tough talk finishes cleanly",
+          "ru": "Заказ любимой утешительной еды после того, как всё честно проговорили"
+        },
+        {
+          "en": "Wrapping up every resolved fight with one specific action for next time",
+          "ru": "Один конкретный вывод на будущее, чтобы не наступать на те же грабли"
+        },
+        {
+          "en": "Swapping into softer voices intentionally when either notices tension rising",
+          "ru": "Осознанное понижение голоса, как только спор начинает набирать лишний градус"
+        },
+        {
+          "en": "Leaving a small silly doodle on the fridge once the storm blows over",
+          "ru": "Смешная открытка или рисунок на холодильнике как финальная точка после ссоры"
+        },
+        {
+          "en": "Acknowledging effort right away: 'Thank you for hearing me out gently'",
+          "ru": "Тёплая благодарность за терпение и готовность действительно услышать"
+        },
+        {
+          "en": "Curling up under one blanket for a gentle twenty-minute silence afterward",
+          "ru": "Двадцать минут тихих объятий под одним пледом после сложного диалога"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-screen-boundaries",
+      "prompt": {
+        "en": "Which phone and screen boundary feels easiest for both of you to love?",
+        "ru": "Какое правило про телефоны и соцсети вам обоим комфортно соблюдать?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "No phones on the dining table, even just to fact-check an actor's name",
+          "ru": "Никаких телефонов на обеденном столе даже ради поиска фамилии актёра"
+        },
+        {
+          "en": "Charging both phones on the hallway shelf outside the bedroom overnight",
+          "ru": "Ночная зарядка обоих телефонов в прихожей за пределами спальни"
+        },
+        {
+          "en": "Always using headphones when watching short clips near each other",
+          "ru": "Просмотр коротких видео строго в наушниках, когда рядом отдыхает партнёр"
+        },
+        {
+          "en": "Checking before posting any goofy candid photo of your partner online",
+          "ru": "Обязательное согласование любого смешного фото партнёра перед публикацией"
+        },
+        {
+          "en": "Keeping Friday date nights completely work-email and Slack free",
+          "ru": "Полный запрет на рабочие чаты и почту во время пятничных свиданий"
+        },
+        {
+          "en": "Pausing TV whenever someone has to reply to an urgent message",
+          "ru": "Честная пауза в сериале, если кому-то правда нужно ответить на важное дело"
+        },
+        {
+          "en": "Never reading over each other's shoulders while texting close friends",
+          "ru": "Уважение к личным перепискам и отказ от привычки заглядывать через плечо"
+        },
+        {
+          "en": "Doing a shared screen-free Sunday morning until lunch every weekend",
+          "ru": "Воскресное утро без лент новостей и уведомлений до самого обеда"
+        },
+        {
+          "en": "Saying 'Hold on, wrapping up one work message' instead of half-listening",
+          "ru": "Честная просьба «дай две минуты дописать» вместо рассеянного кивания"
+        },
+        {
+          "en": "Banning doomscrolling in bed once either person turns off their reading lamp",
+          "ru": "Отказ от ярких экранов в кровати после выключения прикроватной лампы"
+        },
+        {
+          "en": "Keeping relationship fights strictly off public social media stories forever",
+          "ru": "Полное табу на намёки и разборки про отношения в публичных соцсетях"
+        },
+        {
+          "en": "Setting a fifteen-minute sunset walk without bringing phones along at all",
+          "ru": "Короткая вечерняя прогулка за руку, на которую телефоны не берутся вообще"
+        },
+        {
+          "en": "Sharing photos with each other privately before posting anything for followers",
+          "ru": "Обмен лучшими кадрами из поездки сначала друг с другом, а потом в сеть"
+        },
+        {
+          "en": "Muting work group chats automatically after 7:00 p.m. on weekdays",
+          "ru": "Автоматический беззвучный режим для рабочих чатов после семи вечера"
+        },
+        {
+          "en": "Keeping your own streaming profiles separate so algorithms never collide",
+          "ru": "Раздельные профили в онлайн-кинотеатрах ради чистоты рекомендаций"
+        },
+        {
+          "en": "Only checking maps or reviews on a date after finishing your main course",
+          "ru": "Доставать телефон на ужине только ради маршрута домой или счёта"
+        },
+        {
+          "en": "Letting each other have guilt-free silent scroll time for thirty minutes after work",
+          "ru": "Честные полчаса тишины с телефоном после работы для перезагрузки мозга"
+        },
+        {
+          "en": "Turning off read receipts globally so nobody overthinks a busy afternoon",
+          "ru": "Отключённые отметки о прочтении, чтобы никто не гадал из-за занятости"
+        },
+        {
+          "en": "Agreeing never to photograph messy moments or private crying for laughs",
+          "ru": "Запрет снимать друг друга в уязвимые или слишком усталые минуты ради шутки"
+        },
+        {
+          "en": "Keeping location sharing active solely for late-night travel safety",
+          "ru": "Включённая геолокация только на время долгих дорог и поздних возвращений"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-money-rules",
+      "prompt": {
+        "en": "Which shared money rule brings the most calm to a relationship?",
+        "ru": "Какое финансовое правило в паре приносит больше всего спокойствия?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A monthly no-questions-asked fun allowance for each person's treats",
+          "ru": "Ежемесячный личный бюджет на любые мелочи без отчётов и вопросов"
+        },
+        {
+          "en": "Checking in before any single personal purchase over two hundred bucks",
+          "ru": "Обязательное обсуждение любой крупной личной траты выше оговорённой суммы"
+        },
+        {
+          "en": "Splitting fixed rent and bills proportionally based on take-home pay",
+          "ru": "Деление аренды и счетов пропорционально реальному доходу каждого"
+        },
+        {
+          "en": "Having one shared household card exclusively for groceries, utilities, and dates",
+          "ru": "Одна общая карта только на продукты, коммуналку и совместные ужины"
+        },
+        {
+          "en": "Keeping a separate high-yield vacation fund fed automatically each payday",
+          "ru": "Отдельная копилка на отпуск, куда в день зарплаты сразу улетает доля"
+        },
+        {
+          "en": "Doing a relaxed fifteen-minute monthly money check-in over takeout",
+          "ru": "Спокойная пятнадцатиминутная сверка финансов раз в месяц за ужином"
+        },
+        {
+          "en": "Building a six-month emergency cushion together before upgrading lifestyle",
+          "ru": "Сначала общая финансовая подушка на полгода, потом дорогие хотелки"
+        },
+        {
+          "en": "Taking turns paying for spontaneous coffees and movies without tracking pennies",
+          "ru": "Лёгкая оплата кофе и кино по очереди без подсчёта каждого рубля"
+        },
+        {
+          "en": "Agreeing upfront on clear price ceilings for birthdays and holidays",
+          "ru": "Прозрачный потолок цен на праздничные подарки без неловких перекосов"
+        },
+        {
+          "en": "Giving each partner veto power over major recurring monthly subscriptions",
+          "ru": "Общее согласие перед подключением любых регулярных платных подписок"
+        },
+        {
+          "en": "Always discussing big career moves and pay changes as a shared team",
+          "ru": "Совместное планирование смены работы и финансовой страховки на переход"
+        },
+        {
+          "en": "Putting half of any surprise work bonus straight into shared future dreams",
+          "ru": "Отправка половины любой неожиданной премии сразу в общие цели"
+        },
+        {
+          "en": "Staying completely transparent about old debts from day one without judgment",
+          "ru": "Полная открытость по старым кредитам и обязательствам без осуждения"
+        },
+        {
+          "en": "Supporting one another's hobbies generously within a clear annual cap",
+          "ru": "Выделенный годовой лимит на дорогие увлечения каждого без упрёков"
+        },
+        {
+          "en": "Splitting big travel costs evenly while keeping daily shopping separate",
+          "ru": "Совместный бюджет на поездки при раздельных тратах на повседневную одежду"
+        },
+        {
+          "en": "Waiting forty-eight hours before pulling the trigger on non-essential online carts",
+          "ru": "Правило двух суток перед оплатой любых необязательных покупок в сети"
+        },
+        {
+          "en": "Paying for home cleaners or meal kits jointly whenever work weeks explode",
+          "ru": "Совместная оплата клининга или доставки в самые тяжёлые рабочие недели"
+        },
+        {
+          "en": "Keeping personal investment accounts separate while sharing one house fund",
+          "ru": "Раздельные личные накопления при одном общем фонде на жильё и ремонт"
+        },
+        {
+          "en": "Sharing honest wishes yearly about retiring early versus enjoying life today",
+          "ru": "Ежегодный разговор о балансе между жёсткой экономией и радостями сегодня"
+        },
+        {
+          "en": "Never teasing or shaming a partner over one small joyful impulse treat",
+          "ru": "Отказ от подколов и упрёков за редкую милую импульсивную покупку"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-home-upgrades",
+      "prompt": {
+        "en": "Which apartment upgrade would you prioritize first together?",
+        "ru": "Какое обновление в общем доме порадует вас обоих быстрее всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A deep cloud-soft sectional couch big enough for sprawling sideways",
+          "ru": "Глубокий мягкий угловой диван, где свободно помещаются оба в полный рост"
+        },
+        {
+          "en": "A dreamy king-size mattress with breathable linen bedding",
+          "ru": "Большой удобный матрас с дышащим льняным постельным бельём"
+        },
+        {
+          "en": "A proper espresso machine that turns your kitchen into a cozy café",
+          "ru": "Хорошая рожковая кофемашина для утреннего капучино прямо на кухне"
+        },
+        {
+          "en": "Warm dimmable floor lamps and string lights in every living corner",
+          "ru": "Тёплый приглушённый свет с торшерами и диммерами вместо холодных ламп"
+        },
+        {
+          "en": "A compact dishwasher that forever ends post-dinner sink arguments",
+          "ru": "Посудомоечная машина, навсегда закрывающая вечерние споры о тарелках"
+        },
+        {
+          "en": "Thick blackout curtains so Saturday sleep-ins actually last till ten",
+          "ru": "Плотные шторы блэкаут для идеального субботнего сна до десяти утра"
+        },
+        {
+          "en": "A sunny balcony bench surrounded by potted herbs and fairy lights",
+          "ru": "Уютная скамейка на балконе среди зелени в горшках и вечерних гирлянд"
+        },
+        {
+          "en": "A quiet robot vacuum that handles daily dust and pet hair silently",
+          "ru": "Тихий робот-пылесос, сам убирающий пыль и шерсть каждый будний день"
+        },
+        {
+          "en": "A rainfall shower head with steady water pressure and heated towel bar",
+          "ru": "Тропический душ с отличным напором и тёплой сушилкой для полотенец"
+        },
+        {
+          "en": "Two spacious ergonomic desks so working from home never feels cramped",
+          "ru": "Два удобных раздельных рабочих места с хорошими креслами для удалёнки"
+        },
+        {
+          "en": "A full-wall bookcase holding all your favorite novels, records, and board games",
+          "ru": "Большой стеллаж во всю стену для книг, винила и настольных игр"
+        },
+        {
+          "en": "A serious home movie projector aimed at a clean white bedroom wall",
+          "ru": "Домашний кинопроектор на свободную стену для вечерних кинопоказов"
+        },
+        {
+          "en": "Matching large-capacity closet organizers so winter coats never overflow",
+          "ru": "Продуманная гардеробная система, где каждому хватает полок без тесноты"
+        },
+        {
+          "en": "A wide solid wood dining table meant for messy crafts and long dinners",
+          "ru": "Большой деревянный стол для душевных ужинов, настолок и приёма гостей"
+        },
+        {
+          "en": "High-quality speakers for rich room-filling music on cleaning mornings",
+          "ru": "Отличная домашняя акустика для любимых пластинок и утренней уборки"
+        },
+        {
+          "en": "A proper entryway bench with hooks and hidden shoe cubbies",
+          "ru": "Удобная обувница со скамьёй и порядком для курток прямо у входа"
+        },
+        {
+          "en": "Dual-zone air conditioning so bedroom temps stay crisp year-round",
+          "ru": "Тихий климат-контроль в спальне для комфортного сна в любую жару"
+        },
+        {
+          "en": "A deep soaking bathtub big enough for cozy bubbles and shared podcasts",
+          "ru": "Глубокая тёплая ванна для вечернего отдыха после тяжёлой рабочей недели"
+        },
+        {
+          "en": "An outdoor hammock or egg chair tucked onto a shaded porch corner",
+          "ru": "Уютное подвесное кресло или гамак в тихом уголке у окна или балкона"
+        },
+        {
+          "en": "Sharp chef knives, cast-iron pans, and organized spice drawers",
+          "ru": "Острые ножи, чугунная сковорода и идеальный порядок среди специй"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-weeknight-dinners",
+      "prompt": {
+        "en": "Which weeknight dinner setup makes busy evenings effortless together?",
+        "ru": "Какой формат будничных ужинов делает вечера вдвоём самыми лёгкими?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Batch-cooking two giant versatile pots on Sunday for easy weekday mixes",
+          "ru": "Воскресная заготовка двух базовых блюд с разными гарнирами на будни"
+        },
+        {
+          "en": "Alternating full kitchen nights: one cooks and cleans while the other rests",
+          "ru": "Чередование дежурств: сегодня один и готовит, и убирает, а завтра второй"
+        },
+        {
+          "en": "Always teaming up on prep — one chops veggies while the other sautés",
+          "ru": "Совместная готовка в четыре руки под болтовню о прошедшем дне"
+        },
+        {
+          "en": "Keeping a sacred 'fend for yourself' toast-and-eggs night every Wednesday",
+          "ru": "Среда без сложной готовки: каждый берёт себе тосты, омлет или салатик"
+        },
+        {
+          "en": "Ordering local takeout every Friday and saving cooking for calm weekends",
+          "ru": "Традиционный заказ любимой доставки по пятницам после тяжёлой недели"
+        },
+        {
+          "en": "Sticking to twenty-minute sheet-pan meals that leave almost zero dishes",
+          "ru": "Быстрые блюда на одном противне за двадцать минут без горы грязных кастрюль"
+        },
+        {
+          "en": "Doing a shared weekly meal-plan board every Sunday so nobody asks 'What's for dinner?'",
+          "ru": "План меню на неделю на холодильнике, снимающий вечный вопрос «что поедим?»"
+        },
+        {
+          "en": "Making giant salads and warm grilled cheese sandwiches on tired nights",
+          "ru": "Большой свежий салат и горячие хрустящие сэндвичи в особо усталые вечера"
+        },
+        {
+          "en": "Letting a slow cooker simmer hearty stews while you both work all day",
+          "ru": "Загруженная с утра мультиварка, к вечеру встречающая тёплым домашним рагу"
+        },
+        {
+          "en": "Having breakfast-for-dinner pancakes and scrambled eggs every second Tuesday",
+          "ru": "Уютный «завтрак на ужин» из яичницы, тостов и панкейков посреди недели"
+        },
+        {
+          "en": "Keeping freezer dumplings and crispy veggies stocked for instant noodle bowls",
+          "ru": "Запас хороших пельменей и овощей в морозилке для ужина за десять минут"
+        },
+        {
+          "en": "Turning kitchen cleanup into a strict ten-minute sprint before couch time",
+          "ru": "Быстрая десятиминутная уборка кухни вдвоём сразу после еды до сериала"
+        },
+        {
+          "en": "Picking up hot rotisserie chicken and fresh bakery bread on busy Mondays",
+          "ru": "Готовая запечённая курочка и свежий багет с рынка в самый ленивый понедельник"
+        },
+        {
+          "en": "Assigning one person permanent chef duty and the other permanent cleanup",
+          "ru": "Чёткое разделение: один отвечает за вкусную готовку, второй — за посуду"
+        },
+        {
+          "en": "Trying one quick twenty-minute viral pasta recipe together every Thursday",
+          "ru": "Один новый быстрый рецепт пасты за четверть часа каждый четверг"
+        },
+        {
+          "en": "Splitting grocery pickup orders so fresh produce is always ready at home",
+          "ru": "Заранее собранный холодильник свежих овощей, чтобы не думать о магазине"
+        },
+        {
+          "en": "Eating snacks and cheese boards on the coffee table when neither wants to cook",
+          "ru": "Лёгкая сырная тарелка с оливками и фруктами вместо полноценной готовки"
+        },
+        {
+          "en": "Prepping double dinner portions automatically so next-day work lunches are handled",
+          "ru": "Готовка сразу с запасом на завтрашние обеды в контейнерах с собой"
+        },
+        {
+          "en": "Making homemade soup on Sunday that tastes even better reheated Wednesday",
+          "ru": "Кастрюля насыщенного супа в выходной, который особенно вкусен к среде"
+        },
+        {
+          "en": "Keeping Friday nights strictly open for spontaneous street tacos or neighborhood cafés",
+          "ru": "Свободный вечер пятницы для спонтанного ужина в ближайшем уютном кафе"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-sleep-setups",
+      "prompt": {
+        "en": "Which bedtime setup guarantees the best sleep for both of you?",
+        "ru": "Какое правило сна обеспечивает вам обоим самый крепкий отдых?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Using two separate duvets on one bed so nobody tugs blankets at 3 a.m.",
+          "ru": "Два отдельных одеяла на одной кровати вместо ночного перетягивания"
+        },
+        {
+          "en": "Cracking the bedroom window slightly for crisp cold air under thick quilts",
+          "ru": "Приоткрытая форточка ради прохладного воздуха под тёплым одеялом"
+        },
+        {
+          "en": "Running a steady low fan or rain-sound speaker through the entire night",
+          "ru": "Ровный белый шум вентилятора или звука дождя до самого утра"
+        },
+        {
+          "en": "Ten minutes of cuddling first, then rolling apart cleanly to actually sleep",
+          "ru": "Десять минут обнимашек перед сном, а затем комфортная поза на своей стороне"
+        },
+        {
+          "en": "Having the night owl read with a tiny warm clip-on light without waking the early bird",
+          "ru": "Тихое чтение с мини-фонариком на книге без яркого света в комнате"
+        },
+        {
+          "en": "Keeping pets cozy in their own plush bed beside yours instead of across pillows",
+          "ru": "Уютная лежанка для кота или собаки рядом с кроватью, а не на подушках"
+        },
+        {
+          "en": "Swapping phones for silent vibrating fitness watches as morning alarms",
+          "ru": "Бесшумные вибро-будильники на часах вместо громкого рингтона на всю комнату"
+        },
+        {
+          "en": "No heavy problem-solving talks after 10:00 p.m. when everyone's brain is fried",
+          "ru": "Запрет на тяжёлые разговоры после десяти вечера на уставшую голову"
+        },
+        {
+          "en": "Investing in breathable cotton sheets and four different pillow firmness choices",
+          "ru": "Дышащее хлопковое бельё и по две разных подушки под вкус каждого"
+        },
+        {
+          "en": "Setting a calm wind-down routine with chamomile tea and dimmed lamps at 9:30",
+          "ru": "Спокойный вечерний ритуал с мятным чаем и приглушённым светом"
+        },
+        {
+          "en": "Keeping a spare comfy guest bed ready whenever someone has a cold or loud snores",
+          "ru": "Свободный гостевой диван на случай простуды или слишком раннего вылета"
+        },
+        {
+          "en": "Agreeing the early riser gets dressed in the hallway closet in total stealth",
+          "ru": "Тихие сборы того, кто встаёт раньше, за закрытой дверью в коридоре"
+        },
+        {
+          "en": "Wearing comfy sleep masks so whoever wakes up first can check things silently",
+          "ru": "Мягкие маски для сна, спасающие от утреннего солнца и случайного света"
+        },
+        {
+          "en": "Giving one another a quick five-minute back scratch before drifting off",
+          "ru": "Пять минут лёгкого поглаживания спины перед тем, как выключите свет"
+        },
+        {
+          "en": "Placing matching insulated water tumblers on both nightstands every evening",
+          "ru": "Закрытые бутылочки или термостаканы с водой у каждого на тумбочке"
+        },
+        {
+          "en": "Respecting opposite sleep schedules without ever guilt-tripping each other's hours",
+          "ru": "Полное уважение к режиму жаворонка и совы без взаимных упрёков"
+        },
+        {
+          "en": "Listening to a sleepy history podcast on a thirty-minute timer together",
+          "ru": "Негромкий спокойный подкаст с таймером отключения на тридцать минут"
+        },
+        {
+          "en": "Keeping the bedroom strictly clutter-free with zero laundry piles or work laptops",
+          "ru": "Спальня только для отдыха без рабочих ноутбуков и стопок неглаженого белья"
+        },
+        {
+          "en": "Warming cold sheets with a cozy electric blanket turned off right before sleep",
+          "ru": "Подогретая электропростынёй кровать зимой, которую выключают перед сном"
+        },
+        {
+          "en": "Always trading a sleepy 'Love you, goodnight' even after the tiniest bicker",
+          "ru": "Обязательное сонное «спокойной ночи, люблю» даже после мелкого спора днём"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-holiday-traditions",
+      "prompt": {
+        "en": "Which holiday tradition would you love to start as just yours?",
+        "ru": "Какая праздничная традиция только для вас двоих звучит теплее всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Opening one silly pair of novelty socks together on New Year's Eve",
+          "ru": "Вручение друг другу по паре смешных новогодних носков тридцать первого декабря"
+        },
+        {
+          "en": "Baking one overly ambitious ginger house while laughing at how crooked it turns out",
+          "ru": "Совместная выпечка кривого, но ужасно весёлого пряничного домика зимой"
+        },
+        {
+          "en": "Writing three wins from the passing year on paper slips for a memory jar",
+          "ru": "Записки с тремя лучшими воспоминаниями года в красивую стеклянную банку"
+        },
+        {
+          "en": "Driving around snowy streets in pajamas rating the wildest balcony lights",
+          "ru": "Вечерний объезд украшенных улиц города в поисках самых ярких гирлянд"
+        },
+        {
+          "en": "Buying one quirky tree ornament from every new place you visit together",
+          "ru": "Покупка одной необычной ёлочной игрушки в каждом новом городе из поездок"
+        },
+        {
+          "en": "Spending the whole first day of January strictly in bed with leftover treats",
+          "ru": "День первого января в полной лени с салатами, пледом и добрыми фильмами"
+        },
+        {
+          "en": "Cooking a completely nontraditional feast like homemade ramen for winter holidays",
+          "ru": "Необычное праздничное меню вроде домашних роллов или рамена вместо классики"
+        },
+        {
+          "en": "Exchanging second-hand books with personal notes scribbled inside the cover",
+          "ru": "Обмен любимыми книгами с тёплым личным посвящением на первой странице"
+        },
+        {
+          "en": "Hosting an ugly-sweater soup night where every friend brings one loaf of bread",
+          "ru": "Вечеринка в нелепых свитерах с горячим супом и домашним хлебом для близких"
+        },
+        {
+          "en": "Taking a brisk winter forest walk with thermos mulled apple cider",
+          "ru": "Прогулка по заснеженному лесу с горячим пряным глинтвейном в термосе"
+        },
+        {
+          "en": "Putting together a shared highlight video or photo zine every December",
+          "ru": "Сборка маленького фотожурнала с самыми смешными кадрами уходящего года"
+        },
+        {
+          "en": "Camping out on air mattresses beside the lit tree on one quiet night",
+          "ru": "Ночёвка на мягком матрасе в гостиной прямо под светящейся гирляндами ёлкой"
+        },
+        {
+          "en": "Making charitable donations together to a shelter you both picked",
+          "ru": "Совместная добрая помощь приюту для животных перед началом нового года"
+        },
+        {
+          "en": "Doing a two-person awards ceremony handing out goofy superlatives from the year",
+          "ru": "Домашняя церемония вручения шутливых номинаций за главные приключения года"
+        },
+        {
+          "en": "Buying fresh flowers and starting a spring balcony garden every March",
+          "ru": "Весенняя традиция в марте вместе засаживать балкон свежей зеленью и цветами"
+        },
+        {
+          "en": "Carving absurdly detailed pumpkins in October while snacking on roasted seeds",
+          "ru": "Осенний вечер с тыквенными фонариками и ароматным яблочным пирогом дома"
+        },
+        {
+          "en": "Packing a sunset picnic for the summer solstice even on a busy weeknight",
+          "ru": "Праздничный пикник на самый длинный день лета посреди обычной рабочей недели"
+        },
+        {
+          "en": "Hiding small chocolate surprises in each other's shoes or coats all December",
+          "ru": "Маленькие сладкие сюрпризы в карманах курток и ботинках весь декабрь"
+        },
+        {
+          "en": "Listening to one specific winter jazz vinyl every evening while wrapping gifts",
+          "ru": "Упаковка подарков под один и тот же любимый зимний альбом с тёплым чаем"
+        },
+        {
+          "en": "Booking a tiny quiet spa sauna day every year right after holiday chaos ends",
+          "ru": "День в тихой бане или спа сразу после окончания всей праздничной суеты"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-family-boundaries",
+      "prompt": {
+        "en": "Which boundary around family visits keeps everyone happiest long-term?",
+        "ru": "Какое правило для визитов к родственникам кажется самым комфортным?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Always booking a nearby hotel so both of you get quiet wind-down hours",
+          "ru": "Бронь ближайшего отеля в поездках к родным ради тихих вечеров вдвоём"
+        },
+        {
+          "en": "Backing each other up automatically in front of relatives, debriefing privately later",
+          "ru": "Единый фронт перед родственниками и обсуждение спорных моментов уже наедине"
+        },
+        {
+          "en": "Each partner takes charge of setting boundaries with their own parents",
+          "ru": "Чёткое правило: сложные границы со своими родителями выстраивает свой же партнёр"
+        },
+        {
+          "en": "Keeping stays to three crisp days max — short enough that everyone leaves smiling",
+          "ru": "Лимит на гостевые визиты в три дня, чтобы все расстались на тёплой ноте"
+        },
+        {
+          "en": "Renting a rental car independently so you never feel trapped waiting on rides",
+          "ru": "Свой транспорт на время визита, чтобы всегда иметь свободу уехать по делам"
+        },
+        {
+          "en": "Using a sneaky hand squeeze whenever a parent launches into an awkward topic",
+          "ru": "Секретное пожатие руки как сигнал «срочно спасаем друг друга из неловкой темы»"
+        },
+        {
+          "en": "Scheduling one solo coffee walk every morning of a family trip to decompress",
+          "ru": "Обязательная утренняя прогулка вдвоём за кофе во время длинных семейных встреч"
+        },
+        {
+          "en": "Alternating holiday locations fairly so neither family feels left out two years running",
+          "ru": "Честное чередование праздников, чтобы ни одна сторона не оставалась без внимания"
+        },
+        {
+          "en": "Always asking your partner first before inviting visiting relatives to stay overnight",
+          "ru": "Предварительное согласие обоих перед приглашением любых гостей с ночёвкой"
+        },
+        {
+          "en": "Never sharing private couple fights with parents so old tension doesn't linger",
+          "ru": "Табу на жалобы родителям о ваших спорах, чтобы не портить отношение к партнёру"
+        },
+        {
+          "en": "Meeting relatives at neutral restaurants instead of cleaning the whole house for days",
+          "ru": "Семейные обеды в уютном ресторане вместо трёх дней генеральной уборки и готовки"
+        },
+        {
+          "en": "Giving a clear twenty-four-hour notice rule before any family member drops by",
+          "ru": "Предупреждение минимум за сутки перед любым внезапным визитом родни"
+        },
+        {
+          "en": "Leaving big shared financial and career choices strictly between the two of you",
+          "ru": "Защита общих планов по деньгам и переездам от непрошеных семейных советов"
+        },
+        {
+          "en": "Inviting parents for short afternoon tea rather than marathon eight-hour hangouts",
+          "ru": "Тёплые двухчасовые чаепития вместо бесконечных посиделок с утра до ночи"
+        },
+        {
+          "en": "Sharing a funny private bingo card for classic predictable relative comments",
+          "ru": "Невидимая смешная игра между вами на классические фразы старших родственников"
+        },
+        {
+          "en": "Taking one quiet solo weekend home right after any big family holiday week",
+          "ru": "Обязательные тихие выходные вдвоём сразу после возвращения от большой родни"
+        },
+        {
+          "en": "Keeping family group chats politely muted on workdays without guilt",
+          "ru": "Отключённые уведомления в семейных чатах в будни без чувства вины"
+        },
+        {
+          "en": "Letting each person skip one optional family brunch cleanly when completely burned out",
+          "ru": "Право одного из пары спокойно пропустить необязательный ужин ради отдыха"
+        },
+        {
+          "en": "Bringing a fun board game or puzzle to redirect tense dinner-table politics",
+          "ru": "Настольная игра в рюкзаке, мягко уводящая застолье от споров про политику"
+        },
+        {
+          "en": "Checking in gently at night during visits: 'How is your energy holding up?'",
+          "ru": "Вечерний вопрос друг другу в гостях: «как твои силы, не пора ли нам домой?»"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-friend-balance",
+      "prompt": {
+        "en": "Which social rhythm with friends fits your relationship best?",
+        "ru": "Какой формат встреч с друзьями подходит вашей паре лучше всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Hosting relaxed potluck game nights at your place once a month",
+          "ru": "Душевные домашние вечера настольных игр с друзьями раз в месяц"
+        },
+        {
+          "en": "Encouraging regular solo nights out with your own friend groups guilt-free",
+          "ru": "Регулярные встречи со своими друзьями по отдельности безо всякой ревности"
+        },
+        {
+          "en": "Double-dating with one favorite low-drama couple for tacos and trivia",
+          "ru": "Двойные встречи с одной классной парой на викторинах или за ужином"
+        },
+        {
+          "en": "Keeping Sundays strictly protected as couple-only recharge territory",
+          "ru": "Воскресенья строго для вас двоих без гостей и больших компаний"
+        },
+        {
+          "en": "Planning one annual cabin weekend getaway with your closest five friends",
+          "ru": "Ежегодный выезд за город на выходные с небольшой компанией лучших друзей"
+        },
+        {
+          "en": "Always giving a clean exit signal at parties when one person's battery drops",
+          "ru": "Договорённый жест на вечеринке, означающий «через двадцать минут едем домой»"
+        },
+        {
+          "en": "Meeting friends out at parks or cafés so your apartment stays peaceful",
+          "ru": "Встречи с компаниями в парках или кафе, чтобы дом оставался тихой гаванью"
+        },
+        {
+          "en": "Blending friend groups naturally over summer picnics and birthday barbecues",
+          "ru": "Знакомство ваших компаний на летних пикниках в непринуждённой обстановке"
+        },
+        {
+          "en": "Doing quick weekday happy hours with friends so weekends stay free for dates",
+          "ru": "Короткие встречи с друзьями в будни вечером ради свободных выходных"
+        },
+        {
+          "en": "Saying no politely to crowded clubs in favor of five-person living-room dinners",
+          "ru": "Камерные ужины вчетвером-впятером дома вместо шумных ночных баров"
+        },
+        {
+          "en": "Tag-teaming big parties cleanly so neither feels glued to the other all night",
+          "ru": "Свободное общение со всеми на празднике с тёплой перекличкой взглядами"
+        },
+        {
+          "en": "Having one mutual best friend couple you can sit with in silence comfortably",
+          "ru": "Дружба с парой, рядом с которой легко даже просто помолчать за чаем"
+        },
+        {
+          "en": "Taking solo hobby trips with friends once a year without relationship FOMO",
+          "ru": "Отдельная поездка с друзьями раз в год по интересам с полной поддержкой дома"
+        },
+        {
+          "en": "Organizing Sunday morning group runs or hikes followed by big bakery spreads",
+          "ru": "Утренние прогулки или пробежки с друзьями, переходящие в общий завтрак"
+        },
+        {
+          "en": "Keeping an 'always ask before inviting extra friends on date nights' pact",
+          "ru": "Законное правило не звать знакомых на запланированный вечер вдвоём без спроса"
+        },
+        {
+          "en": "Sharing hilarious party debriefs in the car all the way home together",
+          "ru": "Весёлое обсуждение всех забавных историй вечера в машине по пути домой"
+        },
+        {
+          "en": "Being the dependable friends who bring great playlists and homemade dips",
+          "ru": "Роль той пары, которая приносит лучшую музыку и вкусные закуски на встречу"
+        },
+        {
+          "en": "Taking a calm social break for a whole weekend whenever schedules get overwhelming",
+          "ru": "Полные выходные без встреч и гостей, когда накопилась усталость от людей"
+        },
+        {
+          "en": "Inviting single friends over casually without ever treating them like third wheels",
+          "ru": "Уютные ужины со свободными друзьями без неловкой атмосферы «парочки и гость»"
+        },
+        {
+          "en": "Checking in on Sunday night before locking next week's social calendar",
+          "ru": "Сверка планов на гостей и встречи в воскресенье до начала рабочей недели"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-shared-hobbies",
+      "prompt": {
+        "en": "Which shared hobby could you happily grow into together for years?",
+        "ru": "Какое общее увлечение вы бы с удовольствием развивали вдвоём годами?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Growing tomatoes, basil, and chilies on a sunny balcony garden",
+          "ru": "Выращивание душистых трав, базилика и черри на солнечном балконе"
+        },
+        {
+          "en": "Mastering homemade sourdough bread and artisanal pizza dough together",
+          "ru": "Выпечка домашнего хлеба на закваске и идеального теста для пиццы"
+        },
+        {
+          "en": "Learning conversational Spanish or Italian before future European trips",
+          "ru": "Совместное изучение нового языка ради будущих поездок и фильмов в оригинале"
+        },
+        {
+          "en": "Hiking every scenic trail within a two-hour drive and logging summits",
+          "ru": "Покорение всех красивых пешеходных маршрутов и смотровых точек в округе"
+        },
+        {
+          "en": "Building a cozy home vinyl collection hunted down in dusty record shops",
+          "ru": "Поиск редких виниловых пластинок в маленьких музыкальных лавках"
+        },
+        {
+          "en": "Restoring thrifted mid-century wooden chairs and side tables on weekends",
+          "ru": "Реставрация старой деревянной мебели с барахолок для своей квартиры"
+        },
+        {
+          "en": "Practicing morning yoga or tennis matches at neighborhood courts",
+          "ru": "Регулярные партии в большой или настольный теннис на свежем воздухе"
+        },
+        {
+          "en": "Doing a shared two-person book club reading one novel a month",
+          "ru": "Личный книжный клуб на двоих с обсуждением одной книги в месяц за вином"
+        },
+        {
+          "en": "Learning film photography and developing prints from your everyday life",
+          "ru": "Съёмка на плёночный фотоаппарат и проявка тёплых кадров из жизни"
+        },
+        {
+          "en": "Playing strategic two-player board games while keeping a yearly scorecard",
+          "ru": "Вечный чемпионат по умным дуэльным настольным играм с таблицей счёта"
+        },
+        {
+          "en": "Cooking your way alphabetically through regional world cuisines at home",
+          "ru": "Кулинарное кругосветное путешествие по блюдам разных стран у себя на кухне"
+        },
+        {
+          "en": "Joining a casual neighborhood pub trivia team as an unstoppable duo",
+          "ru": "Регулярные выходы на городские квизы в составе одной крепкой команды"
+        },
+        {
+          "en": "Training together slowly for scenic local five-kilometer fun runs",
+          "ru": "Спокойные совместные пробежки в парке и участие в красивых городских забегах"
+        },
+        {
+          "en": "Trying woodworking or pottery classes to make plates for your own table",
+          "ru": "Лепка керамических тарелок и чашек своими руками для семейных ужинов"
+        },
+        {
+          "en": "Birdwatching on quiet forest walks with binoculars and field guides",
+          "ru": "Прогулки по паркам с биноклем и определением редких птиц и растений"
+        },
+        {
+          "en": "Brewing specialty coffee with different beans, grinders, and pour methods",
+          "ru": "Домашняя кофейная лаборатория с подбором сортов зерна и способов заварки"
+        },
+        {
+          "en": "Learning swing or ballroom dancing slowly at Wednesday evening classes",
+          "ru": "Посещение вечерней школы парных танцев без погони за медалями"
+        },
+        {
+          "en": "Swimming laps or paddleboarding at sunrise on calm summer mornings",
+          "ru": "Утренние выезды на сапбордах по гладкой воде на рассвете летом"
+        },
+        {
+          "en": "Collecting quirky local postcards and framing the coolest ones by year",
+          "ru": "Сбор необычных авторских открыток и оформление дома из путешествий"
+        },
+        {
+          "en": "Volunteering monthly at a community garden or local food pantry side by side",
+          "ru": "Доброе волонтёрство раз в месяц в городском саду или на благотворительной кухне"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-green-flags",
+      "prompt": {
+        "en": "Which quiet green flag in a partner wins your heart every time?",
+        "ru": "Какой тихий хороший знак в поведении партнёра подкупает каждый раз?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Remembering your weird food dislike without ever making you repeat it",
+          "ru": "Память на твои пищевые предпочтения и нелюбимые продукты без напоминаний"
+        },
+        {
+          "en": "Treating café servers, drivers, and cleaners with genuine unhurried warmth",
+          "ru": "Искренняя вежливость и тепло к официантам, курьерам и любому персоналу"
+        },
+        {
+          "en": "Admitting 'I was wrong about that' fast without twisting blame",
+          "ru": "Способность честно признать ошибку без попыток перевести стрелки"
+        },
+        {
+          "en": "Listening to you ramble excitedly about niche hobbies with real curiosity",
+          "ru": "Живой искренний интерес к твоим рассказам даже про самые узкие увлечения"
+        },
+        {
+          "en": "Checking whether you made it home safely even after small stressful days",
+          "ru": "Заботливая привычка всегда удостовериться, что дорога домой прошла спокойно"
+        },
+        {
+          "en": "Staying steady and calm during travel delays instead of taking stress out on you",
+          "ru": "Спокойствие и юмор при отмене рейса без срывов на окружающих"
+        },
+        {
+          "en": "Protecting your quiet solo downtime cheerfully without getting clingy",
+          "ru": "Уважение к твоему личному пространству и тишине без обид и подозрений"
+        },
+        {
+          "en": "Speaking kindly about exes and old friends even when things didn't work out",
+          "ru": "Уважительный тон в рассказах о прошлых отношениях без желчи и ярлыков"
+        },
+        {
+          "en": "Celebrating your wins louder than their own without a drop of competition",
+          "ru": "Искренняя радость твоим победам без малейшей зависти и соперничества"
+        },
+        {
+          "en": "Doing small thankless chores without announcing them for applause",
+          "ru": "Тихая бытовая помощь без ожидания медали за вынесенный мусор"
+        },
+        {
+          "en": "Asking 'Are you up for company right now?' before dropping by unannounced",
+          "ru": "Бережное уточнение «есть ли у тебя сейчас силы на общение?»"
+        },
+        {
+          "en": "Remembering your close friends' birthdays and small family updates",
+          "ru": "Внимательность к именам твоих близких друзей и их важным новостям"
+        },
+        {
+          "en": "Holding space for your tears without rushing to 'fix' every feeling immediately",
+          "ru": "Умение просто обнять в тяжёлую минуту без поспешных нравоучений"
+        },
+        {
+          "en": "Staying playful and gentle with animals, kids, and elderly neighbors",
+          "ru": "Естественная доброта к животным, детям и пожилым соседям во дворе"
+        },
+        {
+          "en": "Following through consistently on little promises made in passing",
+          "ru": "Верность даже мелким обещаниям, данным между делом пару дней назад"
+        },
+        {
+          "en": "Never making mean 'jokes' at your expense in front of friends for cheap laughs",
+          "ru": "Полный отказ от колких подколов в твой адрес ради смеха в компании"
+        },
+        {
+          "en": "Being genuinely curious about your childhood memories and family quirks",
+          "ru": "Тёплый интерес к твоим детским историям и семейным воспоминаниям"
+        },
+        {
+          "en": "Saying thank you every single time you cook, drive, or run a small errand",
+          "ru": "Привычка благодарить за вкусный ужин или помощь даже на пятый год вместе"
+        },
+        {
+          "en": "Lowering their voice naturally when you both disagree instead of escalating",
+          "ru": "Умение разговаривать спокойно в споре, не повышая голос и не хлопая дверями"
+        },
+        {
+          "en": "Making ordinary Tuesday errands feel like a tiny lighthearted adventure",
+          "ru": "Умение превратить скучный поход в поликлинику или магазин в лёгкую прогулку"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-minor-annoyances",
+      "prompt": {
+        "en": "Which tiny everyday annoyance from a partner bothers you least?",
+        "ru": "Какая мелкая раздражающая привычка партнёра задевает тебя меньше всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Leaving three nearly-empty shampoo bottles lined up in the shower corner",
+          "ru": "Три почти пустых флакона шампуня, выстроенных в ряд на полочке в душе"
+        },
+        {
+          "en": "Forgetting to push dining chairs all the way back under the table",
+          "ru": "Незадвинутые до конца стулья вокруг обеденного стола после завтрака"
+        },
+        {
+          "en": "Always estimating travel time as 'ten minutes' when it is clearly thirty",
+          "ru": "Вечный оптимизм со временем дороги: «буду через десять минут» вместо получаса"
+        },
+        {
+          "en": "Leaving tiny bits of wrapper corners scattered beside the kitchen trash can",
+          "ru": "Оторванные уголки от пакетиков молока на краю кухонной столешницы"
+        },
+        {
+          "en": "Changing TV volume strictly to even numbers like sixteen or twenty-four",
+          "ru": "Принципиальная настройка громкости телевизора строго на чётные цифры"
+        },
+        {
+          "en": "Asking 'What did they say?' during movie scenes where nobody even talked yet",
+          "ru": "Вопрос «а что сейчас произошло?» через пять секунд после отвлечения в телефон"
+        },
+        {
+          "en": "Stacking clean dishes neatly on the drying rack for three straight days",
+          "ru": "Чистая посуда, живущая на сушилке по три дня подряд вместо шкафа"
+        },
+        {
+          "en": "Buying a fancy new kitchen gadget used twice before hiding in a cabinet",
+          "ru": "Очередная вафельница или соковыжималка, использованная ровно два раза"
+        },
+        {
+          "en": "Leaving pocket change, receipts, and pebbles inside laundry pants pockets",
+          "ru": "Забытые в карманах джинсов монетки, чеки и наушники перед стиркой"
+        },
+        {
+          "en": "Always taking the exact last spoonful of ice cream and leaving the empty tub",
+          "ru": "Одинокая пустая коробка из-под мороженого в глубине морозильной камеры"
+        },
+        {
+          "en": "Reading texts aloud silently under their breath before hitting send",
+          "ru": "Тихое бормотание текста сообщения под нос перед нажатием кнопки отправки"
+        },
+        {
+          "en": "Falling deeply asleep mid-sentence after insisting 'I'm wide awake, keep talking'",
+          "ru": "Моментальный сон посреди фразы после уверенного «я не сплю, рассказывай»"
+        },
+        {
+          "en": "Leaving two inches of lukewarm coffee in the French press every morning",
+          "ru": "Два сантиметра остывшего кофе на дне френч-пресса каждое буднее утро"
+        },
+        {
+          "en": "Turning every simple yes-or-no story into a scenic twelve-minute prequel",
+          "ru": "Предыстория издалека на двенадцать минут в ответ на простой вопрос «да или нет»"
+        },
+        {
+          "en": "Always unpacking vacation suitcases roughly four weeks after getting home",
+          "ru": "Полуразобранный чемодан из отпуска, стоящий в углу спальни третью неделю"
+        },
+        {
+          "en": "Hoarding five slightly different phone charging cables tangled in one drawer",
+          "ru": "Клубок из пяти одинаковых белых проводов и зарядок в ящике тумбочки"
+        },
+        {
+          "en": "Checking if the front door is locked twice even right after walking back in",
+          "ru": "Повторная проверка замка входной двери перед сном на всякий случай"
+        },
+        {
+          "en": "Putting spicy hot sauce on meals you spent an hour carefully seasoning",
+          "ru": "Привычка поливать острым соусом или майонезом любое только что сваренное блюдо"
+        },
+        {
+          "en": "Leaving wet footprints from the bathroom rug straight to the bedroom closet",
+          "ru": "Следы мокрых босых ног на полу по маршруту от душа до шкафа с одеждой"
+        },
+        {
+          "en": "Never remembering where they parked at the mall even with giant colored letters",
+          "ru": "Вечные поиски машины на парковке торгового центра без фото номера сектора"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-anniversary-vibes",
+      "prompt": {
+        "en": "Which anniversary celebration feels most true to how you two love?",
+        "ru": "Какой способ отметить годовщину ощущается для вас самым душевным?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Recreating your awkward first date spot for drinks and laughing at memories",
+          "ru": "Повтор маршрута вашего первого неловкого свидания со смешными воспоминаниями"
+        },
+        {
+          "en": "Escaping to a cozy cabin with no cell reception, wine, and fireplace warmth",
+          "ru": "Уединённый лесной домик с камином, без связи и лишней суеты вокруг"
+        },
+        {
+          "en": "Dressing up sharper than usual for a dimly lit neighborhood jazz bistro",
+          "ru": "Красивые наряды и уютный ужин в камерном ресторане при свечах и живой музыке"
+        },
+        {
+          "en": "Writing sincere one-page letters to read aloud over morning pastries in bed",
+          "ru": "Искренние письма от руки, прочитанные друг другу утром за свежей выпечкой"
+        },
+        {
+          "en": "Booking a spontaneous overnight train to a charming town you've never seen",
+          "ru": "Спонтанная поездка на выходные в незнакомый уютный город на поезде"
+        },
+        {
+          "en": "Cooking a showstopper meal together at home while dancing in bare feet",
+          "ru": "Совместная готовка праздничного ужина дома босиком под любимую музыку"
+        },
+        {
+          "en": "Looking through every photo folder from the past year while eating favorite cake",
+          "ru": "Просмотр всех фотографий и видео за прошлый год дома за любимым тортом"
+        },
+        {
+          "en": "Taking a full-day spa, sauna, and couples massage retreat together",
+          "ru": "Целый день расслабления в спа с парным массажем и тёплым бассейном"
+        },
+        {
+          "en": "Buying a nice houseplant or piece of local art to mark each shared year",
+          "ru": "Покупка красивой картины или растения в дом как памятного символа года"
+        },
+        {
+          "en": "Doing a sunset boat or ferry ride with thermoses of hot spiced tea",
+          "ru": "Вечерняя прогулка на теплоходе или лодке на закате с горячим чаем"
+        },
+        {
+          "en": "Checking into a boutique hotel right in your own city just for crisp robes",
+          "ru": "Ночь в красивом отеле в центре родного города с поздним завтраком в номер"
+        },
+        {
+          "en": "Spending the whole day completely offline exploring a quiet botanical garden",
+          "ru": "Неспешная прогулка в ботаническом саду без звонков и рабочих мыслей"
+        },
+        {
+          "en": "Taking a fun private cooking or cocktail-mixing class just for two",
+          "ru": "Закрытый мастер-класс для двоих по приготовлению десертов или коктейлей"
+        },
+        {
+          "en": "Watching sunrise from a coastal bluff wrapped in one big wool blanket",
+          "ru": "Встреча рассвета на холме или берегу под одним большим тёплым пледом"
+        },
+        {
+          "en": "Recording a funny ten-minute video interview answering 'What changed this year?'",
+          "ru": "Запись короткого домашнего видеоинтервью с вопросами об итогах года"
+        },
+        {
+          "en": "Grabbing tacos from the humble street truck you loved when broke together",
+          "ru": "Вкуснейшая уличная еда из того самого киоска, с которого всё начиналось"
+        },
+        {
+          "en": "Catching a live comedy show or theater play followed by late-night gelato",
+          "ru": "Поход в театр или на концерт с ночной прогулкой и мороженым после"
+        },
+        {
+          "en": "Putting half the celebration budget into an upgrade you enjoy every morning",
+          "ru": "Покупка классной вещи в дом, которая будет радовать вас каждое утро"
+        },
+        {
+          "en": "Renting bikes along a quiet lakeside path and picnicking on warm baguettes",
+          "ru": "Велопрогулка вокруг озера с корзиной свежих ягод, сыра и тёплого багета"
+        },
+        {
+          "en": "Throwing an easy living-room picnic on a Tuesday with champagne and fries",
+          "ru": "Домашний пикник на полу посреди недели с игристым и хрустящей картошкой"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-unexpected-gifts",
+      "prompt": {
+        "en": "Which thoughtful out-of-the-blue gift would make your whole week?",
+        "ru": "Какой неожиданный подарок без повода сделает всю твою неделю?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A framed print of a candid photo of you smiling when you didn't notice",
+          "ru": "Распечатанный в рамке живой снимок, где ты смеёшься, не замечая камеры"
+        },
+        {
+          "en": "Your absolute favorite obscure pastry hunted down from across town",
+          "ru": "То самое редкое пирожное с другого конца города, купленное просто так"
+        },
+        {
+          "en": "A curated Spotify playlist full of songs matching an inside joke",
+          "ru": "Личный плейлист с песнями под твоё настроение и тёплыми названиями треков"
+        },
+        {
+          "en": "Ultra-soft wool house socks and a new mug with a stupidly cute pun",
+          "ru": "Мягкие тёплые носки для дома и кружка со смешной надписью про вас"
+        },
+        {
+          "en": "Two surprise tickets to a random indie concert or museum late night",
+          "ru": "Два билета на вечернюю выставку или уютный концерт уже на эту пятницу"
+        },
+        {
+          "en": "A handwritten coupon book offering zero-complaint chore swaps anytime",
+          "ru": "Смешная книжечка домашних купонов на массаж спины и обмен обязанностями"
+        },
+        {
+          "en": "Fresh wildflowers wrapped in brown kraft paper after a normal grocery run",
+          "ru": "Скромный букет полевых цветов в крафтовой бумаге после обычного похода в магазин"
+        },
+        {
+          "en": "A paperback novel they already read with favorite funny lines underlined gently",
+          "ru": "Хорошая бумажная книга с аккуратными закладками на самых смешных страницах"
+        },
+        {
+          "en": "Replacement cozy headphones or charger right after yours started acting glitchy",
+          "ru": "Новый удобный чехол или зарядка взамен твоей, которая вчера забарахлила"
+        },
+        {
+          "en": "An insulated travel mug in your favorite color filled with hot chai",
+          "ru": "Удобный термостакан любимого цвета с горячим ароматным чаем внутри"
+        },
+        {
+          "en": "A tiny potted herb or succulent with a ridiculous name tag on it",
+          "ru": "Маленький суккулент в горшке со смешным придуманным именем на бирке"
+        },
+        {
+          "en": "A jar of homemade spice mix or pickled onions made specifically for your lunches",
+          "ru": "Баночка домашней гранолы или любимого соуса специально для твоих завтраков"
+        },
+        {
+          "en": "Two glossy vintage travel posters from the city where you want to go next",
+          "ru": "Красивый постер города, в который вы давно мечтаете поехать вдвоём"
+        },
+        {
+          "en": "A weirdly comfortable oversized fleece hoodie meant strictly for couch lounging",
+          "ru": "Невероятно уютное огромное худи для ленивых выходных на диване"
+        },
+        {
+          "en": "A small keychain or enamel pin referencing your favorite nostalgic cartoon",
+          "ru": "Милый брелок или значок с героем твоего самого любимого мультика детства"
+        },
+        {
+          "en": "Special imported tea leaves or single-origin coffee beans from a local roaster",
+          "ru": "Пачка редкого ароматного зернового кофе или чая из маленькой лавки"
+        },
+        {
+          "en": "A pre-booked forty-minute massage voucher after your most exhausting work sprint",
+          "ru": "Сертификат на расслабляющий массаж после самой тяжёлой рабочей недели"
+        },
+        {
+          "en": "A tiny pocket notebook and nice pen because yours are always falling apart",
+          "ru": "Удобный карманный блокнот и приятная ручка для твоих бесконечных заметок"
+        },
+        {
+          "en": "A funny custom fridge magnet printed with your pet's most judgmental face",
+          "ru": "Магнит на холодильник со смешной недовольной мордой вашего питомца"
+        },
+        {
+          "en": "Warm bakery sourdough and salted butter waiting on the counter Friday afternoon",
+          "ru": "Хрустящий горячий хлеб и вкусный сыр, ждущие тебя на кухне в пятницу"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-rainy-days",
+      "prompt": {
+        "en": "Which rainy-day plan at home brings out the best in you two?",
+        "ru": "Какое домашнее занятие в дождливый день радует вас двоих больше всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Building a couch blanket nest and rewatching cozy childhood favorites",
+          "ru": "Уютное гнездо из одеял на диване и пересмотр любимых фильмов детства"
+        },
+        {
+          "en": "Baking cinnamon rolls from scratch while rain taps the kitchen window",
+          "ru": "Выпечка тёплых булочек с корицей под тихий стук дождя по стеклу"
+        },
+        {
+          "en": "Spreading a giant puzzle across the dining table with mugs of spiced tea",
+          "ru": "Большой пазл на кухонном столе и термос ароматного чая с мятой"
+        },
+        {
+          "en": "Sorting through chaotic drawers together and blasting dramatic breakup songs",
+          "ru": "Разбор старых коробок с фотографиями и ностальгия под старые песни"
+        },
+        {
+          "en": "Having an afternoon nap tangled under heavy quilts listening to distant thunder",
+          "ru": "Сладкий дневной сон под тяжёлым пледом под далёкий шум грома за окном"
+        },
+        {
+          "en": "Simmering a massive pot of hearty homemade soup all afternoon together",
+          "ru": "Долгая неспешная готовка ароматного супа или рагу на весь дождливый день"
+        },
+        {
+          "en": "Turning the living room into a two-person trivia and card-game tournament",
+          "ru": "Домашний турнир в карточные игры или викторину на смешные желания"
+        },
+        {
+          "en": "Listening to separate audiobooks silently while sharing one big footstool",
+          "ru": "Тихое чтение или аудиокниги в одном кресле под общим тёплым пледом"
+        },
+        {
+          "en": "Doing goofy face masks, foot soaks, and calm shoulder massages in robes",
+          "ru": "Уютный спа-день в халатах с масками для лица и массажем плеч"
+        },
+        {
+          "en": "Dream-planning your next three vacations on laptops with street-view walks",
+          "ru": "Виртуальная прогулка по улочкам будущих городов мечты на карте"
+        },
+        {
+          "en": "Having a living-room picnic with cheese, grapes, and crusty bread on pillows",
+          "ru": "Домашний пикник на подушках в гостиной с сыром, фруктами и хрустящим хлебом"
+        },
+        {
+          "en": "Learning an absurdly catchy TikTok or retro swing dance step in the hallway",
+          "ru": "Разучивание нелепых танцевальных движений в коридоре ради чистого смеха"
+        },
+        {
+          "en": "Tasting three different hot chocolates — classic, chili, and salted caramel",
+          "ru": "Домашняя дегустация трёх видов горячего какао с маршмеллоу и специями"
+        },
+        {
+          "en": "Playing a story-driven co-op video game side by side until dark",
+          "ru": "Совместное прохождение красивой сюжетной игры на диване до темноты"
+        },
+        {
+          "en": "Rearranging furniture in one room to see if a new layout feels fresher",
+          "ru": "Лёгкая перестановка мебели и декора в гостиной ради свежего настроения"
+        },
+        {
+          "en": "Trading absurd childhood embarrassments while eating warm buttered popcorn",
+          "ru": "Рассказы про самые неловкие школьные истории под миску горячего попкорна"
+        },
+        {
+          "en": "Doing a slow creative afternoon painting tiny canvases or clay fridge magnets",
+          "ru": "Творческий день с акварелью или лепкой смешных магнитиков из глины"
+        },
+        {
+          "en": "Making a huge batch of spicy ramen with soft-boiled eggs and crispy chili",
+          "ru": "Приготовление огромных мисок пряного супа с лапшой и яйцом"
+        },
+        {
+          "en": "Reading each other weird funny articles and debating every tiny detail",
+          "ru": "Обмен забавными статьями и длинные шутливые споры ни о чём на диване"
+        },
+        {
+          "en": "Sitting by the open balcony door wrapped in blankets watching rain splash",
+          "ru": "Тихие разговоры в пледах у приоткрытого балкона под запах свежего озона"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-five-year-dreams",
+      "prompt": {
+        "en": "Which five-year dream as a couple excites you most to picture?",
+        "ru": "Какая совместная мечта на ближайшие пять лет вдохновляет тебя сильнее всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Owning a sunlit home with a proper big kitchen and a small herb garden",
+          "ru": "Собственная светлая квартира или дом с просторной кухней и зеленью"
+        },
+        {
+          "en": "Taking a slow six-week sabbatical trip across Japan or northern Italy together",
+          "ru": "Большой полуторамесячный отпуск мечты без рабочей почты в новой стране"
+        },
+        {
+          "en": "Adopting two goofy rescue pets who run the whole living room",
+          "ru": "Два весёлых спасённых питомца, ставших полноправными хозяевами дивана"
+        },
+        {
+          "en": "Switching to flexible remote schedules that allow month-long workations",
+          "ru": "Гибкий график удалённой работы с возможностью уезжать к морю на месяцы"
+        },
+        {
+          "en": "Building enough savings that neither person stresses about sudden car repairs",
+          "ru": "Крепкая финансовая подушка, дающая полное спокойствие перед любыми сюрпризами"
+        },
+        {
+          "en": "Running a tiny cozy side passion project — like ceramics or weekend baking",
+          "ru": "Общее тёплое дело выходного дня вроде домашней керамики или выпечки"
+        },
+        {
+          "en": "Moving to a walkable leafy neighborhood with cafés and parks right downstairs",
+          "ru": "Переезд в зелёный пеший район с любимой кофейней и парком у самого дома"
+        },
+        {
+          "en": "Hosting legendary monthly dinner parties around a giant wooden table",
+          "ru": "Свой большой стол для душевных ежемесячных ужинов с самыми близкими"
+        },
+        {
+          "en": "Paying off every lingering debt cleanly and throwing a debt-free dance party",
+          "ru": "Полная свобода от всех кредитов и весёлая домашняя вечеринка по этому поводу"
+        },
+        {
+          "en": "Having a dedicated bright creative studio or reading nook in your place",
+          "ru": "Собственный тихий уголок дома под книги, музыку или любимое творчество"
+        },
+        {
+          "en": "Speaking a second language well enough to order tapas and chat with locals",
+          "ru": "Уверенное знание нового языка на уровне лёгкого общения в путешествиях"
+        },
+        {
+          "en": "Buying a tiny weekend campervan for spontaneous Friday lake escapes",
+          "ru": "Небольшой компактный кемпер для спонтанных пятничных выездов на озёра"
+        },
+        {
+          "en": "Living close enough to close friends that spontaneous weeknight dinners happen",
+          "ru": "Жизнь в одном районе с лучшими друзьями для лёгких спонтанных встреч в будни"
+        },
+        {
+          "en": "Feeling noticeably healthier, stronger, and better rested together than today",
+          "ru": "Здоровый спокойный ритм жизни со сном, спортом и хорошим самочувствием"
+        },
+        {
+          "en": "Knowing each other's quirks so deeply that tough weeks feel effortless to weather",
+          "ru": "Такое глубокое знание друг друга, при котором любые трудности проходят мягко"
+        },
+        {
+          "en": "Starting an annual tradition of renting a big summer house for both families",
+          "ru": "Ежегодный летний выезд на большую дачу у воды для самых любимых родных"
+        },
+        {
+          "en": "Seeing both careers feel fulfilling without swallowing your shared evenings",
+          "ru": "Любимая работа у обоих, которая при этом никогда не крадёт ваши вечера"
+        },
+        {
+          "en": "Having walls filled with framed candid photos from thirty small adventures",
+          "ru": "Стены дома в красивых рамках с живыми воспоминаниями из десятков поездок"
+        },
+        {
+          "en": "Owning a sunny balcony or porch big enough for summer evening dinners",
+          "ru": "Просторная терраса или балкон для летних ужинов на свежем воздухе"
+        },
+        {
+          "en": "Looking back at twenty silly inside jokes nobody else on earth understands",
+          "ru": "Десятки новых личных шуток и традиций, понятных только вам двоим"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-partner-skills",
+      "prompt": {
+        "en": "Which practical partner skill would save you both the most daily stress?",
+        "ru": "Какой бытовой супернавык партнёра сэкономил бы вам больше всего нервов?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Assembling flat-pack furniture cleanly without leftover screws or swearing",
+          "ru": "Спокойная сборка любой новой мебели без лишних винтиков и нервных срывов"
+        },
+        {
+          "en": "Spotting amazing cheap flights and hotel upgrades in ten minutes online",
+          "ru": "Талант находить крутые билеты и уютное жильё по смешной цене за десять минут"
+        },
+        {
+          "en": "Always fixing squeaky doors, loose handles, and leaky taps right away",
+          "ru": "Быстрая починка скрипящих петель, расшатанных ручек и подтекающих кранов"
+        },
+        {
+          "en": "Whipping up a delicious dinner from three random lonely fridge ingredients",
+          "ru": "Магия приготовления вкуснейшего ужина из трёх случайных остатков в холодильнике"
+        },
+        {
+          "en": "Parallel parking into impossible downtown street spots on the very first try",
+          "ru": "Ювелирная параллельная парковка в узком центре города с первой попытки"
+        },
+        {
+          "en": "Negotiating refunds, customer service fixes, and phone bills calmly and firmly",
+          "ru": "Спокойное решение вопросов со службами поддержки, возвратами и квитанциями"
+        },
+        {
+          "en": "Reading airport signs and city transit maps intuitively without getting lost",
+          "ru": "Безупречное чувство направления в незнакомых аэропортах и ветках метро"
+        },
+        {
+          "en": "Knowing instantly how to rescue stubborn red wine or coffee stains on shirts",
+          "ru": "Знание секретного способа спасти любимую белую рубашку от любого пятна"
+        },
+        {
+          "en": "Picking a movie you both genuinely love within ninety seconds of scrolling",
+          "ru": "Умение выбрать классный фильм для двоих ровно за полторы минуты поиска"
+        },
+        {
+          "en": "Packing two weeks of clothes neatly into one tiny overhead carry-on",
+          "ru": "Упаковка вещей на две недели в один компактный чемодан без единой складки"
+        },
+        {
+          "en": "Keeping every houseplant lush, green, and thriving all through dark winter",
+          "ru": "Талант поддерживать все домашние цветы живыми и зелёными даже зимой"
+        },
+        {
+          "en": "Remembering everyone's birthdays and mailing thoughtful cards three days early",
+          "ru": "Безошибочная память на важные даты и заранее купленные подарки близким"
+        },
+        {
+          "en": "Catching spiders and creepy bugs peacefully in a cup without screaming",
+          "ru": "Спокойное и гуманное переселение любых жучков за окно с помощью стакана"
+        },
+        {
+          "en": "Sorting out messy Wi-Fi routers, printer glitches, and tangled HDMI cables",
+          "ru": "Быстрая настройка капризного роутера, принтера и домашней электроники"
+        },
+        {
+          "en": "Ordering the standout hidden-gem dishes at every unfamiliar restaurant",
+          "ru": "Безупречная интуиция на самые вкусные позиции в меню любого ресторана"
+        },
+        {
+          "en": "Knowing gentle first-aid fixes for splinters, sudden cramps, and migraines",
+          "ru": "Спокойная быстрая помощь при порезах, головной боли и мелких травмах"
+        },
+        {
+          "en": "Remembering exact measurements and grocery staples without opening a list",
+          "ru": "Память на точные запасы круп, специй и размеров мебели прямо в магазине"
+        },
+        {
+          "en": "Sewing fallen buttons and hemming crooked pant legs cleanly in five minutes",
+          "ru": "Аккуратное пришивание пуговиц и быстрый мелкий ремонт одежды за пять минут"
+        },
+        {
+          "en": "Keeping car trunks stocked with jumper cables, snacks, tissues, and spare umbrellas",
+          "ru": "Идеальный порядок в багажнике с аптечкой, тросом и запасными зонтами"
+        },
+        {
+          "en": "Defusing tense customer-service lines or awkward group moments with warm charm",
+          "ru": "Мягкое обаяние, разряжающее любую неловкую паузу или длинную очередь"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-weekend-challenges",
+      "prompt": {
+        "en": "Which playful weekend challenge would you actually want to try together?",
+        "ru": "Какой весёлый парный челлендж на выходные вы бы реально попробовали?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Cooking a fancy three-course meal using solely pantry items already at home",
+          "ru": "Ужин из трёх блюд строго из тех продуктов, что уже лежат на полках дома"
+        },
+        {
+          "en": "Going forty-eight hours with zero phones except taking disposable camera shots",
+          "ru": "Сорок восемь часов без смартфонов с одним простым фотоаппаратом на двоих"
+        },
+        {
+          "en": "Handing each other twenty bucks to buy a surprise Saturday outfit at a thrift shop",
+          "ru": "Сборка вечернего наряда друг другу в секонд-хенде на смешной скромный бюджет"
+        },
+        {
+          "en": "Following a random coin-flip map walk across your city for three full hours",
+          "ru": "Трёхчасовая прогулка по городу, где каждый поворот выбирает подброшенная монетка"
+        },
+        {
+          "en": "Trying a spicy-noodle or weird sour-candy taste test on camera just for you two",
+          "ru": "Домашний тест самых острых соусов или кислых конфет на спор ради смеха"
+        },
+        {
+          "en": "Swapping each other's daily morning routines and hobbies for one Saturday",
+          "ru": "Обмен утренними привычками и увлечениями ровно на одну субботу"
+        },
+        {
+          "en": "Packing two weeks into one tiny backpack to test minimalist travel skill",
+          "ru": "Сбор вещей в один маленький рюкзак для поездки на уикенд без лишних сумок"
+        },
+        {
+          "en": "Painting portraits of each other in thirty minutes and unveiling them simultaneously",
+          "ru": "Написание портретов друг друга за полчаса с торжественным показом по счёту «три»"
+        },
+        {
+          "en": "Hunting down the weirdest hidden landmark or museum in your own hometown",
+          "ru": "Поиск самого странного маленького музея или двора в родном городе"
+        },
+        {
+          "en": "Doing a 'yes day' within a clear budget where you say yes to silly harmless whims",
+          "ru": "День лёгких «да» на любые безобидные затеи в пределах заранее заданной суммы"
+        },
+        {
+          "en": "Building the tallest cardboard or blanket fort possible before watching a movie inside",
+          "ru": "Строительство самого уютного шалаша из пледов для просмотра вечернего кино"
+        },
+        {
+          "en": "Taking turns teaching each other one niche thirty-minute skill from your past",
+          "ru": "Взаимный мини-урок по какому-нибудь странному навыку из своего прошлого"
+        },
+        {
+          "en": "Spending under twenty-five dollars all weekend while still having epic dates",
+          "ru": "Выходные ярких свиданий на минимальный бюджет с бесплатными находками города"
+        },
+        {
+          "en": "Baking identical cookies blindfolded while your partner gives purely verbal instructions",
+          "ru": "Выпечка печенья с повязкой на глазах строго по голосовым подсказкам партнёра"
+        },
+        {
+          "en": "Rating five neighborhood bakeries' croissants on a serious ten-point spreadsheet",
+          "ru": "Честный рейтинг круассанов или сырников из пяти разных кофеен района"
+        },
+        {
+          "en": "Seeing how many steps you can walk together exploring only green parks in one day",
+          "ru": "Пеший маршрут исключительно по паркам и скверам на двадцать тысяч шагов"
+        },
+        {
+          "en": "Picking each other's movie, snack, and drink blindly by reading weird descriptions",
+          "ru": "Выбор фильма и перекуса вслепую только по забавному описанию на обложке"
+        },
+        {
+          "en": "Writing and recording a terribly catchy thirty-second couple jingle on your phone",
+          "ru": "Сочинение глупого привязчивого домашнего гимна о вашей паре под укулеле"
+        },
+        {
+          "en": "Eating purely homemade street food from different countries all Saturday",
+          "ru": "Тематическая суббота уличной кухни: бурито на обед, тако на полдник, рамен вечером"
+        },
+        {
+          "en": "Putting together a five-hundred-piece puzzle without looking at the box picture once",
+          "ru": "Сборка сложного пазла вдвоём, не подглядывая на готовую картинку на коробке"
+        }
+      ]
+    },
+    {
+      "themeId": "couples-growing-old",
+      "prompt": {
+        "en": "Which sweet image of growing old together makes you smile most?",
+        "ru": "Какая тёплая деталь совместной старости вызывает самую искреннюю улыбку?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Still holding hands slowly while picking out ripe peaches at age eighty",
+          "ru": "Привычка держаться за руки в восемьдесят лет, выбирая спелые персики на рынке"
+        },
+        {
+          "en": "Laughing at your own inside jokes on porch rockers while neighbors look puzzled",
+          "ru": "Смех над своими старыми шутками на лавочке под недоумённые взгляды соседей"
+        },
+        {
+          "en": "Sneaking sweet snacks out of the pantry together after bedtime like mischievous teens",
+          "ru": "Ночные вылазки вдвоём на кухню за сладким вопреки советам врачей"
+        },
+        {
+          "en": "Taking slow afternoon walks every day dressed in ridiculously comfy matching jackets",
+          "ru": "Ежедневные дневные прогулки в парке в смешных уютных куртках на двоих"
+        },
+        {
+          "en": "Still arguing playfully over who actually won a board game back in 2024",
+          "ru": "Шутливые споры спустя сорок лет о том, кто сжульничал в старой настолке"
+        },
+        {
+          "en": "Sitting side by side in matching recliners solving morning crosswords together",
+          "ru": "Разгадывание утреннего сканворда на два голоса с двумя чашками травяного чая"
+        },
+        {
+          "en": "Dancing slowly in the kitchen to an old song from the year you first met",
+          "ru": "Медленный танец на кухне под старую песню из года вашей первой встречи"
+        },
+        {
+          "en": "Finishing each other's forgotten words effortlessly when memory gets fuzzy",
+          "ru": "Тёплая подсказка забытого слова без суеты, словно вы читаете мысли"
+        },
+        {
+          "en": "Spoiling visiting friends and younger relatives with endless fresh-baked cookies",
+          "ru": "Репутация самого гостеприимного дома с горой тёплых пирогов для всех гостей"
+        },
+        {
+          "en": "Reading separate library novels quietly on a sunny porch every afternoon",
+          "ru": "Тихие солнечные часы на веранде с двумя книгами и спящим котом рядом"
+        },
+        {
+          "en": "Going on calm off-season train trips with zero rush and extra legroom",
+          "ru": "Неспешные поездки на поезде к морю в бархатный сезон без толп и спешки"
+        },
+        {
+          "en": "Still giving each other gentle cheeky winks across boring formal dinners",
+          "ru": "Тайное озорное подмигивание через весь скучный праздничный стол"
+        },
+        {
+          "en": "Tending a ridiculous tomato and rose garden together in floppy sun hats",
+          "ru": "Уход за цветником и вкуснейшими томатами на даче в смешных соломенных шляпах"
+        },
+        {
+          "en": "Still checking 'Got your sweater? It got breezy out' before stepping outside",
+          "ru": "Заботливое напоминание надеть тёплый шарф перед прогулкой даже через полвека"
+        },
+        {
+          "en": "Flipping through thick dusty photo albums and forgetting half the side characters",
+          "ru": "Перелистывание толстых фотоальбомов со смехом над вашей старой модой"
+        },
+        {
+          "en": "Eating breakfast at 7:00 a.m. at the same corner café table every Tuesday",
+          "ru": "Свой постоянный столик в любимой кофейне по вторникам в семь утра"
+        },
+        {
+          "en": "Holding hands automatically whenever either of you steps down tricky stairs",
+          "ru": "Бережная рука поддержки на каждых скользких ступеньках безо всяких просьб"
+        },
+        {
+          "en": "Leaving cute little sticky notes by the kettle just like when you were twenty-five",
+          "ru": "Забавные любовные записки у чайника точно такие же, как в двадцать пять лет"
+        },
+        {
+          "en": "Always saving the sunny warm spot on the bench for your partner first",
+          "ru": "Привычка всегда уступать самое тёплое солнечное место на скамейке любимому"
+        },
+        {
+          "en": "Still looking at each other during loud sunsets and thinking 'Glad it's you'",
+          "ru": "Тихий взгляд на закате со спокойной мыслью: «как же здорово, что это именно ты»"
+        }
+      ]
+    }
+  ]
+}

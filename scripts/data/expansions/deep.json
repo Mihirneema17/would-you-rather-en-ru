@@ -1,0 +1,3822 @@
+{
+  "standalone": [
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep clear photos and videos of your youth while losing the emotional feel of those days",
+        "ru": "Сохранить чёткие фото и видео из молодости, но потерять живое чувство тех дней"
+      },
+      "b": {
+        "en": "Lose every photo and video while keeping the vivid emotional memories inside",
+        "ru": "Потерять все фото и видео, но оставить внутри живые и яркие воспоминания"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Forget the name and face of your first love completely",
+        "ru": "Навсегда забыть имя и лицо своей первой любви"
+      },
+      "b": {
+        "en": "Remember every detail of them while they forget you ever existed",
+        "ru": "Помнить о ней каждую мелочь, пока она полностью забыла о твоём существовании"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Walk through your childhood home one last time exactly as it looked back then",
+        "ru": "Пройтись по дому своего детства в последний раз таким, каким он был тогда"
+      },
+      "b": {
+        "en": "Meet the family living there now and see how happily the space changed",
+        "ru": "Познакомиться с семьёй, что живёт там сейчас, и увидеть, как тепло дом изменился"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a mind that gently erases embarrassing moments after one year",
+        "ru": "Иметь память, которая мягко стирает неловкие моменты через год"
+      },
+      "b": {
+        "en": "Remember every awkward slip clearly so you stay grounded and humble",
+        "ru": "Ясно помнить каждый свой промах, чтобы не задирать нос"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep every shared inside joke with an old friend you never speak to anymore",
+        "ru": "Хранить все общие шутки со старым другом, с которым давно оборвалась связь"
+      },
+      "b": {
+        "en": "Forget the shared past cleanly whenever a friendship naturally ends",
+        "ru": "Чисто забывать общее прошлое, как только дружба сама сходит на нет"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Return to your old neighborhood and find every street unchanged since childhood",
+        "ru": "Вернуться в родной район и увидеть все улицы точно такими же, как в детстве"
+      },
+      "b": {
+        "en": "Return and see it lively, modern, and completely unrecognizable",
+        "ru": "Вернуться и увидеть его живым, современным и совершенно неузнаваемым"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep one physical box of childhood letters and trinkets forever",
+        "ru": "Всю жизнь беречь коробку со старыми письмами и мелочами из детства"
+      },
+      "b": {
+        "en": "Recall childhood smells, songs, and weather vividly whenever you wish",
+        "ru": "В любой момент живо вспоминать запахи, песни и погоду из детства"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Remember your worst past mistakes clearly every time something goes right",
+        "ru": "Ясно вспоминать свои главные ошибки каждый раз, когда у тебя успех"
+      },
+      "b": {
+        "en": "Forget your past mistakes completely and risk making them all over again",
+        "ru": "Совсем забыть прошлые ошибки и рисковать наступить на те же грабли"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Watch an unedited recording of one ordinary Tuesday from ten years ago",
+        "ru": "Посмотреть запись обычного вторника из твоей жизни десять лет назад"
+      },
+      "b": {
+        "en": "Watch only the five happiest minutes from every year of your life",
+        "ru": "Посмотреть только по пять самых счастливых минут из каждого года своей жизни"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Remember every promise other people broke to you",
+        "ru": "Помнить каждое обещание, которое люди перед тобой не сдержали"
+      },
+      "b": {
+        "en": "Remember every promise you once broke to someone else",
+        "ru": "Помнить каждое обещание, которое ты сам когда-то нарушил"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep warm nostalgia for a place where you also felt deeply hurt growing up",
+        "ru": "Сохранить тёплую тоску по месту, где тебе в детстве было и очень больно"
+      },
+      "b": {
+        "en": "See that place honestly as it was and never miss it again",
+        "ru": "Видеть это место без прикрас и больше никогда по нему не скучать"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Stay sharp at ninety about current events while forgetting old friends' faces",
+        "ru": "В девяносто лет ясно помнить вчерашний день, но забыть лица старых друзей"
+      },
+      "b": {
+        "en": "Forget what happened last week while remembering your youth like yesterday",
+        "ru": "Забывать события прошлой недели, но помнить молодость как вчера"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Know which shared memory your oldest friend still treasures most",
+        "ru": "Узнать, какое общее воспоминание твой давний друг ценит больше всего"
+      },
+      "b": {
+        "en": "Know which brief moment with you a stranger still remembers years later",
+        "ru": "Узнать, какую короткую встречу с тобой незнакомец помнит спустя годы"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Read every text message you sent during your twenties in one sitting",
+        "ru": "Перечитать за один раз все сообщения, которые ты отправил в двадцать с лишним лет"
+      },
+      "b": {
+        "en": "See a quiet list of every chance you skipped out of fear back then",
+        "ru": "Увидеть список всех шансов, от которых ты тогда отказался из страха"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Learn that someone stayed with you for years mostly out of guilt",
+        "ru": "Узнать, что близкий человек годами оставался с тобой в основном из чувства вины"
+      },
+      "b": {
+        "en": "Keep believing it was real love even after they quietly walk away",
+        "ru": "Продолжать верить, что это была настоящая любовь, даже после расставания"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Learn the exact share of pure luck behind your proudest achievement",
+        "ru": "Узнать точную долю чистого везения в твоём самом главном достижении"
+      },
+      "b": {
+        "en": "Keep believing you earned every piece of it through grit alone",
+        "ru": "Верить, что добился всего сам исключительно упорным трудом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Sense immediately whenever someone's compliment is just polite small talk",
+        "ru": "Сразу чувствовать, когда чей-то комплимент — просто вежливая формальность"
+      },
+      "b": {
+        "en": "Believe people sincerely mean every kind word they tell you",
+        "ru": "Верить, что люди искренне имеют в виду каждое доброе слово в твой адрес"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Accept that your parents tried their best and still made damaging mistakes",
+        "ru": "Принять, что родители старались как могли, но всё равно сильно ошибались"
+      },
+      "b": {
+        "en": "Keep telling yourself they simply grew up in a different time",
+        "ru": "Успокаивать себя тем, что они просто выросли в другое время"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Hear a close friend admit they quietly envied your life for years",
+        "ru": "Услышать от близкого друга, что он годами втайне завидовал твоей жизни"
+      },
+      "b": {
+        "en": "Hear them admit they secretly felt sorry for you during your hard years",
+        "ru": "Услышать, что в твои трудные годы он втайне тебя жалел"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Know today which strong belief of yours will look foolish in thirty years",
+        "ru": "Уже сегодня узнать, какое твоё твёрдое убеждение покажется глупым через тридцать лет"
+      },
+      "b": {
+        "en": "Never find out and stay comfortably sure of your views",
+        "ru": "Так и не узнать об этом и спокойно оставаться при своём мнении"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Know right now which friend would vanish during a real personal crisis",
+        "ru": "Заранее знать, кто из друзей исчезнет в настоящей беде"
+      },
+      "b": {
+        "en": "Keep trusting everyone warmly until life actually puts it to the test",
+        "ru": "Доверять всем одинаково, пока жизнь сама не проверит каждого"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "See every great opportunity you missed purely because of bad timing",
+        "ru": "Увидеть все отличные шансы, которые сорвались просто из-за неудачного момента"
+      },
+      "b": {
+        "en": "See every great opportunity you talked yourself out of on purpose",
+        "ru": "Увидеть все отличные шансы, от которых ты сам себя отговорил"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Hear the blunt real reason someone cut ties with you without warning",
+        "ru": "Узнать прямую причину, почему человек оборвал с тобой общение без объяснений"
+      },
+      "b": {
+        "en": "Move on peacefully with a softer story that spares your pride",
+        "ru": "Пойти дальше со спокойной версией, которая не задевает самолюбие"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Learn that a project you spent five years building mattered to almost nobody",
+        "ru": "Узнать, что проект, на который ушло пять лет жизни, почти никому не был нужен"
+      },
+      "b": {
+        "en": "Keep hoping it quietly helped people you never got to meet",
+        "ru": "Продолжать надеяться, что он тихо помог людям, с которыми ты не знаком"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have close people point out your blind spots bluntly as soon as they see them",
+        "ru": "Чтобы близкие сразу и прямо указывали на твои слабые места"
+      },
+      "b": {
+        "en": "Keep gentle peace around you and uncover your flaws slowly on your own",
+        "ru": "Сохранять мягкий покой в общении и разбираться со своими минусами самому"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Catch yourself immediately every time you lie to yourself for comfort",
+        "ru": "Сразу ловить себя за руку каждый раз, когда обманываешь себя ради спокойствия"
+      },
+      "b": {
+        "en": "Keep a few harmless self-deceptions that make rough mornings easier",
+        "ru": "Оставить себе пару безобидных самообманов, с которыми проще переживать тяжёлые дни"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Find out the messy real truth behind a beloved family story",
+        "ru": "Узнать неприглядную правду за любимой семейной историей"
+      },
+      "b": {
+        "en": "Keep the warm version that brings everyone closer at holiday dinners",
+        "ru": "Сохранить красивую версию, которая собирает всех за праздничным столом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Learn which of your core opinions came purely from wanting to belong",
+        "ru": "Понять, какие из твоих взглядов появились только ради желания вписаться в круг"
+      },
+      "b": {
+        "en": "Never dissect your beliefs and feel settled in who you already are",
+        "ru": "Не копаться в истоках своих взглядов и спокойно жить с тем, что есть"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Build a career you feel fiercely proud of that leaves almost no quiet evenings",
+        "ru": "Построить карьеру, которой гордишься, почти не оставляя спокойных вечеров"
+      },
+      "b": {
+        "en": "Work an easy, forgettable job that leaves every evening and weekend free",
+        "ru": "Работать на простой незаметной работе со свободными вечерами и выходными"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend ten years chasing a big dream with a one-in-ten shot of working",
+        "ru": "Десять лет идти к большой мечте с шансом на успех один к десяти"
+      },
+      "b": {
+        "en": "Take a steady, modest path today that guarantees calm comfort by thirty-five",
+        "ru": "Выбрать спокойный понятный путь сейчас, чтобы к тридцати пяти жить без тревог"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be the sharpest, highest-paid person on a tense, competitive team",
+        "ru": "Быть самым сильным и высокооплачиваемым специалистом в жёсткой нервной команде"
+      },
+      "b": {
+        "en": "Be an ordinary contributor on a warm team where people actually care",
+        "ru": "Быть обычным сотрудником в тёплой команде, где люди искренне берегут друг друга"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Quit an ambitious creative obsession because it keeps you restless every night",
+        "ru": "Бросить амбициозное творческое дело, потому что оно лишает сна и покоя"
+      },
+      "b": {
+        "en": "Keep chasing it knowing it will probably never let you fully relax",
+        "ru": "Продолжать им гореть, зная, что с ним ты вряд ли когда-нибудь выдохнешь"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Earn three times more by managing people you barely respect",
+        "ru": "Зарабатывать втрое больше, управляя людьми, которых почти не уважаешь"
+      },
+      "b": {
+        "en": "Earn just enough doing solo craft work that feels honest to you",
+        "ru": "Зарабатывать ровно на жизнь, делая руками дело, за которое не стыдно"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Start again from zero at thirty-five in a field that genuinely excites you",
+        "ru": "Начать всё с нуля в тридцать пять в деле, от которого горят глаза"
+      },
+      "b": {
+        "en": "Stay respected and well-paid in work that quietly bores you to tears",
+        "ru": "Остаться на хорошей должности с уважением в деле, от которого давно скучно"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a fast, crowded city packed with big chances to climb",
+        "ru": "Жить в быстром шумном мегаполисе, где полно возможностей для рывка"
+      },
+      "b": {
+        "en": "Live in a quiet town where nobody asks or cares what your job title is",
+        "ru": "Жить в тихом городке, где никому не интересно, кем ты работаешь"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Reach your biggest public goal and feel oddly hollow the next morning",
+        "ru": "Добиться самой большой цели и наутро почувствовать странную пустоту"
+      },
+      "b": {
+        "en": "Never quite reach the top while genuinely enjoying the daily climb",
+        "ru": "Так и не дойти до вершины, но искренне получать радость от дороги"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Say yes to every big chance for five exhausting years in a row",
+        "ru": "Соглашаться на каждый крупный шанс пять выматывающих лет подряд"
+      },
+      "b": {
+        "en": "Guard your sleep and weekends strictly even as peers pull ahead",
+        "ru": "Жёстко беречь сон и выходные, даже когда ровесники обгоняют в карьере"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be known across your industry as intense, demanding, and brilliant",
+        "ru": "Слыть в своей сфере жёстким, требовательным, но блестящим профи"
+      },
+      "b": {
+        "en": "Be remembered locally as gentle, steady, and easy to lean on",
+        "ru": "Остаться в памяти людей рядом как мягкий и надёжный человек"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Save aggressively through your thirties for a quiet early retirement",
+        "ru": "Жёстко откладывать деньги все тридцатые годы ради раннего спокойного отдыха"
+      },
+      "b": {
+        "en": "Live lightly now on less money and keep working calmly into your seventies",
+        "ru": "Жить налегке сейчас без накоплений и спокойно работать до семидесяти"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Push past your comfort every month to see how far you can grow",
+        "ru": "Каждый месяц вытаскивать себя из привычного уюта ради нового роста"
+      },
+      "b": {
+        "en": "Accept who you are today and stop treating yourself like an endless project",
+        "ru": "Принять себя сегодняшнего и перестать бесконечно себя переделывать"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Turn your favorite hobby into a profitable job with strict deadlines",
+        "ru": "Превратить любимое хобби в прибыльную работу со сроками и клиентами"
+      },
+      "b": {
+        "en": "Keep that hobby messy, unpaid, and purely for Sunday afternoons",
+        "ru": "Оставить хобби неумелым и бесплатным — только для души по выходным"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Move far from home to chase real ambition in a tougher country",
+        "ru": "Уехать далеко от дома ради больших планов в чужой и жёсткой стране"
+      },
+      "b": {
+        "en": "Stay close to aging family and build something smaller right at home",
+        "ru": "Остаться рядом с родными и построить что-то скромнее на родине"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Stay loyal to a childhood friend group that quietly keeps you small",
+        "ru": "Оставаться верным компании детства, которая незаметно тянет тебя назад"
+      },
+      "b": {
+        "en": "Step back and build a new circle that challenges how you think",
+        "ru": "Отойти в сторону и найти новый круг, с которым хочется расти"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Tell a close friend honestly that their big business idea still isn't ready",
+        "ru": "Честно сказать близкому другу, что его идея пока совсем сырая"
+      },
+      "b": {
+        "en": "Encourage them warmly and let real life teach them at its own pace",
+        "ru": "Тепло поддержать и позволить жизни самой расставить всё по местам"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep an absent-minded friend with huge shared history who forgets your birthdays",
+        "ru": "Дружить с рассеянным старым другом, который вечно забывает о твоих важных днях"
+      },
+      "b": {
+        "en": "Build newer friendships with reliable people who never miss a moment",
+        "ru": "Завести новых друзей, которые надёжны и не пропускают ни одной важной даты"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep one chaotic friend who always answers your call at three in the morning",
+        "ru": "Иметь одного непредсказуемого друга, который точно возьмёт трубку в три ночи"
+      },
+      "b": {
+        "en": "Keep calm, reliable friends who respect schedules and never cross lines",
+        "ru": "Иметь спокойных друзей, которые уважают режим и личные границы"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Protect a friend's embarrassing secret even when people blame you for it",
+        "ru": "Сохранить чужую неловкую тайну, даже когда вину за неё сваливают на тебя"
+      },
+      "b": {
+        "en": "Tell the truth to clear your name and lose that friendship forever",
+        "ru": "Сказать правду ради своего имени и потерять этого друга навсегда"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Let an outgrown friendship fade slowly over years without any confrontation",
+        "ru": "Дать переросшей себя дружбе тихо сойти на нет за пару лет без ссор"
+      },
+      "b": {
+        "en": "Have one painful, honest conversation that closes things cleanly today",
+        "ru": "Провести один тяжёлый честный разговор и закрыть эту главу сегодня"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Back up your close friend in public when they're wrong, then talk privately",
+        "ru": "Прикрыть близкого друга на людях, даже если он не прав, и поговорить наедине"
+      },
+      "b": {
+        "en": "Speak up for what's fair right in front of the whole room",
+        "ru": "Сразу сказать по справедливости прямо при всех, кто был рядом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Lend real savings to help a close friend restart their life once",
+        "ru": "Одолжить сбережения близкому другу, чтобы помочь ему встать на ноги"
+      },
+      "b": {
+        "en": "Say no gently so money never poisons your friendship",
+        "ru": "Мягко отказать в деньгах, чтобы расчёты не испортили дружбу"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Stay friends with someone whose current politics or values clash sharply with yours",
+        "ru": "Сохранять дружбу с человеком, чьи новые взгляды резко противоречат твоим"
+      },
+      "b": {
+        "en": "Walk away from a ten-year bond over principles you grew into later",
+        "ru": "Расстаться с десятилетней дружбой ради принципов, к которым ты пришёл позже"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep being the steady listener everyone calls, even when nobody asks about you",
+        "ru": "Быть жилеткой для всех друзей, даже когда никто не спрашивает, как ты сам"
+      },
+      "b": {
+        "en": "Ask for real support directly and watch half your circle quietly pull back",
+        "ru": "Прямо попросить о поддержке и увидеть, как половина знакомых отстраняется"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep a friend who celebrates your wins wildly but disappears during grief",
+        "ru": "Дружить с тем, кто искренне радуется твоим победам, но пропадает в горе"
+      },
+      "b": {
+        "en": "Keep a friend who shows up in every crisis but gets oddly quiet when you succeed",
+        "ru": "Дружить с тем, кто спасает в беде, но холодеет при каждом твоём успехе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Move far away for your own growth knowing weekly friendships will turn into yearly texts",
+        "ru": "Уехать ради роста, зная, что тёплые встречи превратятся в редкие сообщения"
+      },
+      "b": {
+        "en": "Turn down the big move to keep your tight local circle intact",
+        "ru": "Отказаться от переезда ради сохранения тёплого круга друзей рядом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Admit openly to a dear friend that you felt jealous of their good news",
+        "ru": "Признаться близкому другу, что позавидовал его хорошей новости"
+      },
+      "b": {
+        "en": "Work through the jealousy quietly on your own and show pure warmth outside",
+        "ru": "Переварить зависть тихо внутри себя и показать только искреннюю радость"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Let an old friend back in years after they hurt you, because they truly changed",
+        "ru": "Впустить обратно старого друга спустя годы после обиды, видя, как он изменился"
+      },
+      "b": {
+        "en": "Wish them well from afar and protect the calm you built without them",
+        "ru": "Пожелать добра на расстоянии и сберечь покой, который сложился без него"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Write a flawed novel completely on your own that only two hundred people read",
+        "ru": "Написать неидеальную книгу полностью самому, но её прочтут двести человек"
+      },
+      "b": {
+        "en": "Co-write a polished bestseller with AI that millions around the world adore",
+        "ru": "Сделать с нейросетью гладкий бестселлер, которым восхитятся миллионы"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep doing messy, hands-on human work for modest pay",
+        "ru": "Делать живую, непростую работу своими руками за скромные деньги"
+      },
+      "b": {
+        "en": "Let AI run ninety-five percent of your job while collecting a high paycheck",
+        "ru": "Отдать почти всю работу ИИ и получать высокую зарплату за контроль"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Love a poem deeply and then learn an AI generated it in two seconds",
+        "ru": "Влюбиться в стихотворение, а потом узнать, что его за секунду сгенерировал ИИ"
+      },
+      "b": {
+        "en": "Read an ordinary poem knowing a lonely person spent all night writing it",
+        "ru": "Читать средние стихи, зная, что человек вложил в них бессонную ночь"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Talk to an AI counselor that remembers every word and never judges you",
+        "ru": "Довериться ИИ-психологу, который помнит каждое слово и никогда не осудит"
+      },
+      "b": {
+        "en": "Talk to a human therapist who sometimes forgets details or misunderstands",
+        "ru": "Ходить к живому специалисту, который иногда ошибается и забывает мелочи"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Let smart software pick your best life partner from deep habit data",
+        "ru": "Доверить умному алгоритму выбор идеального партнёра по твоим привычкам"
+      },
+      "b": {
+        "en": "Follow your gut in love even knowing you might make painful mistakes",
+        "ru": "Доверяться чутью в любви, даже зная, что снова можно ошибиться"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Make slow human art strictly for five close friends in an AI-flooded world",
+        "ru": "Создавать честное искусство только для пяти близких в мире, полном нейросетей"
+      },
+      "b": {
+        "en": "Use every AI tool available to compete loudly on the world stage",
+        "ru": "Использовать все возможности ИИ, чтобы пробиться к большой аудитории"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Struggle for three honest days on a hard problem rather than ask AI for the shortcut",
+        "ru": "Три дня честно ломать голову над задачей, не прося у нейросети готовый ответ"
+      },
+      "b": {
+        "en": "Take the five-minute AI shortcut and spend those saved days with family",
+        "ru": "Решить всё через ИИ за пять минут и провести сэкономленные дни с семьёй"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a home run smoothly by quiet AI while losing basic repair skills",
+        "ru": "Жить в умном доме на полном автопилоте, постепенно разучившись чинить простые вещи"
+      },
+      "b": {
+        "en": "Fix leaks, cook, and maintain everything slowly by hand with real pride",
+        "ru": "Чинить, готовить и налаживать всё по дому руками с тихой гордостью"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep an AI voice model trained on old clips of a loved one you miss",
+        "ru": "Общаться с голосовой моделью ИИ, обученной на записях ушедшего близкого"
+      },
+      "b": {
+        "en": "Keep only old silent photos and short videos and accept the real goodbye",
+        "ru": "Оставить только старые фото и короткие видео и принять настоящую тишину"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Raise kids to master patience, empathy, and manual crafts machines skip",
+        "ru": "Учить детей терпению, эмпатии и ручному делу, до которых машинам нет дела"
+      },
+      "b": {
+        "en": "Raise kids to command AI tools sharper and faster than anyone around them",
+        "ru": "Учить детей управлять нейросетями быстрее и точнее всех вокруг"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a future where humans stop making music because AI songs are catchier",
+        "ru": "Жить в мире, где люди бросили писать музыку, потому что нейросети звучат ярче"
+      },
+      "b": {
+        "en": "Live in a future where AI art is banned so human music becomes an expensive luxury",
+        "ru": "Жить в мире, где ИИ-музыка под запретом, а живые концерты по карману только богатым"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be treated by a robotic AI doctor with 99.9% accuracy and zero warmth",
+        "ru": "Лечиться у робота-диагноста с точностью 99,9% и полным отсутствием тепла"
+      },
+      "b": {
+        "en": "Be treated by a human doctor with 95% accuracy who holds your hand and listens",
+        "ru": "Лечиться у живого врача с точностью 95%, который выслушает и поддержит"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Watch your lifelong skill become free and automated overnight",
+        "ru": "Увидеть, как дело всей твоей жизни за одну ночь становится бесплатной функцией ИИ"
+      },
+      "b": {
+        "en": "Keep your skill relevant only as a pricey badge for wealthy collectors",
+        "ru": "Сохранить своё ремесло лишь как дорогую диковинку для богатых заказчиков"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend two slow hours cooking an okay dinner by hand after work",
+        "ru": "Два часа готовить обычный ужин своими руками после рабочего дня"
+      },
+      "b": {
+        "en": "Let a kitchen machine make a better meal in five minutes so you can read",
+        "ru": "Доверить идеальный ужин умной технике за пять минут, а время отдать книгам"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take back one cruel sentence you said in anger that can never be unsaid",
+        "ru": "Забрать назад одну жестокую фразу, сказанную со злости в важный момент"
+      },
+      "b": {
+        "en": "Undo one careless money mistake that cost you years of quiet stress",
+        "ru": "Отменить одну глупую финансовую ошибку, которая стоила лет нервотрёпки"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Return for a second try at a career path you quit way too early",
+        "ru": "Вернуться и дать второй шанс профессии, из которой ушёл слишком рано"
+      },
+      "b": {
+        "en": "Return to a city where you felt lonely the first time you lived there",
+        "ru": "Дать второй шанс городу, где в первый раз было одиноко"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Receive a genuine apology ten years after the wound already healed",
+        "ru": "Услышать искренние извинения спустя десять лет, когда рана уже зажила"
+      },
+      "b": {
+        "en": "Never get an apology, but watch that person treat everyone much kinder now",
+        "ru": "Не услышать извинений, но видеть, как человек теперь бережно относится к другим"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Redo one major interview or exam that steered your adult life",
+        "ru": "Пересдать один главный экзамен или собеседование, которое повернуло жизнь"
+      },
+      "b": {
+        "en": "Redo one first date where awkward nerves ruined a real spark",
+        "ru": "Переиграть одно первое свидание, на котором волнение всё испортило"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Let someone who broke your trust slowly earn it back over five honest years",
+        "ru": "Позволить человеку, подорвавшему доверие, заново заслужить его за пять лет"
+      },
+      "b": {
+        "en": "Forgive them quickly inside while quietly keeping them at arm's length",
+        "ru": "Простить сразу внутри, но больше никогда не подпускать близко"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Start a creative dream at forty with hard-earned patience and zero illusions",
+        "ru": "Начать творческое дело в сорок лет — с терпением и без лишних иллюзий"
+      },
+      "b": {
+        "en": "Have wild twenty-year-old energy with no clue yet what matters to you",
+        "ru": "Иметь бешеную энергию двадцати лет, ещё совсем не понимая, куда её деть"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Get back the five years spent chasing approval from people you didn't even like",
+        "ru": "Вернуть пять лет жизни, потраченных на одобрение людей, которые тебе не близки"
+      },
+      "b": {
+        "en": "Get back all the money you spent buying things just to look successful",
+        "ru": "Вернуть все деньги, спущенные на вещи ради чужих восхищённых взглядов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Run into an old ex ten years later as calm people who genuinely wish each other well",
+        "ru": "Случайно встретить бывшую любовь через десять лет и спокойно порадоваться друг за друга"
+      },
+      "b": {
+        "en": "Never cross paths again and leave that chapter neatly shut",
+        "ru": "Больше никогда не пересекаться и оставить ту главу аккуратно закрытой"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Repair a distant bond with a sibling while you both still have decades ahead",
+        "ru": "Наладить отношения с братом или сестрой, пока впереди ещё десятки лет"
+      },
+      "b": {
+        "en": "Make quiet peace with an aging parent who only has a few years left",
+        "ru": "Помириться с пожилым родителем, которому осталось не так много лет"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Try a childhood passion again at thirty and learn you're only average at it",
+        "ru": "Вернуться к детской мечте в тридцать и понять, что у тебя средние способности"
+      },
+      "b": {
+        "en": "Leave it untouched in memory as something you might have been great at",
+        "ru": "Оставить её в памяти как красивую возможность, в которой ты мог бы блистать"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Erase one foolish old mistake from everyone's memory and the internet forever",
+        "ru": "Стереть одну давнюю глупую ошибку из памяти людей и интернета навсегда"
+      },
+      "b": {
+        "en": "Leave it visible in the open so people see how honestly you grew",
+        "ru": "Оставить её на виду, чтобы люди видели, как сильно ты вырос"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Walk into a new room where nobody has ever heard about your past failures",
+        "ru": "Войти в новый круг, где никто никогда не слышал о твоих прошлых провалах"
+      },
+      "b": {
+        "en": "Stay where people saw every stumble and respect how steadily you got up",
+        "ru": "Остаться там, где все видели твои падения и уважают за то, что поднялся"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Walk away peacefully after five years on a path that stopped feeling right",
+        "ru": "Спокойно уйти спустя пять лет труда с пути, который перестал быть твоим"
+      },
+      "b": {
+        "en": "Push two more tough years just so you never wonder if success was around the corner",
+        "ru": "Поднажать ещё два тяжёлых года, чтобы точно знать, что попробовал до конца"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Grant someone's deathbed request for forgiveness even if you don't fully feel it",
+        "ru": "Отпустить старую обиду человеку перед его уходом, даже если в сердце ещё осталась горечь"
+      },
+      "b": {
+        "en": "Refuse a forced goodbye and stay honest about the harm they caused",
+        "ru": "Не врать в прощальный час и честно остаться при своих чувствах"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Build one simple useful tool millions use daily without ever knowing your name",
+        "ru": "Сделать одну полезную вещь, которой миллионы пользуются каждый день, не зная автора"
+      },
+      "b": {
+        "en": "Write one honest book read deeply by a thousand people who remember your name",
+        "ru": "Написать одну честную книгу для тысячи читателей, которые запомнят твоё имя"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Look back at eighty and regret the bold risks you took that fell apart",
+        "ru": "В восемьдесят лет жалеть о смелых шагах, которые в итоге не удались"
+      },
+      "b": {
+        "en": "Look back and regret the safe chances you talked yourself out of",
+        "ru": "В восемьдесят лет жалеть о шансах, от которых сам отказался ради покоя"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Leave your family real financial safety while staying a quiet stranger to them",
+        "ru": "Оставить родным крепкое жильё и деньги, но почти не успеть с ними сблизиться"
+      },
+      "b": {
+        "en": "Leave almost no savings behind, only warm memories of how present you were",
+        "ru": "Почти не оставить сбережений, но подарить близким тёплую память о твоём участии"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend your final healthy decade mentoring young strangers in what you learned",
+        "ru": "Посвятить последнее бодрое десятилетие наставничеству для молодых незнакомцев"
+      },
+      "b": {
+        "en": "Spend those years quietly tending a garden and cooking for family",
+        "ru": "Провести эти годы тихо — возясь с садом и готовя ужины для своих"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Leave behind a messy, unfinished idea that sparks someone else's breakthrough",
+        "ru": "Оставить после себя незаконченную идею, которая подтолкнёт другого к прорыву"
+      },
+      "b": {
+        "en": "Finish small, neat projects nobody ever feels the need to build upon",
+        "ru": "Довести до конца аккуратные мелкие дела, которые никто не станет продолжать"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Be remembered accurately with all your stubborn flaws and contradictions",
+        "ru": "Остаться в памяти таким, какой ты есть — со всеми противоречиями и шероховатостями"
+      },
+      "b": {
+        "en": "Be remembered fondly as a cleaner, sweeter version than you really were",
+        "ru": "Остаться в памяти чуть более светлой и гладкой версией самого себя"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Worry constantly about wasting time and get twice as much done in life",
+        "ru": "Вечно бояться потерять время зря и успеть за жизнь вдвое больше"
+      },
+      "b": {
+        "en": "Waste whole sunny afternoons guilt-free and accomplish half as much",
+        "ru": "Без угрызений совести просиживать солнечные дни и сделать вдвое меньше"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have your private journals published honestly a decade after you pass",
+        "ru": "Чтобы твои личные дневники честно издали через десять лет после ухода"
+      },
+      "b": {
+        "en": "Burn every private notebook at the end so your inner thoughts stay yours",
+        "ru": "Сжечь все личные тетради перед уходом, оставив внутренний мир только себе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Change one person's entire trajectory through ten patient years of showing up",
+        "ru": "Полностью изменить судьбу одного человека десятью годами терпеливой заботы"
+      },
+      "b": {
+        "en": "Brighten five hundred passing days for strangers you will never see again",
+        "ru": "Подарить пятьсот маленьких светлых моментов случайным прохожим"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Realize at seventy that almost all your tastes and values shifted from your youth",
+        "ru": "В семьдесят лет заметить, что твои вкусы и ценности изменились почти до неузнаваемости"
+      },
+      "b": {
+        "en": "Hold onto the exact same quiet beliefs and loves you chose at twenty-two",
+        "ru": "Пронести через всю жизнь те же тихие убеждения, что выбрал в двадцать два"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Build a company that keeps thriving fifty years after you step down",
+        "ru": "Построить дело, которое будет жить и приносить пользу через пятьдесят лет после тебя"
+      },
+      "b": {
+        "en": "Pass real gentleness down through three generations of your own family",
+        "ru": "Передать живую теплоту и бережность на три поколения своей семьи вперёд"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend your savings seeing the world while your body still moves easily",
+        "ru": "Потратить накопления на поездки по миру, пока ноги ещё легко носят"
+      },
+      "b": {
+        "en": "Save carefully so you never ask anyone for help in your eighties",
+        "ru": "Аккуратно копить, чтобы в восемьдесят лет никогда ни от кого не зависеть"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Reach the finish having ticked off every big goal except one great love",
+        "ru": "Пройти путь, выполнив все главные цели, но так и не испытав одной большой любви"
+      },
+      "b": {
+        "en": "Reach the finish having loved deeply while leaving half your big plans undone",
+        "ru": "Пройти путь в глубокой любви, оставив половину амбициозных планов несделанными"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have old friends smile immediately when someone mentions your name over tea",
+        "ru": "Чтобы близкие невольно улыбались, вспоминая твоё имя за кухонным столом"
+      },
+      "b": {
+        "en": "Have future students read your serious work in textbooks with respect",
+        "ru": "Чтобы будущие студенты с уважением изучали твои труды по учебникам"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend every winter completely alone in a quiet house reading and thinking",
+        "ru": "Проводить каждую зиму в тихом доме в одиночку за книгами и размышлениями"
+      },
+      "b": {
+        "en": "Share a lively house year-round where dinners are loud and alone time is rare",
+        "ru": "Жить круглый год в шумном полном доме, где редко удаётся побыть одному"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have one person who knows every messy corner of your mind and stays anyway",
+        "ru": "Иметь одного человека, который знает все твои тёмные мысли и всё равно рядом"
+      },
+      "b": {
+        "en": "Have ten good friends who each appreciate a different bright side of you",
+        "ru": "Иметь десяток хороших друзей, каждый из которых ценит свою сторону тебя"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Feel deeply calm alone for weeks, yet struggle to let partners get close",
+        "ru": "Чувствовать полный покой неделями в одиночку, но с трудом пускать кого-то в душу"
+      },
+      "b": {
+        "en": "Crave closeness strongly and feel restless after two quiet days alone",
+        "ru": "Сильно нуждаться в близости и маяться уже на второй тихий день дома"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in one cozy small apartment with a partner and bump into each other daily",
+        "ru": "Жить в одной тесной уютной квартире с любимым человеком бок о бок каждый день"
+      },
+      "b": {
+        "en": "Live in two clean neighboring apartments and meet up by choice every evening",
+        "ru": "Жить в соседних квартирах и встречаться каждый вечер, когда оба хотите"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Take a slow month-long solo trip where nobody back home knows your daily steps",
+        "ru": "Уехать одному в путешествие на месяц, не отчитываясь ни перед кем о планах"
+      },
+      "b": {
+        "en": "Spend a week away with your closest people where every hour is shared",
+        "ru": "Провести неделю в дороге с самыми близкими, деля каждый час на всех"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have one two-hour deep talk with your closest friend once a month",
+        "ru": "Говорить по душам с самым близким другом по два часа раз в месяц"
+      },
+      "b": {
+        "en": "Trade ten-minute voice notes with your favorite people every single day",
+        "ru": "Обмениваться короткими голосовыми с близкими людьми каждый день"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Know how to steady yourself completely alone when your world breaks",
+        "ru": "Уметь полностью собирать себя по кускам в одиночку, когда всё рушится"
+      },
+      "b": {
+        "en": "Always have one steady person ready to sit beside you and share the weight",
+        "ru": "Всегда иметь рядом человека, готового молча сесть плечом к плечу в беде"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Meet someone who understands you instantly for one unforgettable summer",
+        "ru": "Встретить человека, понимающего с полуслова, всего на одно незабываемое лето"
+      },
+      "b": {
+        "en": "Share thirty gentle, steady years with someone who never quite gets your humor",
+        "ru": "Прожить тридцать добрых спокойных лет с тем, кто не всегда понимает твои шутки"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Live in a close-knit village where neighbors cook for you and gossip just as fast",
+        "ru": "Жить в дружном посёлке, где соседи принесут пирог, но знают каждый твой шаг"
+      },
+      "b": {
+        "en": "Live in a giant city where nobody meddles and nobody notices if you vanish",
+        "ru": "Жить в огромном городе, где никто не лезет в душу, но и не хватится тебя"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Share every passing anxiety out loud with your partner as soon as it hits",
+        "ru": "Сразу проговаривать с партнёром любую тревогу, как только она накроет"
+      },
+      "b": {
+        "en": "Weather half your storms quietly inside so home always feels steady",
+        "ru": "Переживать половину бурь тихо внутри, чтобы дома сохранялся покой"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Spend Sunday mornings reading silently on the same couch with someone you love",
+        "ru": "Проводить воскресное утро в тишине с книгой на одном диване с близким"
+      },
+      "b": {
+        "en": "Spend Sunday mornings completely alone with hot coffee and your own thoughts",
+        "ru": "Проводить воскресное утро в полном одиночестве с кофе и своими мыслями"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Lose the patience for polite small talk forever",
+        "ru": "Навсегда потерять терпение к вежливым пустым разговорам ни о чём"
+      },
+      "b": {
+        "en": "Lose the ability to feel comfortable in an empty silent room",
+        "ru": "Потерять способность спокойно чувствовать себя в пустой тихой комнате"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Have a partner who gently asks follow-up questions about everything you feel",
+        "ru": "Иметь партнёра, который мягко расспрашивает обо всём, что у тебя на душе"
+      },
+      "b": {
+        "en": "Have a partner who gives you quiet space until you decide to talk",
+        "ru": "Иметь партнёра, который спокойно даёт время и не тянет слова клещами"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Belong deeply to one tight hometown community you never got to choose",
+        "ru": "Глубоко принадлежать к родному сообществу, которое досталось с рождения"
+      },
+      "b": {
+        "en": "Pick every single friend carefully from scratch and belong to no group",
+        "ru": "Выбирать каждого друга по одному с нуля, не примыкая ни к какой группе"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Tell a harmless white lie that saves someone a week of useless panic",
+        "ru": "Сказать безобидную ложь во спасение, чтобы уберечь близкого от лишней паники"
+      },
+      "b": {
+        "en": "Tell the plain truth and watch them carry worry neither of you can fix",
+        "ru": "Сказать сухую правду и смотреть, как человек мучается от того, что не исправить"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Keep a fat lost wallet you found on an empty street when rent is past due",
+        "ru": "Оставить найденный на пустой улице толстый кошелёк, когда нечем платить за жильё"
+      },
+      "b": {
+        "en": "Return it untouched to a wealthy owner who barely mutters thanks",
+        "ru": "Вернуть его богатому владельцу, который даже толком не скажет спасибо"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Expose a corrupt boss knowing twenty innocent coworkers will lose their jobs",
+        "ru": "Сдать нечестного начальника, зная, что двадцать обычных коллег потеряют работу"
+      },
+      "b": {
+        "en": "Stay quiet and quietly shield those coworkers from inside as long as you can",
+        "ru": "Промолчать и тихо прикрывать этих коллег изнутри, пока хватает сил"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Share full credit with a lazy teammate so an important project actually survives",
+        "ru": "Разделить славу с ленивым напарником, лишь бы важное общее дело не развалилось"
+      },
+      "b": {
+        "en": "Call out the unfair split openly even if it sinks the whole project",
+        "ru": "Открыто сказать о несправедливости, даже если из-за этого рухнет весь проект"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Steal expensive medicine once for someone you love when legal aid is too slow",
+        "ru": "Украсть дорогое лекарство для близкого, когда законный путь не успевает спасти"
+      },
+      "b": {
+        "en": "Follow every rule strictly and watch them suffer through months of paperwork",
+        "ru": "Соблюсти все правила и смотреть, как близкий мучается в ожидании бумаг"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Forgive an honest mistake by an exhausted doctor who stayed up trying to help",
+        "ru": "Простить честную ошибку уставшего врача, который изо всех сил пытался помочь"
+      },
+      "b": {
+        "en": "Push for a strict formal penalty so future patients stay safer",
+        "ru": "Добиться строгого наказания ради безопасности будущих пациентов"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Buy cheap everyday goods knowing someone far away paid the hidden human cost",
+        "ru": "Покупать дешёвые вещи каждый день, зная о тяжёлом труде за их ценой"
+      },
+      "b": {
+        "en": "Live with half as much stuff so every purchase stays clean on your conscience",
+        "ru": "Обходиться вдвое меньшим числом вещей ради более чистой совести"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Break a friend's strict confidence to warn someone they are about to hurt badly",
+        "ru": "Нарушить слово, данное другу, чтобы предупредить человека, которому он сделает больно"
+      },
+      "b": {
+        "en": "Keep your promise of silence and let the other person learn the hard way",
+        "ru": "Сдержать обещание молчать и позволить другому человеку обжечься"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Hand cash straight to a stranger on the street knowing it might buy alcohol",
+        "ru": "Дать наличные человеку на улице, понимая, что они могут уйти на выпивку"
+      },
+      "b": {
+        "en": "Send the same money to a slow charity that loses a slice to overhead",
+        "ru": "Отправить те же деньги в крупный фонд, где часть уйдёт на бумаги и офис"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Quietly cover once for a tired coworker who made a small fixable slip",
+        "ru": "Один раз тихо прикрыть уставшего коллегу, который допустил поправимую ошибку"
+      },
+      "b": {
+        "en": "Report every rule violation by the book and cost them their livelihood",
+        "ru": "Доложить о каждом нарушении строго по инструкции и лишить его работы"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Look away from a neighbor's harmless unlicensed side job feeding their kids",
+        "ru": "Закрыть глаза на безобидную подработку соседа без бумаг, которая кормит его детей"
+      },
+      "b": {
+        "en": "Insist everyone follow the exact same legal rules with zero exceptions",
+        "ru": "Требовать, чтобы закон соблюдали все одинаково — без всяких исключений"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Accept an unfair family favor to lift yourself out of debt for good",
+        "ru": "Принять несправедливую протекцию от родни, чтобы наконец выбраться из долгов"
+      },
+      "b": {
+        "en": "Refuse the shortcut on principle and grind five extra years from scratch",
+        "ru": "Отказаться от блата из принципа и пробиваться с нуля ещё пять лишних лет"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Rescue one irreplaceable human painting from a burning museum room",
+        "ru": "Вынести из горящего зала музея одну бесценную картину, которой нет замены"
+      },
+      "b": {
+        "en": "Rescue three scared stray dogs trapped in the hallway outside",
+        "ru": "Спасти трёх перепуганных бездомных собак, застрявших в коридоре рядом"
+      }
+    },
+    {
+      "prompt": null,
+      "a": {
+        "en": "Stretch one minor detail on a resume to escape years of dead-end pay",
+        "ru": "Чуть приукрасить одну строчку в резюме, чтобы вырваться из безнадёжной нищеты"
+      },
+      "b": {
+        "en": "Stay 100% honest on paper and wait years longer for a fair break",
+        "ru": "Остаться до буквы честным на бумаге и ждать честного шанса на годы дольше"
+      }
+    }
+  ],
+  "thematicPools": [
+    {
+      "themeId": "deep-memory-keep",
+      "prompt": {
+        "en": "Which personal memory would you rather keep vivid for your entire life?",
+        "ru": "Какое воспоминание для тебя важнее всего сохранить ярким на всю жизнь?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "The sound of a loved one's laugh on an ordinary kitchen morning",
+          "ru": "Звук смеха близкого человека обычным утром на кухне"
+        },
+        {
+          "en": "Your first night living completely on your own in a tiny room",
+          "ru": "Свою первую ночь в отдельной съёмной комнате наедине со взрослой жизнью"
+        },
+        {
+          "en": "The moment you realized a longtime fear had finally lost its grip on you",
+          "ru": "Момент, когда ты понял, что старый страх наконец тебя отпустил"
+        },
+        {
+          "en": "The smell of summer rain in the place where you grew up",
+          "ru": "Запах летнего дождя в том месте, где прошло твоё детство"
+        },
+        {
+          "en": "An unplanned late-night talk with a friend that lasted until sunrise",
+          "ru": "Случайный ночной разговор с другом, который затянулся до самого рассвета"
+        },
+        {
+          "en": "The exact feeling of finishing something hard you almost quit halfway",
+          "ru": "Ощущение в минуту, когда доделал сложное дело, которое чуть не бросил"
+        },
+        {
+          "en": "The last quiet walk you took with an older relative you miss",
+          "ru": "Последнюю тихую прогулку с пожилым родным человеком, по которому скучаешь"
+        },
+        {
+          "en": "Your first real trip somewhere far away without anyone from home",
+          "ru": "Свою первую настоящую поездку далеко от дома без семьи"
+        },
+        {
+          "en": "The exact words someone said that first made you believe in yourself",
+          "ru": "Точные слова человека, после которых ты впервые в себя поверил"
+        },
+        {
+          "en": "A childhood evening when the power went out and everyone talked by candlelight",
+          "ru": "Детский вечер, когда отключили свет и вся семья разговаривала при свечах"
+        },
+        {
+          "en": "The first time you fell asleep feeling completely safe next to someone",
+          "ru": "Первый раз, когда ты заснул рядом с человеком в полном спокойствии"
+        },
+        {
+          "en": "A random afternoon of pure boredom that somehow turned into the best day",
+          "ru": "Случайный скучный день, который неожиданно стал одним из лучших"
+        },
+        {
+          "en": "The look on a friend's face when your small gift meant the world to them",
+          "ru": "Взгляд друга в тот момент, когда твой скромный подарок попал в самое сердце"
+        },
+        {
+          "en": "The taste of a simple meal cooked by someone who isn't here anymore",
+          "ru": "Вкус простого блюда, которое готовил человек, которого уже нет"
+        },
+        {
+          "en": "The song that defined the happiest summer of your early twenties",
+          "ru": "Песню, под которую прошло самое счастливое лето твоей молодости"
+        },
+        {
+          "en": "The quiet relief of returning home after the hardest week of your life",
+          "ru": "Тихое облегчение в момент возвращения домой после самой тяжёлой недели"
+        },
+        {
+          "en": "A stranger's unexpected kindness on a day you felt invisible",
+          "ru": "Неожиданную доброту незнакомца в день, когда казалось, что тебя никто не видит"
+        },
+        {
+          "en": "The moment you stopped trying to be cool and first liked who you were",
+          "ru": "Момент, когда ты перестал притворяться крутым и впервые принял себя"
+        },
+        {
+          "en": "A long train or road trip watching new landscapes slowly wake up",
+          "ru": "Долгую дорогу в поезде или машине с видом на рассвет над незнакомой землёй"
+        },
+        {
+          "en": "The very first time you held a newborn baby or new pet in your arms",
+          "ru": "Самый первый миг, когда ты взял на руки малыша или маленького питомца"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-erase-past",
+      "prompt": {
+        "en": "Which painful trace from your past would you rather wipe away for good?",
+        "ru": "Какую боль из прошлого ты бы предпочёл забыть навсегда?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "The cringey public mistake that still pops up at two in the morning",
+          "ru": "Неловкий провал на людях, который до сих пор всплывает перед сном"
+        },
+        {
+          "en": "The sting of being quietly excluded by people you called friends",
+          "ru": "Обиду от того, как тебя тихо исключили из круга тех, кого ты считал друзьями"
+        },
+        {
+          "en": "Cruel words a parent or teacher said that you still hear inside",
+          "ru": "Жёсткие слова взрослого из детства, которые до сих пор звучат в голове"
+        },
+        {
+          "en": "The heartbreak of waiting months for someone who already moved on",
+          "ru": "Боль от месяцев ожидания человека, который уже давно пошёл дальше"
+        },
+        {
+          "en": "Guilt over a harsh thing you said when you were scared and young",
+          "ru": "Чувство вины за резкие слова, сказанные когда-то со страху и по глупости"
+        },
+        {
+          "en": "The shock of being betrayed by someone you trusted with everything",
+          "ru": "Удар от предательства человека, которому ты доверял без оглядки"
+        },
+        {
+          "en": "Years spent shrinking yourself just to keep a tense home peaceful",
+          "ru": "Годы привычки прятать свои желания, лишь бы дома не начался скандал"
+        },
+        {
+          "en": "The panic of watching money run out with nobody safe to call",
+          "ru": "Страх пустого счёта в момент, когда совершенно не у кого попросить помощи"
+        },
+        {
+          "en": "A job or project collapse that made you doubt your own mind for years",
+          "ru": "Крах важного дела, после которого ты годами сомневался в своих силах"
+        },
+        {
+          "en": "The lonely feeling of sitting in a crowded school hallway eating alone",
+          "ru": "Тоску школьных перемен, когда вокруг шумно, а ты чувствуешь себя лишним"
+        },
+        {
+          "en": "A broken friendship that ended over a stupid misunderstanding nobody fixed",
+          "ru": "Потерянную дружбу, которая оборвалась из-за глупой мелочи, не разобранной вовремя"
+        },
+        {
+          "en": "The lingering habit of flinching inside before asking for fair pay",
+          "ru": "Привычку внутренне сжиматься каждый раз, когда нужно назвать цену своей работе"
+        },
+        {
+          "en": "The moment you realized you stayed far too long in a toxic relationship",
+          "ru": "Осознание, сколько лишних лет ты оставался в отношениях, которые тебя ломали"
+        },
+        {
+          "en": "The grief of missing a final goodbye by just a few hours",
+          "ru": "Горечь от того, что не успел проститься с близким человеком буквально на пару часов"
+        },
+        {
+          "en": "Shame from a period when you let bad habits run your life",
+          "ru": "Стыд за период жизни, когда вредные привычки полностью управляли тобой"
+        },
+        {
+          "en": "The exhaustion of proving your worth to someone impossible to please",
+          "ru": "Усталость от попыток заслужить одобрение человека, которому всегда мало"
+        },
+        {
+          "en": "An unfair accusation you took quietly because nobody would have believed you",
+          "ru": "Несправедливое обвинение, которое пришлось проглотить, потому что доказать было нельзя"
+        },
+        {
+          "en": "The fear of rejection that made you stay silent when it really mattered",
+          "ru": "Страх отказа, из-за которого ты промолчал в самый важный момент"
+        },
+        {
+          "en": "A winter when depression made simple mornings feel like climbing a mountain",
+          "ru": "Тяжёлую зиму, когда даже встать с постели утром казалось непосильной задачей"
+        },
+        {
+          "en": "The lingering resentment toward someone who never admitted any fault",
+          "ru": "Застарелую обиду на человека, который так и не признал свою вину"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-nostalgia-return",
+      "prompt": {
+        "en": "Which ordinary day from your past would you rather relive for 24 hours without changing anything?",
+        "ru": "Какой обычный день из прошлого ты бы хотел прожить ещё раз, ничего не меняя?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A slow summer Saturday at age nine with zero plans until dark",
+          "ru": "Длинную летнюю субботу в девять лет без всяких дел до самой темноты"
+        },
+        {
+          "en": "The last normal evening with your family before everyone grew up and scattered",
+          "ru": "Последний обычный вечер всей семьёй, пока все ещё жили под одной крышей"
+        },
+        {
+          "en": "Your first week at college or a new job when everything felt wide open",
+          "ru": "Первую неделю на новом этапе жизни, когда всё впереди казалось возможным"
+        },
+        {
+          "en": "A rainy Sunday spent doing nothing with a partner you loved early on",
+          "ru": "Дождливое воскресенье вдвоём в самом начале влюблённости, когда никуда не спешишь"
+        },
+        {
+          "en": "The day you got the news that a long, uncertain effort finally paid off",
+          "ru": "День, когда пришла весть, что твои долгие старания наконец окупились"
+        },
+        {
+          "en": "A noisy holiday dinner with relatives who are no longer at the table",
+          "ru": "Шумное семейное застолье с родными, которых уже нет за этим столом"
+        },
+        {
+          "en": "A random day in your teens walking home with headphones and no real bills",
+          "ru": "Обычный подростковый день по дороге домой в наушниках и без счетов за жильё"
+        },
+        {
+          "en": "The day after moving into your own place surrounded by half-empty boxes",
+          "ru": "Первый день в своём жилье среди неразобранных коробок и планов на будущее"
+        },
+        {
+          "en": "A spontaneous road trip day where the map went wrong and the detour saved it",
+          "ru": "День спонтанной поездки с друзьями, когда сбились с пути и нашли лучшее место"
+        },
+        {
+          "en": "A crisp autumn day in your twenties when you felt full of reckless hope",
+          "ru": "Ясный осенний день в двадцать с лишним лет, полный наивной и смелой надежды"
+        },
+        {
+          "en": "The last day of school before a long summer break with all your friends around",
+          "ru": "Последний учебный день перед длинными каникулами в компании всех друзей"
+        },
+        {
+          "en": "A quiet snow day when work closed and the whole street fell silent",
+          "ru": "Тихий снежный день, когда всё закрылось и вся улица замерла в покое"
+        },
+        {
+          "en": "Your first time seeing the ocean, mountains, or a foreign city up close",
+          "ru": "Тот самый день, когда ты впервые увидел море, горы или чужую страну вживую"
+        },
+        {
+          "en": "An unremarkable evening when an older mentor talked to you like an equal",
+          "ru": "Простой вечер, когда старший наставник впервые заговорил с тобой на равных"
+        },
+        {
+          "en": "The afternoon you finally forgave yourself after a brutal dry spell",
+          "ru": "День, когда ты наконец перестал себя грызть после долгой чёрной полосы"
+        },
+        {
+          "en": "A lazy beach or lake day with old friends before phones stole everyone's focus",
+          "ru": "Ленивый день у воды со старыми друзьями ещё до привычки залипать в телефоны"
+        },
+        {
+          "en": "The night you laughed so hard at a tiny kitchen table that your ribs hurt",
+          "ru": "Вечер на тесной кухне, когда ты смеялся до боли в животе"
+        },
+        {
+          "en": "A quiet workday where you felt completely absorbed and proud of what you made",
+          "ru": "Спокойный рабочий день в полном потоке, когда всё получалось само собой"
+        },
+        {
+          "en": "The morning you woke up in a foreign bed and smelled unfamiliar coffee outside",
+          "ru": "Утро в новом городе, когда за окном пахнет незнакомым кофе и другой жизнью"
+        },
+        {
+          "en": "A peaceful birthday where nobody threw a party, just good food and real warmth",
+          "ru": "Тихий день рождения без шума — только вкусный ужин и самые близкие рядом"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-hard-truth",
+      "prompt": {
+        "en": "Which uncomfortable personal truth would you rather uncover with 100% certainty?",
+        "ru": "Какую неудобную правду о себе и своей жизни ты готов узнать наверняка?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Whether your closest friends truly respect you when you aren't in the room",
+          "ru": "Искренне ли тебя уважают близкие друзья, когда тебя нет в комнате"
+        },
+        {
+          "en": "How much of your current career actually helps people versus just paying bills",
+          "ru": "Сколько в твоей работе реальной пользы людям, а сколько — просто платы за счета"
+        },
+        {
+          "en": "Which bad habit of yours hurts the people around you more than you admit",
+          "ru": "Какая твоя привычка ранит близких сильнее, чем ты готов признать"
+        },
+        {
+          "en": "Whether you are genuinely happy right now or just well-adapted to routine",
+          "ru": "Счастлив ли ты сейчас по-настоящему или просто привык к удобной колее"
+        },
+        {
+          "en": "Who in your life truly loves you versus who mostly loves what you do for them",
+          "ru": "Кто любит тебя самого, а кто — лишь удобство и пользу рядом с тобой"
+        },
+        {
+          "en": "How many of your goals belong to you versus your parents' expectations",
+          "ru": "Сколько твоих целей — действительно твои, а сколько — навязано ожиданиями семьи"
+        },
+        {
+          "en": "Whether you wasted a rare natural gift by choosing the safer road",
+          "ru": "Зарыл ли ты в землю редкий талант, выбрав более безопасную дорогу"
+        },
+        {
+          "en": "What your romantic partners honestly felt was the hardest part of loving you",
+          "ru": "Что для твоих партнёров на самом деле было самым трудным рядом с тобой"
+        },
+        {
+          "en": "How often fear wears the disguise of 'being practical' in your big decisions",
+          "ru": "Как часто обычный страх притворяется «здравым смыслом» в твоих решениях"
+        },
+        {
+          "en": "Whether someone you hurt years ago still carries scars you forgot about",
+          "ru": "Носит ли человек, которого ты обидел много лет назад, эту боль до сих пор"
+        },
+        {
+          "en": "How people actually feel five minutes after leaving a long talk with you",
+          "ru": "С каким чувством люди на самом деле уходят через пять минут после разговора с тобой"
+        },
+        {
+          "en": "Whether you are staying in your current city out of love or out of inertia",
+          "ru": "Держит ли тебя в нынешнем городе любовь к нему или обычная инерция"
+        },
+        {
+          "en": "How much time you actually lose every year to mindless scrolling and worry",
+          "ru": "Сколько живого времени у тебя каждый год съедают пустые ленты и тревоги"
+        },
+        {
+          "en": "Whether you treat strangers kinder than you treat the people waiting at home",
+          "ru": "Не бываешь ли ты с чужими людьми мягче и терпеливее, чем со своими дома"
+        },
+        {
+          "en": "Which grudge you claim to have forgiven that still quietly steers your choices",
+          "ru": "Какая давняя обида, про которую ты говоришь «забыл», до сих пор тобой управляет"
+        },
+        {
+          "en": "How clearly your younger self would recognize the person you became",
+          "ru": "Узнал бы тебя сегодняшний тот человек, которым ты был в пятнадцать лет"
+        },
+        {
+          "en": "Whether your pride cost you the one relationship that truly fit you",
+          "ru": "Не стоила ли тебе гордость тех самых отношений, которые были по-настоящему твоими"
+        },
+        {
+          "en": "How much of your stress comes from chasing things you don't even want",
+          "ru": "Сколько твоего выгорания вызвано погоней за тем, что тебе даже не нужно"
+        },
+        {
+          "en": "Whether you actually listen when loved ones talk or mostly wait for your turn",
+          "ru": "Слушаешь ли ты близких по-настоящему или просто ждёшь своей очереди сказать"
+        },
+        {
+          "en": "What the one honest sentence about your life would be if written by an outsider",
+          "ru": "Какой одной честной фразой сторонний наблюдатель описал бы твою жизнь сейчас"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-comforting-illusion",
+      "prompt": {
+        "en": "Which comforting belief would you rather keep even if it turned out to be false?",
+        "ru": "В какую утешительную мысль ты бы предпочёл верить, даже будь она неправдой?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "The idea that hard times always teach you something worth the pain",
+          "ru": "В то, что тяжёлые времена всегда дают урок, который стоит перенесённой боли"
+        },
+        {
+          "en": "The idea that everyone gets fair treatment in the end, one way or another",
+          "ru": "В то, что рано или поздно каждый всё равно получает по справедливости"
+        },
+        {
+          "en": "The idea that people you lost can still sense when you think of them",
+          "ru": "В то, что ушедшие близкие всё ещё чувствуют, когда о них тепло вспоминают"
+        },
+        {
+          "en": "The idea that the right people always stay if you love them steadily enough",
+          "ru": "В то, что свои люди обязательно остаются рядом, если любить их бережно"
+        },
+        {
+          "en": "The idea that honest effort eventually beats luck and connections",
+          "ru": "В то, что честный труд со временем всё равно перевешивает везение и связи"
+        },
+        {
+          "en": "The idea that your best, brightest years are still somewhere ahead of you",
+          "ru": "В то, что самые светлые годы твоей жизни всё ещё ждут впереди"
+        },
+        {
+          "en": "The idea that most strangers are fundamentally good once you get past fear",
+          "ru": "В то, что большинство людей в глубине души добрые, если убрать страх"
+        },
+        {
+          "en": "The idea that missed opportunities happened so something better could fit",
+          "ru": "В то, что закрытые двери отводили тебя ради чего-то более подходящего"
+        },
+        {
+          "en": "The idea that humans are slowly growing wiser and kinder across generations",
+          "ru": "В то, что человечество с каждым поколением становится чуть мудрее и мягче"
+        },
+        {
+          "en": "The idea that every person has at least one deep purpose they can find",
+          "ru": "В то, что у каждого человека есть хотя бы одно настоящее дело по душе"
+        },
+        {
+          "en": "The idea that quiet kindness ripples outward way further than you ever see",
+          "ru": "В то, что тихое добро расходится кругами гораздо дальше, чем мы замечаем"
+        },
+        {
+          "en": "The idea that forgiveness actually heals the person who did the hurting too",
+          "ru": "В то, что искреннее прощение способно изменить к лучшему даже того, кто обидел"
+        },
+        {
+          "en": "The idea that our memories keep people alive in a way that truly matters",
+          "ru": "В то, что наша память по-настоящему сохраняет людей живыми в этом мире"
+        },
+        {
+          "en": "The idea that true love doesn't fade into habit if two people stay attentive",
+          "ru": "В то, что настоящая любовь не гаснет в быту, если оба продолжают стараться"
+        },
+        {
+          "en": "The idea that it is never actually too late to start over completely",
+          "ru": "В то, что на самом деле никогда не поздно начать жизнь заново"
+        },
+        {
+          "en": "The idea that animals understand far more affection than we think they do",
+          "ru": "В то, что животные чувствуют нашу привязанность гораздо глубже, чем кажется"
+        },
+        {
+          "en": "The idea that most arguments fade into nothing when both sides finally calm down",
+          "ru": "В то, что почти любая ссора растворяется, стоит обоим просто остыть"
+        },
+        {
+          "en": "The idea that nothing you deeply loved ever truly leaves you empty-handed",
+          "ru": "В то, что ничто из того, что ты по-настоящему любил, не проходит бесследно"
+        },
+        {
+          "en": "The idea that suffering is never random and carries some quiet meaning",
+          "ru": "В то, что тяжёлые испытания не бывают совсем бессмысленной случайностью"
+        },
+        {
+          "en": "The idea that you still have plenty of time left to tell people you love them",
+          "ru": "В то, что у тебя ещё достаточно времени сказать близким всё самое важное"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-honesty-cost",
+      "prompt": {
+        "en": "About which part of your life would you rather always hear blunt honesty instead of polite kindness?",
+        "ru": "О какой стороне своей жизни ты всегда хочешь слышать прямую правду вместо вежливых недомолвок?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "How your creative projects actually land with real audiences",
+          "ru": "О том, как твои творческие работы на самом деле воспринимают люди"
+        },
+        {
+          "en": "Whether your behavior in close relationships pushes people away",
+          "ru": "О том, не отталкивает ли твоё поведение в близких отношениях людей рядом"
+        },
+        {
+          "en": "How strong your work reputation really is when raises get decided",
+          "ru": "О том, как на самом деле оценивают твою работу при повышении"
+        },
+        {
+          "en": "Whether a dream you've chased for years actually fits your strengths",
+          "ru": "О том, действительно ли давняя мечта подходит твоим сильным сторонам"
+        },
+        {
+          "en": "How your daily stress affects your kids, partner, or roommates",
+          "ru": "О том, как твой ежедневный стресс сказывается на тех, кто живёт рядом"
+        },
+        {
+          "en": "Whether your lifestyle and spending are quietly heading toward trouble",
+          "ru": "О том, не ведут ли твои привычки и траты к тихим проблемам впереди"
+        },
+        {
+          "en": "How people interpret your humor when you think you're just teasing",
+          "ru": "О том, как звучат твои шутки для других, когда тебе кажется, что это ерунда"
+        },
+        {
+          "en": "Whether you talk too much about yourself when friends need a listener",
+          "ru": "О том, не тянешь ли ты разговор на себя, когда другу просто нужно выговориться"
+        },
+        {
+          "en": "How trustworthy you seem when you promise things in a rush",
+          "ru": "О том, насколько надёжным ты выглядишь, когда раздаёшь обещания на бегу"
+        },
+        {
+          "en": "Whether your current partner genuinely fits who you are becoming",
+          "ru": "О том, подходит ли тебе нынешний партнёр на самом деле со стороны"
+        },
+        {
+          "en": "How much your anger scares people even when you feel justified",
+          "ru": "О том, как сильно пугает людей твоя резкость, даже когда ты прав"
+        },
+        {
+          "en": "Whether your health habits are catching up with you faster than you admit",
+          "ru": "О том, не догоняют ли тебя твои привычки со здоровьем быстрее, чем кажется"
+        },
+        {
+          "en": "How clearly you explain your ideas before blaming others for confusion",
+          "ru": "О том, понятно ли ты сам объясняешь мысли, прежде чем злиться на других"
+        },
+        {
+          "en": "Whether you give unsolicited advice when people just want warmth",
+          "ru": "О том, не лезешь ли ты с советами туда, где человеку просто нужно сочувствие"
+        },
+        {
+          "en": "How welcoming you really seem to newcomers in your friend group",
+          "ru": "О том, насколько открытым ты выглядишь для новичков в своей компании"
+        },
+        {
+          "en": "Whether an old apology you gave actually felt sincere to the person hurt",
+          "ru": "О том, звучали ли твои давние извинения искренне для того, кого ты обидел"
+        },
+        {
+          "en": "How reliable you are as a teammate when a project turns boring",
+          "ru": "О том, можно ли на тебя положиться в команде, когда задача становится скучной"
+        },
+        {
+          "en": "Whether your stubbornness looks like principle to you and ego to everyone else",
+          "ru": "О том, где твоя «принципиальность» со стороны выглядит как обычное упрямство"
+        },
+        {
+          "en": "How honestly you treat yourself when making excuses for staying stuck",
+          "ru": "О том, где ты явно обманываешь себя отговорками, чтобы ничего не менять"
+        },
+        {
+          "en": "Whether people invite you out of warmth or purely out of habit",
+          "ru": "О том, зовут ли тебя в компанию по-настоящему с теплом или просто по привычке"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-trade-for-peace",
+      "prompt": {
+        "en": "Which constant chase would you rather walk away from in exchange for everyday calm?",
+        "ru": "Какую бесконечную гонку ты бы скорее оставил ради спокойной жизни каждый день?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Chasing a bigger job title every two years just to feel ahead",
+          "ru": "Погоню за новой должностью каждые два года просто ради ощущения роста"
+        },
+        {
+          "en": "Trying to stay impressive and interesting on social media",
+          "ru": "Попытки выглядеть ярким и успешным в соцсетях"
+        },
+        {
+          "en": "Comparing your timeline to wealthier peers from school",
+          "ru": "Привычку сравнивать свою жизнь с более богатыми одноклассниками"
+        },
+        {
+          "en": "Trying to win every argument online or at family dinners",
+          "ru": "Желание обязательно доказать свою правоту в спорах в сети и за столом"
+        },
+        {
+          "en": "Chasing five side hustles instead of letting evenings actually rest",
+          "ru": "Гонку за дополнительными подработками вместо нормального отдыха по вечерам"
+        },
+        {
+          "en": "Trying to keep everyone in your extended family happy with your choices",
+          "ru": "Попытки угодить всем родственникам своими жизненными решениями"
+        },
+        {
+          "en": "Buying nicer things every raise just so nobody thinks you're falling behind",
+          "ru": "Покупку всё более дорогих вещей ради того, чтобы не отставать от других"
+        },
+        {
+          "en": "Trying to optimize every hour of sleep, diet, and productivity",
+          "ru": "Попытки превратить каждый час сна, еды и отдыха в систему эффективности"
+        },
+        {
+          "en": "Chasing recognition from distant strangers who don't even know your name",
+          "ru": "Охоту за одобрением чужих людей, которым нет до тебя настоящего дела"
+        },
+        {
+          "en": "Trying to turn every quiet creative joy into a paying brand",
+          "ru": "Желание превратить каждое тихое увлечение в способ заработка"
+        },
+        {
+          "en": "Keeping up with every news cycle and global crisis every hour",
+          "ru": "Привычку ежечасно следить за каждой тревогой в новостях"
+        },
+        {
+          "en": "Trying to prove an old doubter wrong years after they forgot you",
+          "ru": "Желание доказать что-то человеку, который давно о тебе забыл"
+        },
+        {
+          "en": "Chasing dramatic, breathless romance instead of steady affection",
+          "ru": "Погоню за острыми качелями в любви вместо спокойной надёжной близости"
+        },
+        {
+          "en": "Trying to look fearless and put-together when you actually need help",
+          "ru": "Попытку всегда казаться сильным и собранным, когда на самом деле нужна помощь"
+        },
+        {
+          "en": "Maintaining fifty lukewarm friendships out of polite obligation",
+          "ru": "Поддержание десятков пустых знакомств только из вежливости"
+        },
+        {
+          "en": "Chasing big expensive vacations while hating every ordinary Monday",
+          "ru": "Погоню за редкими дорогими отпусками при ненависти к обычным будням"
+        },
+        {
+          "en": "Trying to read, watch, and experience everything trending before it fades",
+          "ru": "Гонку за всеми новинками, чтобы не чувствовать себя выпавшим из повестки"
+        },
+        {
+          "en": "Chasing perfection on small details nobody else would ever notice",
+          "ru": "Вылизывание мелких деталей, которые всё равно никто кроме тебя не заметит"
+        },
+        {
+          "en": "Trying to fix people who never once asked to change",
+          "ru": "Попытки спасти и переделать людей, которые сами об этом не просили"
+        },
+        {
+          "en": "Chasing some magical future milestone before letting yourself relax today",
+          "ru": "Ожидание большого рубежа в будущем, до которого нельзя позволить себе выдохнуть"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-ambition-price",
+      "prompt": {
+        "en": "What hard sacrifice feels most worth paying for work you truly believe in?",
+        "ru": "Какую цену ты готов заплатить ради дела, в которое по-настоящему веришь?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Living modestly in a tiny apartment for five years while building from scratch",
+          "ru": "Пять лет скромной жизни в маленькой квартире на старте с нуля"
+        },
+        {
+          "en": "Giving up weekend trips and nights out for two focused years",
+          "ru": "Отказ от вечеринок и поездок по выходным на два года плотной работы"
+        },
+        {
+          "en": "Being misunderstood or mocked by family who want a safer path for you",
+          "ru": "Непонимание со стороны близких, которые хотят для тебя более надёжной дороги"
+        },
+        {
+          "en": "Starting at the very bottom as an unknown beginner in your thirties",
+          "ru": "Старт с самой нижней ступени новичком после тридцати лет"
+        },
+        {
+          "en": "Working silently for years before anyone notices or pays you well",
+          "ru": "Долгие годы тихого труда до первого признания и нормального дохода"
+        },
+        {
+          "en": "Moving to an unfamiliar city far from lifelong comforts for the right team",
+          "ru": "Переезд в чужой город вдали от привычного уюта ради сильной команды"
+        },
+        {
+          "en": "Letting someone else take the public spotlight while you build the core thing",
+          "ru": "Готовность отдать внешнюю славу другому, пока ты строишь саму суть дела"
+        },
+        {
+          "en": "Enduring dozens of blunt rejections without letting bitterness sink in",
+          "ru": "Десятки холодных отказов подряд без потери веры в то, что делаешь"
+        },
+        {
+          "en": "Leaving a prestigious, comfortable title behind and losing instant respect",
+          "ru": "Отказ от громкой должности, который лишает мгновенного уважения в глазах людей"
+        },
+        {
+          "en": "Putting off buying a house or nice car until your late thirties",
+          "ru": "Отложенную покупку своего жилья и дорогих вещей ради вложений в дело"
+        },
+        {
+          "en": "Losing casual friendships that only existed around your old routine",
+          "ru": "Потерю поверхностных связей, которые держались только на прежней рутине"
+        },
+        {
+          "en": "Spending savings you worked years to build on one honest attempt",
+          "ru": "Вложение накоплений нескольких лет в одну честную попытку"
+        },
+        {
+          "en": "Doing boring administrative chores half the week to keep the mission alive",
+          "ru": "Скучную бумажную рутину половину недели ради того, чтобы проект жил"
+        },
+        {
+          "en": "Admitting publicly when early versions fail and starting over smarter",
+          "ru": "Публичное признание первых провалов ради более точной второй попытки"
+        },
+        {
+          "en": "Having unpredictable income that rises and drops with every season",
+          "ru": "Неровный доход, который то радует, то заставляет ужиматься по сезонам"
+        },
+        {
+          "en": "Cutting screen time, gaming, and passive entertainment down to near zero",
+          "ru": "Сокращение сериалов, игр и пустых развлечений почти до нуля"
+        },
+        {
+          "en": "Taking full blame privately when things break so your small team keeps going",
+          "ru": "Принятие ответственности за сбои на себя, чтобы маленькая команда не рассыпалась"
+        },
+        {
+          "en": "Waiting longer to settle down until your foundation actually feels real",
+          "ru": "Более поздний шаг к тихой семейной оседлости ради крепкого фундамента"
+        },
+        {
+          "en": "Turning down lucrative side offers that drift slightly away from your values",
+          "ru": "Отказ от выгодных заказов, которые уводят в сторону от главного смысла"
+        },
+        {
+          "en": "Waking up an hour earlier every single morning before the rest of life demands you",
+          "ru": "Ежедневный подъём на час раньше остальных ради своего дела"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-simple-life",
+      "prompt": {
+        "en": "Which vision of a quiet, grounded life appeals to you most?",
+        "ru": "Какой вариант простой и спокойной жизни тебе ближе всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A small house near cold pine woods where seasons set the pace",
+          "ru": "Небольшой дом у хвойного леса, где ритм задаёт смена времён года"
+        },
+        {
+          "en": "Running a tiny neighborhood café or bakery where you know every regular",
+          "ru": "Крошечная районная пекарня или кофейня, где знаешь каждого гостя по имени"
+        },
+        {
+          "en": "Working four calm days a week at a job you forget the minute you clock out",
+          "ru": "Четыре спокойных рабочих дня в неделю на работе, о которой забываешь за порогом"
+        },
+        {
+          "en": "Living in a walkable old city with great bread, parks, and no car needed",
+          "ru": "Жизнь в пешем старом городе с парками и пекарнями, где совсем не нужна машина"
+        },
+        {
+          "en": "Teaching a practical craft to local kids with long quiet summers off",
+          "ru": "Преподавание прикладного ремесла подросткам с длинным тихим летом на отдых"
+        },
+        {
+          "en": "Restoring old furniture or bikes slowly in a bright garage on your own schedule",
+          "ru": "Неспешная реставрация старой мебели или велосипедов в светлой мастерской"
+        },
+        {
+          "en": "A coastal town where morning walks by the water start every single day",
+          "ru": "Городок у моря, где каждый день начинается с неспешной прогулки вдоль воды"
+        },
+        {
+          "en": "Tending a serious backyard vegetable garden and sharing extra crates with neighbors",
+          "ru": "Большой огород у дома и привычка делиться лишним урожаем с соседями"
+        },
+        {
+          "en": "Working in a quiet public library helping curious people find good books",
+          "ru": "Спокойная работа в библиотеке, где помогаешь людям находить нужные книги"
+        },
+        {
+          "en": "Living in a sunny village with two dogs, long walks, and zero rush",
+          "ru": "Жизнь в солнечном посёлке с парой собак, долгими прогулками и без суеты"
+        },
+        {
+          "en": "Hosting simple weekly potluck dinners for six close friends all year long",
+          "ru": "Простые еженедельные ужины вскладчину для шести близких друзей круглый год"
+        },
+        {
+          "en": "Doing steady remote work from a peaceful mountain town with crisp air",
+          "ru": "Ровная удалённая работа из тихого горного городка с чистым воздухом"
+        },
+        {
+          "en": "Caring for rescue animals on a modest piece of land with plenty of space",
+          "ru": "Забота о спасённых животных на скромном участке вдали от городской тесноты"
+        },
+        {
+          "en": "Driving a regional bookmobile or helping rural communities stay connected",
+          "ru": "Работа на выездной библиотеке или в службе поддержки небольших деревень"
+        },
+        {
+          "en": "Living cleanly out of two suitcases, renting modest rooms in quiet places",
+          "ru": "Лёгкая жизнь с двумя чемоданами в скромных тихих уголках разных стран"
+        },
+        {
+          "en": "Working early mornings at a flower market and having every afternoon completely open",
+          "ru": "Ранняя работа на цветочном рынке, чтобы весь день после обеда был свободен"
+        },
+        {
+          "en": "Living in a multi-generational home where meals are shared and chores feel lighter",
+          "ru": "Тёплый дом на несколько поколений, где готовят вместе и делят заботы пополам"
+        },
+        {
+          "en": "Maintaining trails in a national park and knowing every bend by heart",
+          "ru": "Уход за тропами в заповеднике, где знаешь наизусть каждый поворот"
+        },
+        {
+          "en": "Writing quiet essays in the morning and cooking slow dinners for family at night",
+          "ru": "Спокойные тексты по утрам и долгий семейный ужин без спешки по вечерам"
+        },
+        {
+          "en": "A modest apartment near family where Sunday afternoons always smell like fresh soup",
+          "ru": "Скромная квартира рядом с родными, где по воскресеньям всегда пахнет домашней едой"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-friendship-test",
+      "prompt": {
+        "en": "If you had to make one painful choice in a close friendship, which would you rather do?",
+        "ru": "Какой непростой шаг в близкой дружбе тебе проще сделать, если иначе никак?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Tell a close friend their partner is treating them unfairly behind closed doors",
+          "ru": "Сказать близкому другу, что его партнёр ведёт себя с ним несправедливо"
+        },
+        {
+          "en": "Admit openly you no longer enjoy spending time together and need space",
+          "ru": "Честно признаться, что общение стало тяжёлым и тебе нужна пауза"
+        },
+        {
+          "en": "Turn down a friend's request to lie for them in a serious work or legal spot",
+          "ru": "Отказать другу в просьбе соврать за него в серьёзной рабочей ситуации"
+        },
+        {
+          "en": "Forgive a friend who betrayed your secret once because you value twenty years together",
+          "ru": "Простить друга, выдавшего твой секрет один раз, ради двадцати лет дружбы"
+        },
+        {
+          "en": "Cut ties completely after watching them repeatedly hurt people who trust them",
+          "ru": "Полностью прекратить общение, видя, как он раз за разом ранит близких"
+        },
+        {
+          "en": "Refuse to lend money again to a dear friend who refuses to change their habits",
+          "ru": "Отказать в деньгах близкому другу, который снова не меняет своих привычек"
+        },
+        {
+          "en": "Stay silent about a harmless mistake they made just to spare them extra shame",
+          "ru": "Промолчать о его нелепой ошибке, чтобы не добивать лишним стыдом"
+        },
+        {
+          "en": "Challenge a lifelong friend sharply when their jokes cross into cruelty",
+          "ru": "Жёстко остановить давнего друга, когда его шутки переходят в жестокость"
+        },
+        {
+          "en": "Accept being the friend who always reaches out first so the bond survives",
+          "ru": "Смириться с ролью того, кто всегда пишет первым, лишь бы дружба не умерла"
+        },
+        {
+          "en": "Walk away from a whole friend group because staying means tolerating someone toxic",
+          "ru": "Уйти из всей компании, потому что оставаться — значит терпеть токсичного человека"
+        },
+        {
+          "en": "Tell a struggling friend they are blaming everyone else instead of taking action",
+          "ru": "Прямо сказать уставшему другу, что он винит всех вокруг вместо шага вперёд"
+        },
+        {
+          "en": "Miss a huge personal career break to sit beside a friend during a crisis",
+          "ru": "Пропустить важный карьерный шанс, чтобы остаться рядом с другом в беде"
+        },
+        {
+          "en": "Let an old friend borrow your professional name even knowing they are sloppy",
+          "ru": "Поручиться своей репутацией за давнего друга, зная, что он бывает небрежен"
+        },
+        {
+          "en": "Say no to being in their wedding because you truly don't support the match",
+          "ru": "Отказаться от важной роли на их свадьбе, потому что не веришь в этот союз"
+        },
+        {
+          "en": "Apologize first after a huge fight even when both of you were equally wrong",
+          "ru": "Попросить прощения первым после крупной ссоры, хотя виноваты были оба"
+        },
+        {
+          "en": "Stop keeping secrets between two close friends and tell them to talk directly",
+          "ru": "Отказаться быть передатчиком обид между двумя друзьями и свести их лицом к лицу"
+        },
+        {
+          "en": "Tell an old friend their constant complaints are draining everyone around them",
+          "ru": "Честно сказать другу, что его бесконечные жалобы выматывают всех вокруг"
+        },
+        {
+          "en": "Let a distant friend skip your hardest months and still welcome them warmly later",
+          "ru": "Не таить зла на друга, который пропал в твои трудные месяцы, и принять позже"
+        },
+        {
+          "en": "Stand by a friend during an embarrassing public scandal while checking facts privately",
+          "ru": "Поддержать друга в разгар постыдного скандала, разбираясь в деталях наедине"
+        },
+        {
+          "en": "Own up to talking poorly about them behind their back and accept whatever follows",
+          "ru": "Признаться другу, что когда-то плохо говорил о нём за спиной, и принять любой итог"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-growth-over-loyalty",
+      "prompt": {
+        "en": "Which unavoidable cost of outgrowing your old life is easiest for you to accept?",
+        "ru": "Какую неизбежную цену перемен в себе тебе проще всего принять?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Holiday dinners where you quietly smile instead of debating old beliefs",
+          "ru": "Праздничные ужины, на которых просто улыбаешься вместо споров о старых взглядах"
+        },
+        {
+          "en": "Old friends joking that you've 'changed' in a slightly hurt voice",
+          "ru": "Подколки старых друзей с лёгкой обидой, что ты «совсем стал другим»"
+        },
+        {
+          "en": "A stretch of genuine loneliness between leaving old crowds and finding new ones",
+          "ru": "Полосу одиночества между выходом из старого круга и поиском новых людей"
+        },
+        {
+          "en": "Realizing your favorite books, music, or heroes from ten years ago feel shallow now",
+          "ru": "Осознание, что любимые книги и кумиры десятилетней давности теперь кажутся мелкими"
+        },
+        {
+          "en": "Seeing childhood friendships shrink down to polite birthday texts",
+          "ru": "Превращение тесной детской дружбы в дежурные поздравления раз в год"
+        },
+        {
+          "en": "Explaining new life choices to parents who still picture you at nineteen",
+          "ru": "Необходимость заново объяснять свои решения родным, которые видят тебя девятнадцатилетним"
+        },
+        {
+          "en": "Feeling like a stranger whenever you visit the hometown you once loved",
+          "ru": "Чувство чужака каждый раз, когда приезжаешь в некогда родной город"
+        },
+        {
+          "en": "Walking away from sunk years in a degree or job that no longer fits",
+          "ru": "Отказ от потраченных лет на диплом или профессию, которые больше не твои"
+        },
+        {
+          "en": "Letting people keep an outdated impression of you without rushing to correct them",
+          "ru": "Спокойное принятие того, что кто-то помнит тебя прежним и не знает нового"
+        },
+        {
+          "en": "Paying for hard self-honesty with a few months of deep restlessness",
+          "ru": "Несколько беспокойных месяцев в обмен на честность перед самим собой"
+        },
+        {
+          "en": "Outgrowing inside jokes that used to make your stomach hurt from laughing",
+          "ru": "Потерю былого смеха над старыми шутками, которые раньше казались гениальными"
+        },
+        {
+          "en": "Being called selfish once you finally stop rescuing everyone else first",
+          "ru": "Упрёки в эгоизме в тот момент, когда перестаёшь спасать всех в ущерб себе"
+        },
+        {
+          "en": "Starting conversations from scratch in a new place where nobody knows your story",
+          "ru": "Необходимость знакомиться с нуля там, где никто не знает твоей истории"
+        },
+        {
+          "en": "Admitting old dreams you bragged about no longer actually sound good to you",
+          "ru": "Признание, что прежние громкие мечты больше не радуют тебя самого"
+        },
+        {
+          "en": "Choosing quieter Friday nights even if old friends think you turned boring",
+          "ru": "Выбор тихих пятниц дома, даже если старая компания считает тебя скучным"
+        },
+        {
+          "en": "Letting go of bitterness toward people who couldn't grow alongside you",
+          "ru": "Прощание с обидой на тех, кто просто не захотел меняться вместе с тобой"
+        },
+        {
+          "en": "Feeling slightly clumsy as a beginner again after years of being the expert",
+          "ru": "Неловкость новичка после долгих лет в роли опытного и уверенного профи"
+        },
+        {
+          "en": "Separating loving your family from following their blueprint for adulthood",
+          "ru": "Умение любить свою семью, но жить совсем не по её сценарию"
+        },
+        {
+          "en": "Closing down an old social identity even when people still clap for it",
+          "ru": "Отказ от старой роли в компании, хотя люди всё ещё ждут её от тебя"
+        },
+        {
+          "en": "Accepting that peace often feels weirdly quiet right after chaos stops",
+          "ru": "Привыкание к тому, что покой поначалу кажется пустым после долгой суеты"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-friend-unspoken",
+      "prompt": {
+        "en": "Which unspoken rule would you rather share with your closest circle?",
+        "ru": "Какое негласное правило тебе важнее всего иметь в кругу близких друзей?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Picking up right where you left off after months of silence with zero guilt",
+          "ru": "Возвращаться в тёплый разговор после месяцев молчания без упрёков и обид"
+        },
+        {
+          "en": "Saying 'I'm too drained to socialize tonight' and being met with warmth, not pressure",
+          "ru": "Спокойно говорить «сегодня нет сил видеться» и встречать тепло, а не давление"
+        },
+        {
+          "en": "Calling each other out gently when someone starts making self-defeating excuses",
+          "ru": "Мягко возвращать друг друга в реальность, когда кто-то ищет себе оправдания"
+        },
+        {
+          "en": "Never quietly competing over salaries, apartments, or relationship milestones",
+          "ru": "Никогда не меряться втайне зарплатами, жильём или статусом отношений"
+        },
+        {
+          "en": "Celebrating weird new beginnings honestly before anyone knows if they'll work",
+          "ru": "Искренне радоваться смелым начинаниям друга, пока успех ещё совсем не гарантирован"
+        },
+        {
+          "en": "Saying clearly 'Do you want advice right now, or do you just need to vent?'",
+          "ru": "Сразу уточнять в трудную минуту: нужен совет или просто выговориться"
+        },
+        {
+          "en": "Never sharing each other's vulnerable stories as party entertainment later",
+          "ru": "Никогда не превращать чужие уязвимые признания в забавную байку для компании"
+        },
+        {
+          "en": "Paying quietly when a friend is broke this month without making a speech about it",
+          "ru": "Спокойно закрыть счёт за друга в трудный месяц без лишних разговоров и долга"
+        },
+        {
+          "en": "Defending each other's name automatically when someone gossips behind closed doors",
+          "ru": "Всегда останавливать сплетни за спиной, не давая полоскать имя друга"
+        },
+        {
+          "en": "Admitting openly when you're hurt instead of disappearing into passive silence",
+          "ru": "Говорить прямо, если стало обидно, вместо молчаливого холода и догадок"
+        },
+        {
+          "en": "Leaving phones face down during meals so the time together actually feels real",
+          "ru": "Убирать телефоны экраном вниз за общим столом, чтобы быть по-настоящему рядом"
+        },
+        {
+          "en": "Welcoming a friend's partner warmly unless there's genuine mistreatment",
+          "ru": "Тепло принимать партнёра друга без ревности, пока там нет настоящего вреда"
+        },
+        {
+          "en": "Showing up for unglamorous things like hospital rides and apartment moves",
+          "ru": "Приходить на выручку в скучных и тяжёлых делах — от переезда до поездки в больницу"
+        },
+        {
+          "en": "Never holding who texts first as a scoreboard of who cares more",
+          "ru": "Не вести счёт, кто написал первым, как доказательство того, кому важнее"
+        },
+        {
+          "en": "Letting people outgrow old versions of themselves without mocking their new phase",
+          "ru": "Позволять друг другу меняться и не высмеивать новые увлечения старыми ярлыками"
+        },
+        {
+          "en": "Checking in one week after a crisis passes, when everyone else has already moved on",
+          "ru": "Писать и заходить через неделю после беды, когда все остальные уже забыли"
+        },
+        {
+          "en": "Sharing honest money realities so nobody goes broke trying to split fancy bills",
+          "ru": "Честно говорить о бюджете, чтобы никто не тратил последнее ради общего счёта"
+        },
+        {
+          "en": "Asking permission before bringing uninvited extras to a small catch-up",
+          "ru": "Спрашивать заранее, прежде чем приводить посторонних на встречу для своих"
+        },
+        {
+          "en": "Giving blunt feedback in private while cheering loudly in public",
+          "ru": "Разбирать слабые места с глазу на глаз, а поддерживать громко и на людях"
+        },
+        {
+          "en": "Keeping small reliable rituals alive—like Sunday walks or yearly summer dinners",
+          "ru": "Беречь простые общие традиции вроде воскресной прогулки или летнего ужина"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-ai-creativity",
+      "prompt": {
+        "en": "If AI could generate brilliant work in seconds, which human craft would you keep strictly human?",
+        "ru": "Если бы нейросети могли за секунду создать что угодно идеально, что бы ты всё равно оставил только людям?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Songs written out of real heartbreak and played slightly imperfectly live",
+          "ru": "Песни, рождённые из настоящей боли и спетые вживую неидеальным голосом"
+        },
+        {
+          "en": "Handwritten birthday cards, love letters, and messy personal apologies",
+          "ru": "Бумажные открытки, любовные письма и сбивчивые искренние извинения"
+        },
+        {
+          "en": "Made-up bedtime stories invented on the spot by tired parents",
+          "ru": "Сказки на ночь, которые уставшие родители придумывают для детей на ходу"
+        },
+        {
+          "en": "Novels shaped by someone who actually lived through the doubts on the page",
+          "ru": "Книги, написанные человеком, который сам прожил эти сомнения"
+        },
+        {
+          "en": "Stand-up comedy built from genuine human embarrassment and timing",
+          "ru": "Юмор и стендап, выросшие из настоящих неловких историй из жизни"
+        },
+        {
+          "en": "Pottery, woodwork, and clothes carrying tiny visible marks of human hands",
+          "ru": "Керамику, резьбу и одежду с живыми мелкими неровностями человеческих рук"
+        },
+        {
+          "en": "Independent films directed from stubborn personal obsession",
+          "ru": "Авторское кино, снятое упрямыми людьми из личного опыта и переживаний"
+        },
+        {
+          "en": "Home recipes passed down and tweaked by memory over three generations",
+          "ru": "Семейные рецепты, которые менялись на глаз в трёх поколениях"
+        },
+        {
+          "en": "Eulogies and wedding toasts spoken with shaky voices from real memories",
+          "ru": "Свадебные тосты и прощальные речи, сказанные дрожащим от чувств голосом"
+        },
+        {
+          "en": "Paintings where every brush layer shows someone changed their mind halfway",
+          "ru": "Картины, в мазках которых видно, как автор искал решение и ошибался"
+        },
+        {
+          "en": "Personal journals and essays wrestling honestly with aging and doubt",
+          "ru": "Личные дневники и эссе о взрослении, сомнениях и принятии себя"
+        },
+        {
+          "en": "Community theater plays put on in small towns for proud neighbors",
+          "ru": "Спектакли небольших театров, куда приходят соседи и родные"
+        },
+        {
+          "en": "Children's finger paintings and crooked clay mugs taped to refrigerators",
+          "ru": "Кривые детские рисунки и глиняные кружки, стоящие на полке дома"
+        },
+        {
+          "en": "Investigative journalism dug up through months of stubborn human phone calls",
+          "ru": "Журналистские расследования, добытые месяцами упорных разговоров с людьми"
+        },
+        {
+          "en": "Architectural homes shaped around how real sunlight hits a family table",
+          "ru": "Архитектуру жилых домов, придуманную ради живого света на семейном столе"
+        },
+        {
+          "en": "Documentary photos taken because a photographer stood in the rain waiting",
+          "ru": "Живую фотографию, ради которой человек часами мок под дождём в ожидании кадра"
+        },
+        {
+          "en": "Poetry written slowly in notebooks by teenagers trying to understand life",
+          "ru": "Стихи в тетрадях, в которых молодые люди пытаются разобраться со своей душой"
+        },
+        {
+          "en": "Quiet gardens planted by hand over decades to outlast their owners",
+          "ru": "Сады, которые человек высаживал своими руками десятилетиями на радость потомкам"
+        },
+        {
+          "en": "Choirs and folk songs sung together purely so voices blend in one room",
+          "ru": "Живое хоровое пение ради того, чтобы голоса звучали вместе в одной комнате"
+        },
+        {
+          "en": "Small gifts knitted, baked, or built slowly by a friend who knows your taste",
+          "ru": "Маленькие подарки, связанные, испечённые или сделанные руками близкого человека"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-ai-border",
+      "prompt": {
+        "en": "Where would you draw a hard line that AI may never cross in your personal life?",
+        "ru": "Где бы ты провёл жёсткую границу, за которую никогда не пустишь ИИ в личной жизни?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Comforting a grieving friend or family member on your behalf",
+          "ru": "Утешение горюющего друга или родного человека вместо твоего живого участия"
+        },
+        {
+          "en": "Writing romantic messages, vows, or sincere apologies to someone you love",
+          "ru": "Составление любовных сообщений, клятв и искренних извинений любимому человеку"
+        },
+        {
+          "en": "Raising, entertaining, or acting as a main companion for young children",
+          "ru": "Воспитание, ежедневное общение и роль главного собеседника для маленьких детей"
+        },
+        {
+          "en": "Deciding who deserves forgiveness, parole, or a second chance in life",
+          "ru": "Решение вопроса о том, кто заслуживает прощения или второго шанса в жизни"
+        },
+        {
+          "en": "Making the final call on end-of-life care for someone you love",
+          "ru": "Принятие решений о лечении и уходе в последние дни жизни близкого"
+        },
+        {
+          "en": "Recording a simulated voice or avatar of relatives who passed away",
+          "ru": "Создание цифровой копии голоса или образа ушедших родственников"
+        },
+        {
+          "en": "Telling you which friends to drop or which partner to marry based on scores",
+          "ru": "Отбор друзей и выбор спутника жизни по сухим баллам совместимости"
+        },
+        {
+          "en": "Listening privately to your bedroom, kitchen fights, or family secrets",
+          "ru": "Постоянное прослушивание домашних разговоров, ссор и семейных тайн"
+        },
+        {
+          "en": "Choosing what news, books, and beliefs you get fed every morning",
+          "ru": "Скрытый отбор всех новостей, книг и взглядов, которые ты видишь утром"
+        },
+        {
+          "en": "Grading your children's personal essays about grief, fear, or identity",
+          "ru": "Оценка личных школьных сочинений о переживаниях, страхах и взрослении"
+        },
+        {
+          "en": "Negotiating peace during a painful family conflict instead of talking face to face",
+          "ru": "Посредничество в тяжёлой семейной ссоре вместо живого разговора лицом к лицу"
+        },
+        {
+          "en": "Replacing live visits to lonely elderly parents with cheerful automated calls",
+          "ru": "Подмена живых визитов к пожилым родителям вежливыми звонками автоответчика"
+        },
+        {
+          "en": "Monitoring your daily mood and flagging 'unproductive' sadness to employers",
+          "ru": "Отслеживание настроения и отчёты работодателю о твоей спадающей бодрости"
+        },
+        {
+          "en": "Deciding what counts as healthy grieving time after losing someone",
+          "ru": "Оценка того, сколько времени тебе положено горевать после утраты"
+        },
+        {
+          "en": "Running therapy sessions where nobody human actually carries your story",
+          "ru": "Психологическая помощь без живого человека, который по-настоящему слышит боль"
+        },
+        {
+          "en": "Generating fake flattering photos of your body and daily life for others",
+          "ru": "Приукрашенные поддельные фото твоей внешности и жизни для окружающих"
+        },
+        {
+          "en": "Rejecting job applicants or rental tenants without a human ever reading their note",
+          "ru": "Отказ людям в работе или жилье вслепую без участия живого взгляда"
+        },
+        {
+          "en": "Managing your private journal and summarizing your feelings into bullet points",
+          "ru": "Разбор твоего личного дневника с выжимкой чувств в сухие пункты списка"
+        },
+        {
+          "en": "Teaching your kids morality and empathy before real adults model it",
+          "ru": "Объяснение детям добра и сочувствия раньше, чем это покажут живые взрослые"
+        },
+        {
+          "en": "Answering condolences or heartfelt thank-you notes sent by real people",
+          "ru": "Ответы от твоего имени на соболезнования и тёплые письма живых людей"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-human-purpose-ai",
+      "prompt": {
+        "en": "If AI handled all basic work and everyone had guaranteed income, what would you rather spend your days doing?",
+        "ru": "Если бы ИИ забрал всю рутину, а деньги на жизнь уже были у всех, что бы ты выбрал делать каждый день?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Mastering one slow physical craft like woodworking, ceramics, or tailoring",
+          "ru": "Осваивать неспешное ручное ремесло вроде столярного дела, лепки или шитья"
+        },
+        {
+          "en": "Planting native forests and restoring damaged rivers in your region",
+          "ru": "Высаживать леса и восстанавливать обмелевшие реки в родных краях"
+        },
+        {
+          "en": "Teaching neighborhood kids practical skills like cooking, gardening, and bike repair",
+          "ru": "Учить местных детей живым навыкам — от готовки и садоводства до ремонта"
+        },
+        {
+          "en": "Studying history, science, and languages purely out of endless curiosity",
+          "ru": "Изучать историю, науку и языки просто ради живого интереса без экзаменов"
+        },
+        {
+          "en": "Cooking generous daily meals for neighbors, elderly locals, and close friends",
+          "ru": "Готовить тёплые домашние обеды для соседей, пожилых людей и друзей"
+        },
+        {
+          "en": "Spending slow afternoons sitting with lonely older folks and recording their stories",
+          "ru": "Приходить к одиноким старикам и записывать их воспоминания о прошлой жизни"
+        },
+        {
+          "en": "Walking long trails across continents without checking watches or calendars",
+          "ru": "Ходить пешком по длинным маршрутам разных стран, забыв про часы и календарь"
+        },
+        {
+          "en": "Building small community spaces like repair cafés, tool libraries, and gardens",
+          "ru": "Создавать соседские мастерские, общие сады и клубы обмена инструментами"
+        },
+        {
+          "en": "Playing acoustic music with friends simply because a room sounds better full of sound",
+          "ru": "Играть живую музыку с друзьями просто ради радости от звука в одной комнате"
+        },
+        {
+          "en": "Writing long, honest essays and books nobody needs to buy or market",
+          "ru": "Писать честные книги и заметки, которые не нужно никому продавать и продвигать"
+        },
+        {
+          "en": "Caring for injured wildlife and running a quiet shelter out in the hills",
+          "ru": "Выхаживать раненых зверей и держать тихий приют на краю леса"
+        },
+        {
+          "en": "Organizing neighborhood street dinners, movie nights, and amateur sports leagues",
+          "ru": "Устраивать дворовые ужины, вечерние кинопоказы и любительские турниры"
+        },
+        {
+          "en": "Restoring crumbling old buildings and hand-painted signs in small towns",
+          "ru": "Бережно восстанавливать старые дома и вывески в забытых городках"
+        },
+        {
+          "en": "Training patiently for hard physical feats like open-water swimming or mountain hikes",
+          "ru": "Спокойно готовиться к большим походам в горы или заплывам на открытой воде"
+        },
+        {
+          "en": "Baking proper sourdough bread every morning and giving half the loaves away",
+          "ru": "Печь настоящий хлеб каждое утро и раздавать половину буханок соседям"
+        },
+        {
+          "en": "Helping young people figure out what kind of human life actually suits them",
+          "ru": "Помогать молодым людям искать свой путь без гонки за чужими мерками"
+        },
+        {
+          "en": "Drawing, painting, and sketching ordinary street corners purely to notice life closer",
+          "ru": "Рисовать с натуры обычные дворы и прохожих, чтобы внимательнее видеть мир"
+        },
+        {
+          "en": "Breeding heirloom seeds and preserving weird forgotten fruit varieties",
+          "ru": "Собирать старые сорта семян и сохранять редкие забытые растения"
+        },
+        {
+          "en": "Mediating neighborhood disagreements kindly before small fights turn bitter",
+          "ru": "Помогать людям договариваться мирно до того, как мелкие споры перерастут во вражду"
+        },
+        {
+          "en": "Raising a big loud family with enough unhurried time to be there for every small moment",
+          "ru": "Растить большую семью, успевая проживать рядом с детьми каждый обычный день"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-second-chance-redo",
+      "prompt": {
+        "en": "Which turning point would you rather get one clean second chance at?",
+        "ru": "Какой поворотный момент в жизни ты бы скорее переиграл со второго дубля?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "The moment you quit a hobby or skill just because you looked clumsy at first",
+          "ru": "Момент, когда ты бросил любимое дело только из страха показаться смешным новичком"
+        },
+        {
+          "en": "A stubborn argument where pride kept you from saying sorry right away",
+          "ru": "Упрямую ссору, в которой гордость помешала тебе извиниться сразу"
+        },
+        {
+          "en": "Picking the safe, practical college path over the weird one that actually lit you up",
+          "ru": "Выбор «надёжной» специальности вместо той, от которой правда горели глаза"
+        },
+        {
+          "en": "A quiet goodbye at an airport or doorway where you held back what you felt",
+          "ru": "Прощание на пороге или вокзале, когда ты побоялся сказать главное"
+        },
+        {
+          "en": "Staying silent when a friend or coworker needed someone in the room to speak up",
+          "ru": "Молчание в тот миг, когда другу или коллеге очень нужна была защита"
+        },
+        {
+          "en": "Walking away from someone wonderful because timing felt slightly inconvenient",
+          "ru": "Уход от прекрасного человека просто потому, что момент показался неудобным"
+        },
+        {
+          "en": "Spending your first real paychecks recklessly instead of building quiet breathing room",
+          "ru": "Растрату первых хороших денег впустую вместо спокойного запаса на будущее"
+        },
+        {
+          "en": "Ignoring an early warning sign in your body or mental health for two extra years",
+          "ru": "Привычку два года отмахиваться от первых тревожных сигналов организма"
+        },
+        {
+          "en": "Turning down a bold move abroad when nothing was really tying you down",
+          "ru": "Отказ от смелого переезда в молодости, когда тебя ещё ничто не держало"
+        },
+        {
+          "en": "Laughing along with a cruel group joke instead of backing the target up",
+          "ru": "Момент, когда подыграл злой шутке компании вместо того, чтобы поддержать человека"
+        },
+        {
+          "en": "Letting a slow misunderstanding freeze a close friendship for five whole years",
+          "ru": "Мелкое недоразумение, которое заморозило близкую дружбу на пять долгих лет"
+        },
+        {
+          "en": "Signing onto a bad job or lease out of panic instead of waiting two more weeks",
+          "ru": "Согласие на плохую работу или жильё в панике, хотя можно было подождать пару недель"
+        },
+        {
+          "en": "Talking yourself out of telling someone you loved them before they moved away",
+          "ru": "Решение так и не признаться в чувствах перед тем, как человек уехал"
+        },
+        {
+          "en": "Skipping one last visit to an older relative because work felt too busy that weekend",
+          "ru": "Отложенную поездку к пожилому родственнику из-за срочных дел в те выходные"
+        },
+        {
+          "en": "Changing your own personality in high school or college just to fit the room",
+          "ru": "Попытку перекроить свой характер в юности, лишь бы нравиться чужой компании"
+        },
+        {
+          "en": "Giving up on your own side project right before anyone besides you ever saw it",
+          "ru": "Момент, когда забросил свой проект в шаге от того, чтобы показать его людям"
+        },
+        {
+          "en": "Accepting disrespectful treatment for months before finally setting one clear boundary",
+          "ru": "Месяцы терпения к хамству вместо того, чтобы сразу провести твёрдую границу"
+        },
+        {
+          "en": "Missing a creative risk in your twenties because you feared looking broke for a year",
+          "ru": "Отказ от творческого риска в двадцать лет из страха год пожить скромно"
+        },
+        {
+          "en": "Saying yes out of guilt to a big commitment that drained three years of your life",
+          "ru": "Согласие из чувства долга на шаг, который забрал три года твоей жизни"
+        },
+        {
+          "en": "Ending an honest partnership over small boredom before learning how love deepens",
+          "ru": "Разрыв хороших отношений из-за скуки до того, как научился глубокой близости"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-forgiveness-gift",
+      "prompt": {
+        "en": "Which sincere fresh start with zero resentment left would you rather choose?",
+        "ru": "Какое искреннее примирение без остатка старой обиды ты бы выбрал?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Forgiving your younger self completely for mistakes made out of pure fear",
+          "ru": "Полное прощение себя молодого за ошибки, сделанные из страха и незнания"
+        },
+        {
+          "en": "Being genuinely forgiven by someone you carelessly hurt many years ago",
+          "ru": "Искреннее прощение от человека, которого ты небрежно ранил много лет назад"
+        },
+        {
+          "en": "Letting a parent off the hook emotionally for flaws they didn't know how to fix",
+          "ru": "Тихое принятие слабостей родителей, с которыми они сами не умели справиться"
+        },
+        {
+          "en": "Rebuilding real trust with a sibling after years of quiet rivalry",
+          "ru": "Возвращение тепла и доверия с братом или сестрой после лет скрытого соперничества"
+        },
+        {
+          "en": "Sitting down calmly with an old best friend and dropping a ten-year grudge",
+          "ru": "Спокойный разговор со старым лучшим другом, снимающий десятилетнюю обиду"
+        },
+        {
+          "en": "Stopping the inner replay of an unfair breakup and wishing your ex real peace",
+          "ru": "Окончание внутренних споров с бывшим партнёром и искреннее пожелание ему добра"
+        },
+        {
+          "en": "Making peace with your own body after years of harsh comparison and criticism",
+          "ru": "Примирение с собственным телом после долгих лет придирок и сравнений"
+        },
+        {
+          "en": "Forgiving an old mentor or teacher who crushed your confidence at the wrong time",
+          "ru": "Освобождение от злости на старого учителя, который когда-то подрезал тебе крылья"
+        },
+        {
+          "en": "Clearing the air honestly with an adult child who felt unheard growing up",
+          "ru": "Честное примирение с выросшим ребёнком, которому когда-то не хватило твоего внимания"
+        },
+        {
+          "en": "Forgiving a business partner who cost you money out of incompetence rather than malice",
+          "ru": "Прощение бывшего партнёра по делу, потерявшего деньги по глупости, а не со зла"
+        },
+        {
+          "en": "Letting go of envy toward a peer whose easy path made you bitter for years",
+          "ru": "Освобождение от зависти к ровеснику, чей лёгкий успех годами колол самолюбие"
+        },
+        {
+          "en": "Reconciling quietly with your hometown after spending your twenties running from it",
+          "ru": "Тёплое примирение с родным городом, от которого ты бежал всю молодость"
+        },
+        {
+          "en": "Forgiving yourself for staying quiet when you wished you had been braver",
+          "ru": "Прощение себя за трусость в той давней ситуации, где хотел быть смелее"
+        },
+        {
+          "en": "Dropping old family money resentment that turned holidays tense for a decade",
+          "ru": "Прощание со старой денежной обидой в семье, отравлявшей праздники десять лет"
+        },
+        {
+          "en": "Offering true grace to someone who humiliated you in public and grew up since",
+          "ru": "Великодушное прощение человека, который публично унизил тебя в прошлом и вырос"
+        },
+        {
+          "en": "Making peace with an unfulfilled dream instead of treating your life like consolation",
+          "ru": "Примирение с несбывшейся мечтой без чувства, что вся остальная жизнь — утешение"
+        },
+        {
+          "en": "Forgiving a neighbor or relative whose daily small annoyances ate away at your calm",
+          "ru": "Внутреннее спокойствие по отношению к близкому, чьи мелкие привычки бесили годами"
+        },
+        {
+          "en": "Restarting faith in your own judgment after trusting the wrong people twice",
+          "ru": "Возвращение доверия собственному чутью после пары болезненных ошибок в людях"
+        },
+        {
+          "en": "Letting go of anger toward life itself after an unfair health or family loss",
+          "ru": "Примирение с миром после несправедливой болезни или тяжёлой утраты"
+        },
+        {
+          "en": "Forgiving an absent friend who couldn't handle your grief and vanished when you needed them",
+          "ru": "Прощение друга, который растерялся перед твоей бедой и исчез, когда был нужен"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-letter-younger-self",
+      "prompt": {
+        "en": "If you could send one honest sentence to your 16-year-old self and guarantee they believe it, which would you pick?",
+        "ru": "Если бы ты мог отправить себе 16-летнему одну короткую фразу, в которую точно поверишь, какую бы выбрал?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Stop shrinking yourself just to keep insecure people comfortable",
+          "ru": "Перестань уменьшать себя ради того, чтобы неуверенным людям рядом было удобно"
+        },
+        {
+          "en": "Almost nobody watching you right now will matter in five years",
+          "ru": "Почти никто из тех, чьего взгляда ты сейчас боишься, не останется в твоей жизни через пять лет"
+        },
+        {
+          "en": "Take good care of your teeth, sleep, and knees while it still feels effortless",
+          "ru": "Береги зубы, сон и колени сейчас, пока здоровье кажется бесконечным"
+        },
+        {
+          "en": "Confusing intensity and anxiety for real love will waste years of your peace",
+          "ru": "Не путай тревогу и эмоциональные качели с настоящей любовью — это сэкономит годы"
+        },
+        {
+          "en": "Ask the quiet questions in class and at work; nobody else really knows either",
+          "ru": "Задавай простые вопросы вслух — на самом деле вокруг почти никто не понимает больше тебя"
+        },
+        {
+          "en": "Spend way more ordinary afternoons talking to your grandparents while you can",
+          "ru": "Проводи больше обычных вечеров со старшими в семье, пока они рядом"
+        },
+        {
+          "en": "Being bad at something for the first six months is normal, not a sign to quit",
+          "ru": "Быть неумелым первые полгода в новом деле — это норма, а не повод бросать"
+        },
+        {
+          "en": "You do not owe loyalty to friendships where you always walk on eggshells",
+          "ru": "Ты не обязан сохранять дружбу, в которой приходится постоянно подбирать слова из страха"
+        },
+        {
+          "en": "Save a small slice of every paycheck quietly so you never stay trapped by rent",
+          "ru": "Откладывай понемногу с любых первых денег, чтобы не зависеть от чужих прихотей"
+        },
+        {
+          "en": "Your weird side interests are going to become your strongest lifelong edge",
+          "ru": "Твои странные увлечения не по программе однажды станут твоей главной сильной стороной"
+        },
+        {
+          "en": "Say yes to the awkward trip, audition, or conversation before fear talks you down",
+          "ru": "Соглашайся на неловкую поездку или разговор раньше, чем страх придумает отговорку"
+        },
+        {
+          "en": "Adults mostly wing it too, so stop waiting to magically feel ready",
+          "ru": "Взрослые тоже в основном действуют наугад, так что не жди волшебного чувства готовности"
+        },
+        {
+          "en": "One calm, steady friend beats ten flashy people who disappear on hard Tuesdays",
+          "ru": "Один спокойный верный друг ценнее десятка ярких знакомых, исчезающих в трудный день"
+        },
+        {
+          "en": "Being kind without letting people walk all over you takes years, so start practicing now",
+          "ru": "Учись быть добрым и одновременно твёрдо говорить «нет» уже сейчас"
+        },
+        {
+          "en": "Do not borrow misery today by trying to control how life looks at thirty",
+          "ru": "Не порть себе сегодняшний день попытками расписать всю жизнь до тридцати лет"
+        },
+        {
+          "en": "Your mistakes this year are tiny drafts, not permanent marks on your name",
+          "ru": "Нынешние промахи — это просто черновики, а не клеймо на всю жизнь"
+        },
+        {
+          "en": "Learn to enjoy spending a quiet evening alone before chasing someone to cure boredom",
+          "ru": "Сначала научись хорошо проводить вечер наедине с собой, а потом ищи пару"
+        },
+        {
+          "en": "Read real books slowly and keep your own thoughts separate from crowd noise",
+          "ru": "Читай хорошие книги не спеша и отделяй свои мысли от шума толпы"
+        },
+        {
+          "en": "When someone shows you who they really are three times, believe them the third time",
+          "ru": "Если человек трижды показал тебе свою суть на деле, поверь ему на третий раз"
+        },
+        {
+          "en": "You are going to outgrow this hurt and actually like the person you turn into",
+          "ru": "Ты перерастёшь нынешнюю боль и по-настоящему полюбишь человека, которым станешь"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-legacy-remembered",
+      "prompt": {
+        "en": "Which quiet mark would you rather leave behind after you are gone?",
+        "ru": "Какой тихий след после себя тебе важнее всего оставить в этом мире?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A handful of people who walk through life braver because you believed in them",
+          "ru": "Несколько человек, которые идут по жизни смелее благодаря твоей вере в них"
+        },
+        {
+          "en": "A shaded grove of trees or backyard garden that keeps feeding folks for decades",
+          "ru": "Посаженные тобой деревья или сад, который ещё десятки лет даёт плоды и тень"
+        },
+        {
+          "en": "Honest journals and handwritten letters that help future family feel less alone",
+          "ru": "Искренние дневники и письма, с которыми потомки не почувствуют себя одинокими"
+        },
+        {
+          "en": "A harmful family habit or silence that finally stopped with your generation",
+          "ru": "Тяжёлую семейную привычку, которая наконец оборвалась на тебе и не пошла дальше"
+        },
+        {
+          "en": "Strangers whose whole week turned around because of one unplanned kindness",
+          "ru": "Людей, которым один случайный твой жест помог выстоять в самый мрачный день"
+        },
+        {
+          "en": "A reliable local community club, library shelf, or park bench people gather around",
+          "ru": "Уютное общее место в городе — клуб, полку с книгами или скамейку у воды"
+        },
+        {
+          "en": "Students or junior coworkers who quietly pass along patience you taught them",
+          "ru": "Учеников и младших коллег, которые передают другим твою бережность в деле"
+        },
+        {
+          "en": "A family cookbook stained with soup drops and margin notes from happy Sundays",
+          "ru": "Семейную кулинарную тетрадь с пятнами на страницах и пометками от тёплых ужинов"
+        },
+        {
+          "en": "One durable piece of furniture, house repair, or handcraft still used fifty years on",
+          "ru": "Крепкую вещь, сделанную или починенную твоими руками, которой пользуются полвека"
+        },
+        {
+          "en": "The reputation in your small circle of never kicking someone when they were down",
+          "ru": "Тихую память среди близких, что ты никогда не добивал упавшего"
+        },
+        {
+          "en": "An obscure song, story, or photo that catches one lonely stranger at the right hour",
+          "ru": "Одну песню, историю или снимок, которые поддержат незнакомца в нужный час"
+        },
+        {
+          "en": "Children or nieces and nephews who remember feeling completely safe talking to you",
+          "ru": "Детей или племянников, которые запомнят, как легко и безопасно с тобой говорилось"
+        },
+        {
+          "en": "An open-source fix or free guide that saved thousands of people hours of headache",
+          "ru": "Бесплатную инструкцию или инструмент, сэкономивший тысячам людей кучу нервов"
+        },
+        {
+          "en": "Rescued animals that lived long, gentle, warm lives under your roof",
+          "ru": "Спасённых животных, проживших под твоей крышей долгую и сытую жизнь"
+        },
+        {
+          "en": "A neighborly habit of sharing bread, rides, and tools that outlives your house",
+          "ru": "Привычку соседей помогать друг другу с едой и делами, пережившую тебя"
+        },
+        {
+          "en": "Real forgiveness given freely so bitter feuds didn't spill onto the next generation",
+          "ru": "Прощение, отданное вовремя, чтобы старая вражда не досталась следующим детям"
+        },
+        {
+          "en": "A handful of deep conversations people still quote twenty years after dinner ended",
+          "ru": "Пару честных разговоров за столом, которые близкие вспоминают и двадцать лет спустя"
+        },
+        {
+          "en": "Clean financial footing for your family without leaving behind ugly inheritance fights",
+          "ru": "Порядок в делах и доме без ссор о наследстве среди тех, кто остался"
+        },
+        {
+          "en": "Proof to younger folks around you that a quiet, unhurried life can still be full",
+          "ru": "Живой пример для молодых вокруг, что спокойная жизнь без гонки тоже полна смысла"
+        },
+        {
+          "en": "A room full of people telling funny, warm stories instead of stiff speeches when you pass",
+          "ru": "Комнату близких, где тебя вспоминают со смехом и теплом вместо сухих речей"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-regret-avoid",
+      "prompt": {
+        "en": "Which bold risk would you rather take now so you never wonder 'what if' at eighty?",
+        "ru": "На какой смелый шаг ты скорее решишься сейчас, чтобы в восемьдесят не жалеть об упущенном?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Moving somewhere completely unfamiliar for two years without a neat backup plan",
+          "ru": "Переехать на пару лет в совсем незнакомое место без идеального запасного плана"
+        },
+        {
+          "en": "Saying 'I love you' first when rejection is a real, scary possibility",
+          "ru": "Признаться в чувствах первым, даже когда риск услышать отказ вполне реален"
+        },
+        {
+          "en": "Leaving a steady, comfortable job to test building something of your own",
+          "ru": "Уйти со спокойной сытой работы, чтобы попробовать создать своё дело"
+        },
+        {
+          "en": "Starting a difficult creative skill from zero well after age forty",
+          "ru": "Начать учиться сложному творческому делу с чистого нуля после сорока лет"
+        },
+        {
+          "en": "Calling an estranged sibling or parent first even if they might stay cold",
+          "ru": "Позвонить первым родному человеку после долгой ссоры, рискуя наткнуться на холод"
+        },
+        {
+          "en": "Sharing a raw piece of art, music, or writing publicly under your real name",
+          "ru": "Выложить честную личную работу на суд людей под своим настоящим именем"
+        },
+        {
+          "en": "Taking six months off work to travel slowly before obligations lock in",
+          "ru": "Взять полгода паузы на неспешную дорогу, пока быт ещё отпускает"
+        },
+        {
+          "en": "Walking out of a lukewarm relationship that looks great to everyone outside",
+          "ru": "Выйти из прохладных отношений, которые со стороны кажутся идеальной картинкой"
+        },
+        {
+          "en": "Asking directly for the job, grant, or opportunity you feel slightly underqualified for",
+          "ru": "Откликнуться на смелое место или грант, даже если пока не дотягиваешь на все сто"
+        },
+        {
+          "en": "Speaking out honestly against an unfair boss even knowing you might get fired",
+          "ru": "Открыто возразить несправедливому начальнику, рискуя потерять место"
+        },
+        {
+          "en": "Learning a tough foreign language well enough to live inside another culture",
+          "ru": "Выучить сложный язык настолько, чтобы по-настоящему пожить в чужой культуре"
+        },
+        {
+          "en": "Dropping a prestigious degree or track halfway through because you hate the daily work",
+          "ru": "Бросить престижное обучение на полпути, поняв, что ненавидишь саму суть работы"
+        },
+        {
+          "en": "Buying a tiny fixer-upper cabin or sailboat instead of upgrading to a bigger city car",
+          "ru": "Вложиться в старый домик у воды или мастерскую вместо статусной городской покупки"
+        },
+        {
+          "en": "Confessing a long-held secret to someone who deserves the real version of you",
+          "ru": "Рассказать давнюю тайну человеку, который заслуживает знать тебя настоящего"
+        },
+        {
+          "en": "Running a slow charity or local project even if it stays tiny forever",
+          "ru": "Запустить небольшое нужное дело для людей вокруг, даже если оно останется скромным"
+        },
+        {
+          "en": "Asking an older hero or mentor for coffee even when your voice shakes",
+          "ru": "Позвать на кофе человека, которым восхищаешься, даже если голос дрожит от волнения"
+        },
+        {
+          "en": "Entering a competition, open mic, or race knowing you will finish near the bottom",
+          "ru": "Выйти на сцену или старт, заранее понимая, что окажешься среди последних"
+        },
+        {
+          "en": "Turning down a huge paycheck so you can stay present during your kids' early years",
+          "ru": "Отказаться от жирного контракта, чтобы не пропустить первые годы жизни своих детей"
+        },
+        {
+          "en": "Forgiving someone openly and offering one clean handshake after a bitter fallout",
+          "ru": "Первым протянуть руку после тяжёлого разрыва без гарантии, что её примут"
+        },
+        {
+          "en": "Changing your mind completely on stage, in print, or in public when new facts prove you wrong",
+          "ru": "Открыто признать свою неправоту и сменить позицию, когда факты показали иное"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-measure-well-lived",
+      "prompt": {
+        "en": "By which honest measure would you rather judge whether your life went well?",
+        "ru": "По какому честному признаку ты бы скорее судил, удалась ли твоя жизнь?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "How relaxed and unmasked people feel when sitting at your table",
+          "ru": "По тому, насколько свободно и без масок люди чувствуют себя рядом с тобой"
+        },
+        {
+          "en": "How many mornings you woke up genuinely curious about the hours ahead",
+          "ru": "По тому, сколько утр ты просыпался с живым интересом к наступающему дню"
+        },
+        {
+          "en": "How rarely you had to swallow your real values just to pay bills or keep peace",
+          "ru": "По тому, как редко приходилось наступать на свои принципы ради денег или тишины"
+        },
+        {
+          "en": "How much lighter you made rough seasons for the few people closest to you",
+          "ru": "По тому, насколько легче близкие переживали трудные времена с тобой рядом"
+        },
+        {
+          "en": "How little you needed to boast or perform when introducing yourself",
+          "ru": "По тому, как мало тебе нужно было рисоваться при знакомстве с людьми"
+        },
+        {
+          "en": "How deeply you noticed ordinary pleasures like cold water, bread, and clean air",
+          "ru": "По тому, как ярко ты умел радоваться простым вещам — хлебу, свету и тишине"
+        },
+        {
+          "en": "How clearly your daily calendar reflected what you claim to care about",
+          "ru": "По тому, насколько твоё реальное расписание совпадало с тем, что ты называешь главным"
+        },
+        {
+          "en": "How gently you spoke to yourself on days when everything went sideways",
+          "ru": "По тому, как бережно ты умел говорить с собой в самые провальные дни"
+        },
+        {
+          "en": "How many times you stood up quietly for someone who couldn't repay the favor",
+          "ru": "По тому, сколько раз вступался за человека, который никогда не отплатит тем же"
+        },
+        {
+          "en": "How honest your apologies were when pride begged you to stay quiet",
+          "ru": "По тому, как честно умел извиняться, когда самолюбие требовало промолчать"
+        },
+        {
+          "en": "How smoothly your close relationships survived money trouble, boredom, and aging",
+          "ru": "По тому, как крепко твои близкие связи выдержали и безденежье, и быт, и годы"
+        },
+        {
+          "en": "How much weird, sincere joy you created without asking permission",
+          "ru": "По тому, сколько искренней радости ты создал сам, не дожидаясь разрешения"
+        },
+        {
+          "en": "How clean your conscience felt at midnight when nobody was keeping score",
+          "ru": "По тому, как спокойно засыпалось ночью, когда никто не проверяет твои поступки"
+        },
+        {
+          "en": "How steadily you stayed kind after life disappointed you more than once",
+          "ru": "По тому, удалось ли остаться мягким человеком после нескольких жёстких ударов"
+        },
+        {
+          "en": "How few things you kept around out of pure status, fear, or sunk habit",
+          "ru": "По тому, как мало лишнего ты держал в жизни из страха, привычки или показухи"
+        },
+        {
+          "en": "How willing friends were to call you first at 3 a.m. when real trouble hit",
+          "ru": "По тому, как смело друзья звонили тебе первому посреди ночи в настоящей беде"
+        },
+        {
+          "en": "How open your mind stayed to learning new things past age sixty",
+          "ru": "По тому, насколько живым и любопытным остался ум даже после шестидесяти"
+        },
+        {
+          "en": "How little resentment you carried toward people who simply chose differently",
+          "ru": "По тому, как мало злобы ты копил на людей, выбравших совсем другой путь"
+        },
+        {
+          "en": "How clearly people could trust your word without needing a written contract",
+          "ru": "По тому, насколько твоему слову верили без всяких бумаг и расписок"
+        },
+        {
+          "en": "How deeply you actually felt your own life instead of watching it from behind glass",
+          "ru": "По тому, как полно ты прожил свою жизнь вживую, а не глядя со стороны"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-solitude-gift",
+      "prompt": {
+        "en": "Which kind of time completely alone restores you the most?",
+        "ru": "Какое время наедине с собой восстанавливает тебя сильнее всего?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "A two-hour walk with zero podcasts, calls, or destination",
+          "ru": "Двухчасовая прогулка без подкастов, звонков и конечной точки"
+        },
+        {
+          "en": "Cooking a slow, careful dinner just for yourself on a rainy night",
+          "ru": "Ужин, не спеша приготовленный только для себя в дождливый вечер"
+        },
+        {
+          "en": "Sitting alone at a quiet corner café table watching strangers pass by",
+          "ru": "Тихий час за угловым столиком в кофейне с видом на прохожих"
+        },
+        {
+          "en": "Three days in an off-grid cabin where nobody expects fast replies",
+          "ru": "Три дня в тихом домике за городом, где никто не ждёт быстрых ответов"
+        },
+        {
+          "en": "Early morning coffee at 6 a.m. before anyone else in the house wakes up",
+          "ru": "Утренний кофе в шесть утра, пока весь дом ещё крепко спит"
+        },
+        {
+          "en": "Driving an empty highway at dusk with the windows cracked and old music on",
+          "ru": "Вечерняя дорога по пустой трассе с приоткрытым окном и любимой музыкой"
+        },
+        {
+          "en": "Cleaning and sorting a messy room slowly until every surface breathes",
+          "ru": "Спокойная уборка комнаты под тишину, пока воздух вокруг не станет лёгким"
+        },
+        {
+          "en": "Reading a big absorbing novel in a sunny park bench until your shoulders drop",
+          "ru": "Толстая книга на скамейке в солнечном парке, от которой уходит всё напряжение"
+        },
+        {
+          "en": "Swimming laps slowly in an early morning pool when nobody wants to talk",
+          "ru": "Плаванье в утреннем бассейне, где вокруг вода и никто не заводит разговоров"
+        },
+        {
+          "en": "Writing messy, honest thoughts in a paper notebook nobody will ever read",
+          "ru": "Честные сбивчивые записи в бумажной тетради, которую никто никогда не прочтёт"
+        },
+        {
+          "en": "Visiting a museum gallery alone on a weekday morning and lingering at two paintings",
+          "ru": "Утро буднего дня в пустом музее, когда можешь полчаса стоять у двух картин"
+        },
+        {
+          "en": "Lying awake listening to heavy rain hit the roof with zero alarms set",
+          "ru": "Шум сильного дождя по крыше утром, когда никуда не поставлен будильник"
+        },
+        {
+          "en": "Gardening, repotting plants, or fixing something small with your hands for hours",
+          "ru": "Несколько часов с землёй, растениями или мелкой починкой чего-то руками"
+        },
+        {
+          "en": "Taking yourself out to a quiet matinee movie and dinner with no small talk",
+          "ru": "Поход в одиночку на дневной сеанс в кино и ужин без светских бесед"
+        },
+        {
+          "en": "Sitting beside a lake, river, or cold sea watching light change for an hour",
+          "ru": "Час у реки или холодного моря просто глядя, как меняется свет на воде"
+        },
+        {
+          "en": "Browsing a dusty secondhand bookstore for an afternoon with no shopping list",
+          "ru": "Полдня в тихом букинистическом магазине без всякого списка покупок"
+        },
+        {
+          "en": "Taking a hot shower or bath in complete darkness with your phone in another room",
+          "ru": "Горячий душ или ванна в тишине, пока телефон лежит в другой комнате"
+        },
+        {
+          "en": "Riding a long quiet train through small towns while reading and staring out the glass",
+          "ru": "Долгая поездка на поезде мимо маленьких станций между книгой и окном"
+        },
+        {
+          "en": "Practicing an instrument, sketching, or baking alone purely for the rhythm of it",
+          "ru": "Упражнения на инструменте, наброски или выпечка дома просто ради ритма"
+        },
+        {
+          "en": "Walking your neighborhood after midnight when traffic drops and sidewalks belong to you",
+          "ru": "Ночная прогулка по знакомым улицам после полуночи, когда город стихает"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-connection-depth",
+      "prompt": {
+        "en": "Which rare form of closeness with another person would you rather experience?",
+        "ru": "Какую редкую близость с другим человеком ты бы скорее выбрал пережить?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Sitting together for a full hour in silence where nothing feels awkward",
+          "ru": "Целый час спокойной тишины вдвоём, в которой совсем нет неловкости"
+        },
+        {
+          "en": "Laughing until neither of you can breathe over something nobody else would find funny",
+          "ru": "Смех до слёз и одышки над мелочью, которую не понял бы никто посторонний"
+        },
+        {
+          "en": "Being seen at your lowest, ugliest hour and feeling them lean closer instead of flinch",
+          "ru": "Принятие в самую тяжёлую и некрасивую минуту, когда близкий не отшатывается"
+        },
+        {
+          "en": "Building something hard side by side for years until you move like two hands",
+          "ru": "Годы совместного трудного дела бок о бок, когда понимаешь друг друга без слов"
+        },
+        {
+          "en": "One glance across a crowded room that says everything without opening your mouth",
+          "ru": "Один короткий взгляд через шумную комнату, в котором сразу понятно всё"
+        },
+        {
+          "en": "Confessing an embarrassing fear out loud and hearing 'I thought I was the only one'",
+          "ru": "Признание в стыдном страхе с ответом: «Я думал, так только у меня»"
+        },
+        {
+          "en": "Surviving a miserable travel disaster together and ending up closer than before",
+          "ru": "Неудачную выматывающую поездку вдвоём, сблизившую крепче прежнего"
+        },
+        {
+          "en": "Having someone notice your energy drop in two seconds before you say a word",
+          "ru": "Чуткость близкого, который за секунду замечает твою усталость без единого слова"
+        },
+        {
+          "en": "Fighting honestly about something real and waking up stronger the next morning",
+          "ru": "Честный сложный спор без грязи, после которого наутро становится легче и ближе"
+        },
+        {
+          "en": "Cooking together in a tiny cramped kitchen while talking about everything and nothing",
+          "ru": "Совместную готовку на тесной кухне под болтовню обо всём подряд"
+        },
+        {
+          "en": "Being remembered in tiny details—like how you take tea or what noise scares you",
+          "ru": "Внимание к твоим мелким привычкам — как завариваешь чай и чего боишься"
+        },
+        {
+          "en": "Sharing a long drive at 2 a.m. where guard drops and truth comes out gently",
+          "ru": "Ночную дорогу в машине после двух часов ночи, когда спадает вся броня"
+        },
+        {
+          "en": "Staying friends cleanly across decades even as careers, cities, and hairlines change",
+          "ru": "Дружбу через десятилетия, которая держится сквозь переезды и смену эпох"
+        },
+        {
+          "en": "Having a partner hold you steady when grief leaves you completely speechless",
+          "ru": "Молчаливые объятия партнёра в час горя, когда совсем нет слов"
+        },
+        {
+          "en": "Making music, painting, or fixing a house together in effortless shared flow",
+          "ru": "Совместное творчество или починку дома в полном и лёгком согласии"
+        },
+        {
+          "en": "Knowing an older relative as an actual complex human rather than just a role",
+          "ru": "Редкий честный разговор со старшим родным, где открывается живой человек"
+        },
+        {
+          "en": "Caring for each other through illness without embarrassment or keeping score",
+          "ru": "Заботу друг о друге во время болезни без стеснения и подсчёта одолжений"
+        },
+        {
+          "en": "Meeting a total stranger in transit and having the most honest hour of your year",
+          "ru": "Неожиданную встречу со случайным попутчиком, подарившую самый честный час года"
+        },
+        {
+          "en": "Reuniting after years apart and finding the exact same warmth still intact",
+          "ru": "Встречу спустя долгие годы разлуки, где тепло вспыхивает за первую минуту"
+        },
+        {
+          "en": "Growing old enough together that ordinary grocery errands still feel strangely sweet",
+          "ru": "Долгую совместную жизнь, где даже обычный поход за продуктами всё ещё в радость"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-loneliness-choice",
+      "prompt": {
+        "en": "Which tough season of loneliness would be slightly easier for you to carry?",
+        "ru": "Какой непростой период одиночества тебе было бы чуть легче пережить?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Living in a crowded city surrounded by polite coworkers who never ask deeper questions",
+          "ru": "Месяцы в шумном городе среди вежливых коллег, никому не интересных по-настоящему"
+        },
+        {
+          "en": "Living far away in a quiet town while every person you love stays on phone screens",
+          "ru": "Жизнь в тихом далёком месте, когда все близкие остаются только на экране телефона"
+        },
+        {
+          "en": "A quiet year after outgrowing your whole old circle before finding new people",
+          "ru": "Тихий год между расставанием со старым кругом и появлением новых друзей"
+        },
+        {
+          "en": "Loving someone deeply who only ever lets you meet them halfway",
+          "ru": "Привязанность к человеку, который всегда держит тебя на половине дистанции"
+        },
+        {
+          "en": "Spending major holidays completely alone in a foreign place where shops are closed",
+          "ru": "Большие праздники в полном одиночестве в чужом городе с закрытыми улицами"
+        },
+        {
+          "en": "Carrying a huge family secret or illness you aren't allowed to talk about yet",
+          "ru": "Тяжёлую семейную беду, о которой пока нельзя рассказать никому из знакомых"
+        },
+        {
+          "en": "Being the only person in your family who thinks differently and walks a strange path",
+          "ru": "Роль белой вороны в родной семье с совсем другими взглядами на жизнь"
+        },
+        {
+          "en": "Recovering at home for months from injury while friends slowly return to busy routines",
+          "ru": "Долгое восстановление дома после болезни, пока друзья снова уходят в свою суету"
+        },
+        {
+          "en": "Working nights or remote solo hours while everyone else lives during daytime",
+          "ru": "Ночной график или одинокую удалёнку, когда весь остальной мир спит или гуляет"
+        },
+        {
+          "en": "Sitting inside a long relationship where both people grew politely silent",
+          "ru": "Долгие отношения, в которых двое стали вежливыми соседями и почти не говорят"
+        },
+        {
+          "en": "Starting a difficult creative project nobody understands until years later",
+          "ru": "Работу над сложной идеей в одиночку, пока вокруг никто не верит в затею"
+        },
+        {
+          "en": "Being the first one in your friend group to get sober, settle down, or change sharply",
+          "ru": "Полосу отрыва, когда первым в компании меняешь образ жизни и выпадаешь из встреч"
+        },
+        {
+          "en": "Grieving someone nobody else around you ever got the chance to know",
+          "ru": "Горе об утрате человека, которого больше никто в твоём нынешнем круге не знал"
+        },
+        {
+          "en": "Having a partner whose work keeps them away nine months out of every year",
+          "ru": "Жизнь с партнёром, чья работа увозит его из дома на девять месяцев в году"
+        },
+        {
+          "en": "Living in a place where you barely speak the local language yet",
+          "ru": "Первые месяцы в стране, где ты ещё почти не можешь объясниться на местном языке"
+        },
+        {
+          "en": "Feeling invisible in old age while younger crowds rush past without looking",
+          "ru": "Тихую незаметность в зрелые годы, когда молодые спешат мимо, не поднимая глаз"
+        },
+        {
+          "en": "Coming home to an empty apartment every night right after finishing a loud group job",
+          "ru": "Возвращение в пустую квартиру каждый вечер сразу после шумной работы с людьми"
+        },
+        {
+          "en": "Watching your last close local friend pack up and move across the ocean",
+          "ru": "Проводы последнего близкого друга в этом городе, уезжающего на другой край земли"
+        },
+        {
+          "en": "Keeping calm leadership in a crisis where everyone needs reassurance and you have none",
+          "ru": "Одиночество старшего в кризисе, когда все ждут опоры, а тебе не на кого опереться"
+        },
+        {
+          "en": "Having dozens of casual invitations every weekend and zero people you feel safe crying near",
+          "ru": "Десятки приглашений на вечеринки при полном отсутствии человека, перед кем можно расплакаться"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-moral-grey-action",
+      "prompt": {
+        "en": "In a messy dilemma with no clean answer, which hard choice could you live with best?",
+        "ru": "В сложной ситуации без идеального выхода на какой спорный поступок тебе проще решиться?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Breaking a strict promise to stop a friend from ruining their own life",
+          "ru": "Нарушить данное слово, чтобы не дать другу сломать себе жизнь"
+        },
+        {
+          "en": "Telling a soothing lie to an aging relative so their final months stay calm",
+          "ru": "Соврать во благо пожилому родственнику, чтобы его последние месяцы прошли спокойно"
+        },
+        {
+          "en": "Using unfair personal connections once to rescue your family from crushing debt",
+          "ru": "Один раз воспользоваться несправедливым блатом, чтобы вытащить семью из тяжёлых долгов"
+        },
+        {
+          "en": "Leaking proof of quiet company harm even though it breaks your work contract",
+          "ru": "Слить доказательства тихого вреда компании вопреки подписанному договору о молчании"
+        },
+        {
+          "en": "Hiding a struggling coworker's minor mistake so they don't lose healthcare for their kids",
+          "ru": "Прикрыть мелкий промах уставшего коллеги, чтобы его семья не осталась без куска хлеба"
+        },
+        {
+          "en": "Taking part of the blame for a friend's reckless mistake so their record stays clean",
+          "ru": "Взять часть вины за глупый поступок друга на себя, чтобы не портить ему судьбу"
+        },
+        {
+          "en": "Reading a teenager's private messages once because you suspect real self-harm danger",
+          "ru": "Один раз прочитать личную переписку подростка из-за страха за его жизнь"
+        },
+        {
+          "en": "Staying silent about an old scandal when bringing it up now would destroy innocent kids",
+          "ru": "Промолчать о старом грехе, если правда сейчас ударит по ни в чём не повинным детям"
+        },
+        {
+          "en": "Bribing a corrupt local official quickly to get an urgent medical permit for someone sick",
+          "ru": "Дать взятку мелкому чиновнику ради срочной справки на лечение близкого"
+        },
+        {
+          "en": "Quietly throwing away a toxic heirloom or letter instead of letting it poison a family reunion",
+          "ru": "Тихо уничтожить ядовитое завещательное письмо, чтобы оно не рассорило всю семью"
+        },
+        {
+          "en": "Lying to a strict border or landlord rule to shelter a friend fleeing real danger",
+          "ru": "Нарушить жёсткое правило жилья или границы, чтобы укрыть друга от настоящей беды"
+        },
+        {
+          "en": "Refusing to return lost money to a ruthless scammer who stole it from retirees",
+          "ru": "Не возвращать потерянные деньги мошеннику, который сам отнял их у стариков"
+        },
+        {
+          "en": "Steering a vulnerable loved one gently by withholding a cruel option they'd panic over",
+          "ru": "Скрыть от тревожного близкого самый пугающий вариант, чтобы уберечь от паники"
+        },
+        {
+          "en": "Paying a slightly grey-market freelancer under the table so both of you can make rent",
+          "ru": "Заплатить знакомому мастеру в серую без бумаг, чтобы обоим хватило на жильё"
+        },
+        {
+          "en": "Sabotaging a close friend's drunken attempt to drive even if it causes a nasty fight",
+          "ru": "Силой забрать ключи у пьяного друга, даже если он потом возненавидит тебя на месяц"
+        },
+        {
+          "en": "Ending an important friendship by letter instead of face-to-face to avoid an ugly blowup",
+          "ru": "Прекратить тяжёлую дружбу письмом вместо личной встречи ради безопасности и покоя"
+        },
+        {
+          "en": "Accepting stolen-back property quietly when police refused to touch the theft",
+          "ru": "Молча забрать назад украденную у тебя вещь полулегальным путём, раз полиция бездействует"
+        },
+        {
+          "en": "Keeping a brilliant idea secret from a partner until you protect your own share first",
+          "ru": "Скрыть сильную идею от ненадёжного напарника, пока не оформишь свою долю"
+        },
+        {
+          "en": "Breaking a polite neighborhood rule to feed stray animals freezing outside",
+          "ru": "Нарушить строгий запрет двора, чтобы кормить и греть замерзающих бездомных животных"
+        },
+        {
+          "en": "Choosing to save a close loved one over three strangers if a freak accident forces one hand",
+          "ru": "Спасти одного родного человека вместо троих незнакомцев в безвыходной аварии"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-everyday-ethics",
+      "prompt": {
+        "en": "Which quiet, unseen moral test would you rather pass every single time without fail?",
+        "ru": "Какое незаметное нравственное испытание ты бы хотел проходить достойно каждый раз?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Returning a lost wallet full of cash even when nobody saw you pick it up",
+          "ru": "Вернуть найденный кошелёк с деньгами до копейки, даже если вокруг ни души"
+        },
+        {
+          "en": "Defending an unpopular person in the room when everyone starts piling on",
+          "ru": "Вступиться за несимпатичного человека, когда вся компания начинает его травить"
+        },
+        {
+          "en": "Admitting your own mistake instantly before someone else gets blamed for it",
+          "ru": "Сразу признать свою ошибку, пока вину не успели повесить на другого"
+        },
+        {
+          "en": "Speaking gently to exhausted service workers even on the worst day of your week",
+          "ru": "Говорить мягко с уставшим кассиром или курьером даже в самый паршивый день"
+        },
+        {
+          "en": "Refusing to pass along juicy gossip about someone going through a quiet collapse",
+          "ru": "Остановить передачу вкусной сплетни о человеке, которому сейчас и так тяжело"
+        },
+        {
+          "en": "Paying back small borrowed favors and money before the other person ever remembers",
+          "ru": "Возвращать мелкие долги и одолжения раньше, чем другой о них вспомнит"
+        },
+        {
+          "en": "Stopping on a busy sidewalk when an older person or stranger looks confused or hurt",
+          "ru": "Остановиться в толпе, когда пожилой человек или прохожий растерялся и просит помощи"
+        },
+        {
+          "en": "Giving proper credit in a meeting to the junior colleague whose idea you improved",
+          "ru": "Назвать на общем созвоне имя младшего коллеги, чью идею ты просто доработал"
+        },
+        {
+          "en": "Walking away from a cheap bargain once you see the seller mispriced it by mistake",
+          "ru": "Честно поправить продавца, когда он по ошибке пробил смешную цену в твою пользу"
+        },
+        {
+          "en": "Keeping a secret entrusted to you even years after you stopped liking the person",
+          "ru": "Хранить доверенную тайну даже спустя годы после разрыва с этим человеком"
+        },
+        {
+          "en": "Picking up litter or clearing broken glass on a street nobody else owns",
+          "ru": "Убрать опасное битое стекло или мусор на общей тропинке, где никто не смотрит"
+        },
+        {
+          "en": "Letting a hurried driver or tired parent merge ahead without turning it into an ego duel",
+          "ru": "Спокойно пропустить спешащего водителя или усталого родителя без игры в принцип"
+        },
+        {
+          "en": "Listening patiently to a lonely relative repeat the same story for the tenth time",
+          "ru": "Терпеливо дослушать знакомую историю от одинокого родного человека в десятый раз"
+        },
+        {
+          "en": "Refusing to laugh at a cheap joke made at someone's disability, accent, or poverty",
+          "ru": "Не подхихикивать из вежливости над шутками про акцент, болезнь или бедность"
+        },
+        {
+          "en": "Leaving a shared kitchen, cabin, or park spot cleaner than you found it",
+          "ru": "Оставлять общую кухню, поляну или съёмный дом чище, чем они были до тебя"
+        },
+        {
+          "en": "Telling a buyer honestly about the hidden flaw in something you're selling online",
+          "ru": "Честно предупредить покупателя о скрытом дефекте вещи, которую продаёшь с рук"
+        },
+        {
+          "en": "Showing up on time to unglamorous promises even after better plans pop up later",
+          "ru": "Прийти вовремя на скучное обещание, даже если потом позвали в место повеселее"
+        },
+        {
+          "en": "Cheering genuinely when someone wins the exact promotion or dream you lost",
+          "ru": "Искренне поздравить человека, получившего место, о котором ты сам мечтал"
+        },
+        {
+          "en": "Checking on the quiet neighbor after storms, blackouts, or weeks of silence",
+          "ru": "Постучаться к тихому соседу после непогоды или долгой тишины за дверью"
+        },
+        {
+          "en": "Holding yourself to the same strict standard you quietly judge strangers by",
+          "ru": "Судить себя по тем же честным правилам, по которым мысленно судишь чужих"
+        }
+      ]
+    },
+    {
+      "themeId": "deep-justice-mercy",
+      "prompt": {
+        "en": "When strict fairness collides with kindness, which tough call would you rather make?",
+        "ru": "Когда строгая справедливость сталкивается с жалостью, какое решение ты бы скорее принял?"
+      },
+      "maxPairsPerOption": 6,
+      "options": [
+        {
+          "en": "Give someone one quiet second chance after they broke trust once out of panic",
+          "ru": "Дать человеку один тихий второй шанс после того, как он оступился со страху"
+        },
+        {
+          "en": "Enforce the fair rule firmly even when the person has a heartbreaking excuse",
+          "ru": "Настоять на честном правиле, даже если у человека есть очень жалостливая причина"
+        },
+        {
+          "en": "Forgive a painful personal debt because the borrower is barely staying afloat",
+          "ru": "Простить чувствительный личный долг человеку, который и так еле держится на плаву"
+        },
+        {
+          "en": "Expose a friend's quiet dishonesty so an innocent stranger doesn't get cheated",
+          "ru": "Предупредить незнакомца о нечестности друга, чтобы невинный не потерял деньги"
+        },
+        {
+          "en": "Drop charges against a desperate young thief who returned what they took",
+          "ru": "Забрать заявление на отчаявшегося подростка, который вернул украденную вещь"
+        },
+        {
+          "en": "Hold a struggling teammate accountable on a deadline instead of silently doing their share",
+          "ru": "Спросить с уставшего коллеги по правилам вместо того, чтобы молча тянуть его работу"
+        },
+        {
+          "en": "Split a family inheritance equally even toward a sibling who barely showed up for parents",
+          "ru": "Поделить семейное наследство поровну даже с братом, который почти не помогал родителям"
+        },
+        {
+          "en": "Cut off financial support to an adult relative so they finally face real consequences",
+          "ru": "Перекрыть денежную подушку взрослому родному, чтобы он наконец столкнулся с реальностью"
+        },
+        {
+          "en": "Pay a fine or cover damage quietly for a broke friend who panicked and caused it",
+          "ru": "Тихо оплатить ущерб за друга без денег, который в панике натворил бед"
+        },
+        {
+          "en": "Tell the honest truth to a judge or committee even when it hurts someone you care about",
+          "ru": "Сказать правду на разборе ситуации, даже зная, что она ударит по близкому человеку"
+        },
+        {
+          "en": "Give extra leniency to a first-time worker who clearly cares over a cold veteran",
+          "ru": "Пожалеть растерянного новичка с горящими глазами вместо строгого равного штрафа"
+        },
+        {
+          "en": "Stand by a strict zero-tolerance boundary even if a relative begs for one exception",
+          "ru": "Выдержать твёрдую границу, даже когда родня со слезами просит сделать одно исключение"
+        },
+        {
+          "en": "Let an exhausted single parent skip the line or bending rule without lecturing anyone",
+          "ru": "Закрыть глаза на мелкое нарушение у вымотанного родителя с ребёнком без нотаций"
+        },
+        {
+          "en": "Refuse to write a glowing reference letter for a kind friend who simply isn't competent",
+          "ru": "Честно отказать доброму другу в красивой рекомендации туда, где он не потянет"
+        },
+        {
+          "en": "Spend your own weekend fixing someone else's sloppy mess so an innocent client stays happy",
+          "ru": "Потратить свои выходные на чужую халтуру, лишь бы не пострадал обычный человек"
+        },
+        {
+          "en": "Insist a partner apologize clearly to someone they wronged instead of brushing it off",
+          "ru": "Настоять, чтобы партнёр прямо извинился перед обиженным человеком, а не заметал следы"
+        },
+        {
+          "en": "Let a humbled rival keep their dignity publicly when you hold proof that could ruin them",
+          "ru": "Не добивать поверженного соперника компроматом и дать ему уйти с достоинством"
+        },
+        {
+          "en": "Cancel an unfair contract penalty as a manager even when headquarters pushes for profit",
+          "ru": "Отменить грабительский штраф клиенту как руководитель вопреки давлению сверху"
+        },
+        {
+          "en": "Speak kindly about an ex-partner in front of children even after they treated you poorly",
+          "ru": "Говорить о бывшем партнёре уважительно при детях, даже если он поступил с тобой плохо"
+        },
+        {
+          "en": "Treat someone fairly under the rules even knowing they would never show you the same mercy",
+          "ru": "Поступить с человеком по-честному, зная, что он на твоём месте точно бы не пожалел"
+        }
+      ]
+    }
+  ]
+}

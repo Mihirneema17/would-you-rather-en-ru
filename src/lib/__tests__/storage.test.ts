@@ -75,10 +75,12 @@ describe('storage persistence and sanitization', () => {
       votes: {
         'classic-01': 'A',
         'humor-01': 'B',
+        'food-exp-0001': 'A',
+        'absurd-exp-12345': 'B',
         'stale-legacy-id': 'A',
         'classic-wyr-99999': 'B',
       },
-      favorites: ['food-01', 'invalid-id', 'absurd-02'],
+      favorites: ['food-01', 'spicy-exp-0042', 'invalid-id', 'absurd-02'],
     });
 
     expect(migrated.version).toBe(STATE_VERSION);
@@ -93,8 +95,10 @@ describe('storage persistence and sanitization', () => {
     expect(migrated.votes).toEqual({
       'classic-01': 'A',
       'humor-01': 'B',
+      'food-exp-0001': 'A',
+      'absurd-exp-12345': 'B',
     });
-    expect(migrated.favorites).toEqual(['food-01', 'absurd-02']);
+    expect(migrated.favorites).toEqual(['food-01', 'spicy-exp-0042', 'absurd-02']);
 
     // Custom subset selection from v1 should not force-enable humor/food
     const customSubset = sanitizeState({
