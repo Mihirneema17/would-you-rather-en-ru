@@ -70,6 +70,40 @@ export const CATEGORIES: CategoryMeta[] = [
     progressBarClass: 'from-pink-500 to-rose-500 dark:from-pink-400 dark:to-rose-400',
   },
   {
+    id: 'humor',
+    emoji: '😂',
+    label: { en: 'Humor', ru: 'Юмор' },
+    description: {
+      en: 'Funny, awkward, and relatable everyday moments',
+      ru: 'Смешные, неловкие и знакомые ситуации',
+    },
+    accentClass:
+      'text-teal-800 border-teal-300 bg-teal-100/80 dark:text-teal-300 dark:border-teal-400/35 dark:bg-teal-500/15',
+    pillActiveClass:
+      'bg-teal-100 text-teal-900 border-teal-400 dark:bg-teal-500/20 dark:text-teal-200 dark:border-teal-400/60 shadow-[0_0_16px_rgba(45,212,191,0.18)]',
+    cardGradientClass:
+      'from-teal-50 via-cyan-50/75 to-white border-teal-200/90 hover:border-teal-400 dark:from-teal-500/22 dark:via-cyan-500/10 dark:to-slate-900/90 dark:border-teal-400/25 dark:hover:border-teal-400/55',
+    cardGlowClass: 'bg-teal-400/20',
+    progressBarClass: 'from-teal-500 to-cyan-500 dark:from-teal-400 dark:to-cyan-400',
+  },
+  {
+    id: 'food',
+    emoji: '🍕',
+    label: { en: 'Food', ru: 'Еда' },
+    description: {
+      en: 'Cravings, favorite dishes, snacks, and food habits',
+      ru: 'Вкусы, любимые блюда, перекусы и еда',
+    },
+    accentClass:
+      'text-orange-800 border-orange-300 bg-orange-100/80 dark:text-orange-300 dark:border-orange-400/35 dark:bg-orange-500/15',
+    pillActiveClass:
+      'bg-orange-100 text-orange-900 border-orange-400 dark:bg-orange-500/20 dark:text-orange-200 dark:border-orange-400/60 shadow-[0_0_16px_rgba(251,146,60,0.18)]',
+    cardGradientClass:
+      'from-orange-50 via-amber-50/75 to-white border-orange-200/90 hover:border-orange-400 dark:from-orange-500/22 dark:via-amber-500/12 dark:to-slate-900/90 dark:border-orange-400/25 dark:hover:border-orange-400/55',
+    cardGlowClass: 'bg-orange-400/20',
+    progressBarClass: 'from-orange-500 to-amber-500 dark:from-orange-400 dark:to-amber-400',
+  },
+  {
     id: 'spicy',
     emoji: '🌶️',
     label: { en: 'Spicy 18+', ru: 'Острое 18+' },
@@ -98,4 +132,6 @@ export const DEFAULT_PUBLIC_CATEGORIES: CategoryId[] = [
   'deep',
   'absurd',
   'couples',
+  'humor',
+  'food',
 ];

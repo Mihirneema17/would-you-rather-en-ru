@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """
-Compiles scripts/data/parsed_questions.json + translations.json into 5 compact
-per-category JSON packs under src/data/packs/ and generates src/data/packs/meta.ts
-with exact verified category counts.
+Compiles scripts/data/compiled_questions.json into 7 compact per-category JSON
+packs under src/data/packs/ and generates src/data/packs/meta.ts with exact
+verified counts across starter decks + imported packs.
 """
 
 from __future__ import annotations
 
-import glob
 import json
 import re
 from pathlib import Path
@@ -15,13 +14,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "scripts" / "data"
 PACKS_DIR = ROOT / "src" / "data" / "packs"
-CATEGORIES = ["classic", "deep", "absurd", "couples", "spicy"]
+CATEGORIES = ["classic", "deep", "absurd", "couples", "humor", "food", "spicy"]
 
 
 def count_existing_per_category() -> dict[str, int]:
     counts: dict[str, int] = {}
     for cat in CATEGORIES:
         path = ROOT / "src" / "data" / "questions" / f"{cat}.ts"
+        if not path.exists():
+            counts[cat] = 0
+            continue
         content = path.read_text(encoding="utf-8")
         ids = re.findall(r"id:\s*'([^']+)'", content)
         counts[cat] = len(ids)
@@ -31,53 +33,47 @@ def count_existing_per_category() -> dict[str, int]:
 def main() -> None:
     PACKS_DIR.mkdir(parents=True, exist_ok=True)
 
-    parsed = json.loads((DATA_DIR / "parsed_questions.json").read_text(encoding="utf-8"))
-    manifest = json.loads((DATA_DIR / "translation_manifest.json").read_text(encoding="utf-8"))
-    prompt_tr = json.loads((DATA_DIR / "prompt_translations.json").read_text(encoding="utf-8"))
-    translations = json.loads((DATA_DIR / "translations.json").read_text(encoding="utf-8"))
-
-    prompts_by_id = {p["id"]: p for p in manifest["prompts"]}
-    phrases_by_id = {p["id"]: p for p in manifest["phrases"]}
+    compiled = json.loads(
+        (DATA_DIR / "compiled_questions.json").read_text(encoding="utf-8")
+    )
     existing_counts = count_existing_per_category()
 
     pack_counts: dict[str, int] = {}
     total_counts: dict[str, int] = {}
 
     for cat in CATEGORIES:
-        cat_rows = [q for q in parsed if q["category"] == cat]
+        cat_rows = [q for q in compiled if q["category"] == cat]
 
-        local_prompt_map: dict[int, int] = {}
+        local_prompt_map: dict[tuple[str, str], int] = {}
         local_prompts: list[dict[str, str]] = []
 
-        local_phrase_map: dict[int, int] = {}
+        local_phrase_map: dict[tuple[str, str], int] = {}
         local_phrases: list[dict[str, str]] = []
 
         items: list[list[object]] = []
 
         for q in cat_rows:
-            global_pid = q["promptId"]
-            if global_pid >= 0:
-                if global_pid not in local_prompt_map:
-                    p_meta = prompts_by_id[global_pid]
-                    p_ru = prompt_tr[str(global_pid)].strip()
-                    assert p_ru, f"Missing prompt translation for {global_pid}"
-                    local_prompt_map[global_pid] = len(local_prompts)
-                    local_prompts.append({"en": p_meta["en"], "ru": p_ru})
-                local_pid = local_prompt_map[global_pid]
+            prompt_obj = q.get("prompt")
+            if prompt_obj is not None:
+                pkey = (prompt_obj["en"], prompt_obj["ru"])
+                if pkey not in local_prompt_map:
+                    local_prompt_map[pkey] = len(local_prompts)
+                    local_prompts.append(
+                        {"en": prompt_obj["en"], "ru": prompt_obj["ru"]}
+                    )
+                local_pid = local_prompt_map[pkey]
             else:
                 local_pid = -1
 
-            def get_local_phrase(global_ph_id: int) -> int:
-                if global_ph_id not in local_phrase_map:
-                    ph_meta = phrases_by_id[global_ph_id]
-                    ru = translations.get(str(global_ph_id), "").strip()
-                    assert ru, f"Missing phrase translation for {global_ph_id} ({ph_meta['en']})"
-                    local_phrase_map[global_ph_id] = len(local_phrases)
-                    local_phrases.append({"en": ph_meta["en"], "ru": ru})
-                return local_phrase_map[global_ph_id]
+            def get_local_phrase(obj: dict[str, str]) -> int:
+                ph_key = (obj["en"], obj["ru"])
+                if ph_key not in local_phrase_map:
+                    local_phrase_map[ph_key] = len(local_phrases)
+                    local_phrases.append({"en": obj["en"], "ru": obj["ru"]})
+                return local_phrase_map[ph_key]
 
-            idx_a = get_local_phrase(q["phraseAId"])
-            idx_b = get_local_phrase(q["phraseBId"])
+            idx_a = get_local_phrase(q["optionA"])
+            idx_b = get_local_phrase(q["optionB"])
 
             items.append(
                 [

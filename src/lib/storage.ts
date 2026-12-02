@@ -8,20 +8,32 @@ import type {
 } from '../types/game';
 
 export const STORAGE_KEY = 'wyr_en_ru_state_v1';
-export const STATE_VERSION = 1;
+export const STATE_VERSION = 2;
 
 export const FONT_SCALE_STEPS = [
   0.85, 0.95, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0,
 ] as const;
 export const DEFAULT_FONT_SCALE = 1.0;
 
+const LEGACY_PUBLIC_CATEGORIES: CategoryId[] = [
+  'classic',
+  'deep',
+  'absurd',
+  'couples',
+];
+
 const VALID_CATEGORIES = new Set<CategoryId>([
   'classic',
   'deep',
   'absurd',
   'couples',
+  'humor',
+  'food',
   'spicy',
 ]);
+
+const VALID_QUESTION_ID_RE =
+  /^(?:classic|deep|absurd|couples|humor|food|spicy)-(?:\d{2}|wyr-\d{4})$/;
 
 let memoryFallbackState: UserState | null = null;
 
@@ -69,7 +81,8 @@ export function sanitizeFontScale(value: unknown): number {
 
 function sanitizeCategories(
   value: unknown,
-  spicyUnlocked: boolean
+  spicyUnlocked: boolean,
+  rawVersion: number
 ): CategoryId[] {
   if (!Array.isArray(value)) {
     return [...DEFAULT_PUBLIC_CATEGORIES];
@@ -84,7 +97,23 @@ function sanitizeCategories(
       )
     )
   );
-  return filtered.length > 0 ? filtered : [...DEFAULT_PUBLIC_CATEGORIES];
+  if (filtered.length === 0) {
+    return [...DEFAULT_PUBLIC_CATEGORIES];
+  }
+
+  // Migrate v1 users who kept all legacy public decks enabled by adding humor and food
+  if (
+    rawVersion < STATE_VERSION &&
+    LEGACY_PUBLIC_CATEGORIES.every((cat) => filtered.includes(cat))
+  ) {
+    for (const added of ['humor', 'food'] as const) {
+      if (!filtered.includes(added)) {
+        filtered.push(added);
+      }
+    }
+  }
+
+  return filtered;
 }
 
 function sanitizeVotes(value: unknown): Record<string, VoteChoice> {
@@ -93,7 +122,10 @@ function sanitizeVotes(value: unknown): Record<string, VoteChoice> {
   }
   const sanitized: Record<string, VoteChoice> = {};
   for (const [key, choice] of Object.entries(value)) {
-    if (choice === 'A' || choice === 'B') {
+    if (
+      VALID_QUESTION_ID_RE.test(key) &&
+      (choice === 'A' || choice === 'B')
+    ) {
       sanitized[key] = choice;
     }
   }
@@ -103,7 +135,12 @@ function sanitizeVotes(value: unknown): Record<string, VoteChoice> {
 function sanitizeFavorites(value: unknown): string[] {
   if (!Array.isArray(value)) return [];
   return Array.from(
-    new Set(value.filter((item): item is string => typeof item === 'string'))
+    new Set(
+      value.filter(
+        (item): item is string =>
+          typeof item === 'string' && VALID_QUESTION_ID_RE.test(item)
+      )
+    )
   );
 }
 
@@ -113,6 +150,10 @@ export function sanitizeState(raw: unknown): UserState {
   }
   const record = raw as Record<string, unknown>;
   const spicyUnlocked = Boolean(record.spicyUnlocked);
+  const rawVersion =
+    typeof record.version === 'number' && Number.isFinite(record.version)
+      ? record.version
+      : 1;
 
   return {
     version: STATE_VERSION,
@@ -121,7 +162,8 @@ export function sanitizeState(raw: unknown): UserState {
     fontScale: sanitizeFontScale(record.fontScale),
     selectedCategories: sanitizeCategories(
       record.selectedCategories,
-      spicyUnlocked
+      spicyUnlocked,
+      rawVersion
     ),
     spicyUnlocked,
     soundEnabled:

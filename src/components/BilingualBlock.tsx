@@ -25,6 +25,8 @@ export function BilingualBlock({
     text,
     topLanguage
   );
+  const showSecondary =
+    primary.trim().toLowerCase() !== secondary.trim().toLowerCase();
 
   return (
     <div className={className}>
@@ -36,14 +38,16 @@ export function BilingualBlock({
         )}
         <span>{primary}</span>
       </p>
-      <p lang={secondaryLang} className={`mt-1.5 break-words ${secondaryClassName}`}>
-        {showLangTags && (
-          <span className="mr-1.5 inline-block rounded bg-slate-900/5 px-1.5 py-0.5 align-middle text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:bg-white/5 dark:text-slate-400">
-            {secondaryLang}
-          </span>
-        )}
-        <span>{secondary}</span>
-      </p>
+      {showSecondary && (
+        <p lang={secondaryLang} className={`mt-1.5 break-words ${secondaryClassName}`}>
+          {showLangTags && (
+            <span className="mr-1.5 inline-block rounded bg-slate-900/5 px-1.5 py-0.5 align-middle text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:bg-white/5 dark:text-slate-400">
+              {secondaryLang}
+            </span>
+          )}
+          <span>{secondary}</span>
+        </p>
+      )}
     </div>
   );
 }

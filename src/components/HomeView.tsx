@@ -69,8 +69,8 @@ export function HomeView({
         </div>
       </div>
 
-      {/* 6-Tile Full-Screen Responsive Bento Grid */}
-      <div className="grid flex-1 auto-rows-fr grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3 lg:gap-5">
+      {/* 8-Tile Full-Screen Responsive Bento Grid */}
+      <div className="grid flex-1 auto-rows-fr grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4 lg:gap-4">
         {/* Tile 1: Mix All Decks */}
         <motion.button
           type="button"
@@ -139,7 +139,7 @@ export function HomeView({
           </div>
         </motion.button>
 
-        {/* Tiles 2-6: 5 Category Decks */}
+        {/* Tiles 2-8: 7 Category Decks */}
         {CATEGORIES.map((category, index) => {
           const stats = progressByCategory[category.id] ?? {
             answered: 0,

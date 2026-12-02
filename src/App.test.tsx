@@ -24,14 +24,28 @@ describe('App end-to-end Home -> Category -> Play flow', () => {
 
   it('shows category Home Screen, plays selected category with percentages, and gates Spicy 18+', async () => {
     const user = userEvent.setup();
-    render(<App />);
+    const { container } = render(<App />);
 
     // Boots on the Category Home Screen
     expect(screen.getByText('Choose a Category')).toBeInTheDocument();
     expect(screen.getByText('Выберите категорию')).toBeInTheDocument();
     expect(screen.getByTestId('category-card-mix')).toBeInTheDocument();
     expect(screen.getByTestId('category-card-deep')).toBeInTheDocument();
+    expect(screen.getByTestId('category-card-humor')).toBeInTheDocument();
+    expect(screen.getByTestId('category-card-food')).toBeInTheDocument();
     expect(screen.getByTestId('category-card-spicy')).toBeInTheDocument();
+    expect(screen.queryByText('18+ · 18+')).not.toBeInTheDocument();
+
+    // Select Food category -> lazily loads Food pack and opens Play Arena
+    await user.click(screen.getByTestId('category-card-food'));
+    await waitFor(() => {
+      expect(screen.getByTestId('option-A')).toBeInTheDocument();
+    });
+    expect(screen.getByText(/Food · Еда/i)).toBeInTheDocument();
+    await user.click(screen.getByTestId('back-home-button'));
+    await waitFor(() => {
+      expect(screen.getByTestId('category-card-deep')).toBeInTheDocument();
+    });
 
     // Select Deep category -> lazily loads Deep pack and opens Play Arena
     await user.click(screen.getByTestId('category-card-deep'));
@@ -41,8 +55,11 @@ describe('App end-to-end Home -> Category -> Play flow', () => {
       expect(screen.getByTestId('option-B')).toBeInTheDocument();
     });
     expect(screen.getByText(/Deep · Глубокое/i)).toBeInTheDocument();
-    expect(screen.getByText(/Would you rather/i)).toBeInTheDocument();
-    expect(screen.getByText(/Что ты выберешь/i)).toBeInTheDocument();
+    const enBlocks = container.querySelectorAll('[lang="en"]');
+    const ruBlocks = container.querySelectorAll('[lang="ru"]');
+    expect(enBlocks.length).toBeGreaterThanOrEqual(3);
+    expect(ruBlocks.length).toBeGreaterThanOrEqual(3);
+    expect(/[а-яА-ЯёЁ]/.test(ruBlocks[0].textContent ?? '')).toBe(true);
 
     // Tap Option A -> percentages animate in and sum to 100%
     await user.click(screen.getByTestId('option-A'));

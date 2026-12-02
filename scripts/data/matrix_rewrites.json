@@ -1,0 +1,746 @@
+{
+  "left": {
+    "absurd": {
+      "Be fluent in fluent squirrel and command a woodland spy network": {
+        "en": "Speak fluent squirrel and run a forest spy network",
+        "ru": "Свободно говорить на беличьем языке и управлять лесной разведкой"
+      },
+      "Be followed everywhere by the world's happiest capybara entourage": {
+        "en": "Have a group of super happy capybaras follow you everywhere",
+        "ru": "Повсюду ходить в компании счастливых капибар"
+      },
+      "Have a magic fridge that spawns any midnight snack instantly": {
+        "en": "Have a magic fridge that makes any midnight snack appear right away",
+        "ru": "Иметь волшебный холодильник, где сразу появляется любой ночной перекус"
+      },
+      "Have a pocket portal straight to a deserted tropical beach": {
+        "en": "Have a pocket portal straight to an empty warm beach",
+        "ru": "Иметь карманный портал прямо на пустой тёплый пляж"
+      },
+      "Have a talking GPS voiced by a hilarious stand-up comedian": {
+        "en": "Have a GPS voiced by a really funny comedian",
+        "ru": "Иметь навигатор, который озвучивает смешной комик"
+      },
+      "Have a tiny personal time machine that only goes back five minutes": {
+        "en": "Have a mini time machine that only goes back 5 minutes",
+        "ru": "Иметь карманную машину времени, которая отматывает только 5 минут назад"
+      },
+      "Own a bottomless backpack that weighs nothing no matter what's inside": {
+        "en": "Have a bottomless backpack that always feels weightless",
+        "ru": "Иметь бездонный рюкзак, который вообще ничего не весит"
+      },
+      "Own a fully functional hoverboard that zooms at 40 mph": {
+        "en": "Have a real hoverboard that goes 40 mph",
+        "ru": "Иметь настоящий летающий скейт, который разгоняется до 65 км/ч"
+      },
+      "Own a magic microwave that cooks five-star feasts in three seconds": {
+        "en": "Have a magic microwave that cooks great meals in 3 seconds",
+        "ru": "Иметь волшебную микроволновку, которая готовит вкусный ужин за 3 секунды"
+      },
+      "Own a magic umbrella that lets you Mary-Poppins float anywhere in town": {
+        "en": "Have a magic umbrella that lets you float anywhere in town",
+        "ru": "Иметь волшебный зонт, на котором можно летать по городу"
+      },
+      "Possess a cozy invisibility cloak that works whenever you want": {
+        "en": "Have an invisibility hoodie you can use anytime",
+        "ru": "Иметь толстовку-невидимку, которую можно включить в любой момент"
+      },
+      "Ride a friendly fire-breathing dragon to beat morning traffic": {
+        "en": "Ride a friendly dragon to skip morning traffic",
+        "ru": "Летать на добром драконе вместо утренних пробок"
+      },
+      "Sleep on a floating cloud bed that adjusts to perfect temperature": {
+        "en": "Sleep on a floating cloud bed that's always the right temperature",
+        "ru": "Спать на парящем облаке, на котором всегда комфортная температура"
+      },
+      "Summon a personal marching band to celebrate every tiny win": {
+        "en": "Summon a live brass band to celebrate every small win",
+        "ru": "Вызывать живой оркестр, чтобы отмечать каждую маленькую победу"
+      },
+      "Turn any mundane chore into an exciting video-game boss level": {
+        "en": "Turn any boring chore into a fun video-game level",
+        "ru": "Превращать любую скучную домашнюю работу в весёлый уровень видеоигры"
+      },
+      "Turn any traffic cone you touch into a giant scoop of gourmet gelato": {
+        "en": "Turn any traffic cone you touch into a big scoop of ice cream",
+        "ru": "Превращать любой дорожный конус от прикосновения в большой шарик мороженого"
+      },
+      "Wear sneakers that let you leap cleanly over parked buses": {
+        "en": "Have sneakers that let you jump right over parked buses",
+        "ru": "Иметь кроссовки, в которых можно перепрыгнуть через автобус"
+      },
+      "Win free lifetime admission to a secret underground treehouse city": {
+        "en": "Get a free lifetime pass to a secret underground treehouse town",
+        "ru": "Получить вечный пропуск в тайный подземный город с домиками на деревьях"
+      }
+    },
+    "classic": {
+      "Always be lucky enough to find front-row seats and golden opportunities": {
+        "en": "Always get lucky with front-row seats and great chances",
+        "ru": "Всегда везёт с лучшими местами и удачными возможностями"
+      },
+      "Always know the winning outcome of any investment before buying": {
+        "en": "Always know if an investment will pay off before you buy",
+        "ru": "Всегда заранее знать, какая покупка или вклад принесёт прибыль"
+      },
+      "Be able to fly anywhere in the world faster than a jet": {
+        "en": "Fly anywhere in the world faster than a plane",
+        "ru": "Уметь летать в любую точку мира быстрее самолёта"
+      },
+      "Be universally liked and respected by everyone you meet": {
+        "en": "Be liked and respected by everyone you meet",
+        "ru": "Сразу нравиться и вызывать уважение у каждого человека"
+      },
+      "Eat any food you love while staying effortlessly fit and healthy": {
+        "en": "Eat whatever food you love and stay fit and healthy",
+        "ru": "Есть любую любимую еду и легко оставаться в отличной форме"
+      },
+      "Enjoy perfect 10/10 health and boundless energy until age 100": {
+        "en": "Have great health and tons of energy until age 100",
+        "ru": "Иметь отличное здоровье и много сил до 100 лет"
+      },
+      "Have a magic credit card that pays for all travel and hotels forever": {
+        "en": "Have a magic card that pays for all flights and hotels forever",
+        "ru": "Иметь карту, которая навсегда оплачивает все билеты и отели"
+      },
+      "Have a personal robot assistant that handles all chores and errands": {
+        "en": "Have a personal robot that does all your chores and errands",
+        "ru": "Иметь личного робота, который делает всю уборку и дела по дому"
+      },
+      "Have the power to heal minor aches and illnesses with a touch": {
+        "en": "Heal minor aches and colds just by touching someone",
+        "ru": "Лечить простую боль и простуду одним прикосновением"
+      },
+      "Instantly master five high-paying career skills of your choice": {
+        "en": "Instantly learn five high-paying job skills of your choice",
+        "ru": "Сразу освоить пять высокооплачиваемых профессий на выбор"
+      },
+      "Need only two hours of sleep per night with zero fatigue": {
+        "en": "Need only 2 hours of sleep a night and feel fully rested",
+        "ru": "Высыпаться всего за 2 часа в сутки и чувствовать себя бодро"
+      },
+      "Never age physically past your absolute prime": {
+        "en": "Stay looking and feeling 25 forever",
+        "ru": "Навсегда оставаться молодым и бодрым, как в 25 лет"
+      },
+      "Own a dream beachfront mansion with zero property taxes": {
+        "en": "Own a beach house with zero taxes or bills",
+        "ru": "Иметь свой дом у моря без налогов и счетов"
+      },
+      "Possess a photographic memory with instant recall": {
+        "en": "Have a photographic memory and remember everything right away",
+        "ru": "Запоминать всё с первого раза и легко вспоминать в нужный момент"
+      },
+      "Receive $5 million tax-free deposited into your account tonight": {
+        "en": "Get $5 million tax-free in your bank account tonight",
+        "ru": "Получить 5 миллионов долларов без налогов на счёт уже сегодня вечером"
+      },
+      "Speak and understand every language on Earth fluently": {
+        "en": "Speak and understand every language in the world",
+        "ru": "Свободно говорить и понимать все языки мира"
+      },
+      "Teleport anywhere on Earth with zero airport hassles": {
+        "en": "Teleport anywhere on Earth and skip every airport",
+        "ru": "Мгновенно переноситься в любую точку мира без аэропортов"
+      },
+      "Win an all-expenses-paid global sabbatical every three years": {
+        "en": "Get a free year-long trip around the world every three years",
+        "ru": "Получать полностью оплаченный год путешествий каждые три года"
+      }
+    },
+    "couples": {
+      "Always agree effortlessly on parenting and life decisions": {
+        "en": "Always agree easily on big life and family choices",
+        "ru": "Всегда легко договариваться о семье и важных планах"
+      },
+      "Always get along famously with each other's entire extended family": {
+        "en": "Always get along great with each other's whole family",
+        "ru": "Всегда отлично ладить с родителями и роднёй друг друга"
+      },
+      "Always share the exact same sleep schedule and energy levels": {
+        "en": "Always want to sleep and wake up at the same time",
+        "ru": "Всегда совпадать по режиму сна и уровню сил"
+      },
+      "Always stay healthy and energetic together well into your 90s": {
+        "en": "Stay healthy and active together well into your 90s",
+        "ru": "Вместе оставаться здоровыми и бодрыми даже после 90 лет"
+      },
+      "Always wake up well-rested and cheerful beside each other": {
+        "en": "Always wake up rested and in a good mood together",
+        "ru": "Всегда просыпаться рядом выспавшимися и в хорошем настроении"
+      },
+      "Be able to freeze time for one extra hour together every evening": {
+        "en": "Pause time for one extra hour together every evening",
+        "ru": "Останавливать время на один лишний час вдвоём каждый вечер"
+      },
+      "Have a cozy vacation home on both the beach and in the mountains": {
+        "en": "Have a vacation home by the beach and one in the mountains",
+        "ru": "Иметь уютный домик и у моря, и в горах"
+      },
+      "Have a live-in private chef who cooks healthy gourmet dinners nightly": {
+        "en": "Have a private chef cook healthy tasty dinners every night",
+        "ru": "Иметь личного повара, который каждый вечер готовит вкусные полезные ужины"
+      },
+      "Have an unbreakable communication bond where misunderstandings vanish": {
+        "en": "Always understand each other with zero misunderstandings",
+        "ru": "Всегда понимать друг друга с полуслова без обид и недомолвок"
+      },
+      "Have date nights that feel as exciting as your first month forever": {
+        "en": "Keep date nights as fun as your very first month forever",
+        "ru": "Навсегда сохранить свидания такими же яркими, как в первый месяц"
+      },
+      "Have identical taste in movies, music, food, and interior design": {
+        "en": "Have the exact same taste in movies, music, food, and home style",
+        "ru": "Иметь одинаковый вкус в кино, музыке, еде и интерьере"
+      },
+      "Never have a single money argument with your partner again": {
+        "en": "Never argue about money with your partner again",
+        "ru": "Больше никогда не спорить из-за денег"
+      },
+      "Never have to do laundry, dishes, or cleaning as a couple ever again": {
+        "en": "Never have to do laundry, dishes, or cleaning together again",
+        "ru": "Больше никогда не стирать, не мыть посуду и не убираться дома"
+      },
+      "Own your dream home together completely mortgage-free": {
+        "en": "Own your dream home together with no mortgage",
+        "ru": "Жить вдвоём в доме мечты без ипотеки и кредитов"
+      },
+      "Receive two free round-trip international flights together every year": {
+        "en": "Get two free round-trip flights anywhere together every year",
+        "ru": "Получать два бесплатных перелёта в любую страну каждый год"
+      },
+      "Retire together in comfort at age 45": {
+        "en": "Stop working and live comfortably together from age 45",
+        "ru": "Вместе перестать работать в 45 лет и спокойно жить в достатке"
+      },
+      "Win a lifetime pass to stay at any boutique hotel worldwide together": {
+        "en": "Get free stays at any nice hotel in the world together forever",
+        "ru": "Бесплатно останавливаться вдвоём в любых хороших отелях мира всю жизнь"
+      },
+      "Work only three days a week each while keeping your full income": {
+        "en": "Only work 3 days a week each for full pay",
+        "ru": "Работать каждому всего 3 дня в неделю за полную зарплату"
+      }
+    },
+    "deep": {
+      "Achieve total, unshakable inner peace for the rest of your life": {
+        "en": "Feel completely calm inside for the rest of your life",
+        "ru": "Жить спокойно и не переживать по пустякам до конца жизни"
+      },
+      "Always discern truth from manipulation in every human conversation": {
+        "en": "Always tell when someone is being honest or trying to trick you",
+        "ru": "Всегда точно видеть, кто говорит правду, а кто пытается тобой манипулировать"
+      },
+      "Create a timeless masterpiece of art or literature remembered for 1,000 years": {
+        "en": "Make a famous book or artwork remembered for 1,000 years",
+        "ru": "Создать известную книгу или картину, которую будут помнить 1000 лет"
+      },
+      "Erase all fear of failure and rejection from your mind permanently": {
+        "en": "Never feel afraid of failing or being rejected again",
+        "ru": "Навсегда перестать бояться ошибок и отказа"
+      },
+      "Experience complete clarity about your true life purpose tomorrow": {
+        "en": "Know for sure what you really want to do with your life tomorrow",
+        "ru": "Уже завтра точно понять, чем на самом деле хочешь заниматься в жизни"
+      },
+      "Find a once-in-a-century soulmate love that lasts fifty years": {
+        "en": "Find the love of your life and stay happy together for 50 years",
+        "ru": "Встретить свою настоящую любовь и счастливо прожить вместе 50 лет"
+      },
+      "Guarantee lifelong health and happiness for your entire family": {
+        "en": "Guarantee lifelong health and happiness for your whole family",
+        "ru": "Гарантировать своей семье здоровье и счастье на всю жизнь"
+      },
+      "Have an unbreakable circle of five deeply loyal lifelong friends": {
+        "en": "Have five loyal best friends for your entire life",
+        "ru": "Иметь пятерых надёжных и верных друзей на всю жизнь"
+      },
+      "Heal every lingering emotional wound from your childhood overnight": {
+        "en": "Let go of every bad memory from your childhood overnight",
+        "ru": "За одну ночь отпустить все старые детские обиды"
+      },
+      "Know with certainty the meaning and origin of the universe": {
+        "en": "Know for sure how the universe started and why it exists",
+        "ru": "Точно знать, как появилась Вселенная и в чём её смысл"
+      },
+      "Leave a philanthropic legacy that transforms an entire nation": {
+        "en": "Donate money that makes life much better for a whole country",
+        "ru": "Помочь деньгами так, чтобы жизнь в целой стране стала намного лучше"
+      },
+      "Live to be a vibrant, sharp-minded 120 years old": {
+        "en": "Live to 120 while staying healthy and sharp",
+        "ru": "Дожить до 120 лет в хорошем здоровье и ясном уме"
+      },
+      "Make a scientific discovery that saves millions of human lives": {
+        "en": "Make a discovery that saves millions of lives",
+        "ru": "Сделать открытие, которое спасёт миллионы жизней"
+      },
+      "Master complete mindfulness so you never suffer from anxiety again": {
+        "en": "Never feel anxious or stressed out again",
+        "ru": "Больше никогда не страдать от тревоги и стресса"
+      },
+      "Relive your single happiest decade with the wisdom you hold today": {
+        "en": "Relive your best 10 years knowing everything you know today",
+        "ru": "Заново прожить свои лучшие 10 лет с нынешним опытом"
+      },
+      "Spend one magical extra week with someone you deeply miss": {
+        "en": "Spend one more week with someone you really miss",
+        "ru": "Провести ещё одну неделю с человеком, по которому очень скучаешь"
+      },
+      "Travel to every corner of the planet with zero financial worries": {
+        "en": "Travel anywhere in the world without worrying about money",
+        "ru": "Путешествовать по всему миру и не думать о деньгах"
+      },
+      "Understand every animal, ecosystem, and hidden rhythm of nature": {
+        "en": "Understand every animal and how nature works",
+        "ru": "Понимать всех животных и то, как устроена природа"
+      }
+    },
+    "spicy": {
+      "Always climax simultaneously with your partner": {
+        "en": "Always finish at the exact same time as your partner",
+        "ru": "Всегда кончать одновременно с партнёром"
+      },
+      "Always feel 100% confident and irresistible naked": {
+        "en": "Always feel totally confident and hot when naked",
+        "ru": "Всегда чувствовать себя уверенно и сексуально без одежды"
+      },
+      "Discover a secret kink that doubles your pleasure overnight": {
+        "en": "Find a new turn-on that doubles your pleasure right away",
+        "ru": "Найти новое желание, которое сразу сделает секс вдвое приятнее"
+      },
+      "Enjoy effortless, electric chemistry with your partner forever": {
+        "en": "Keep amazing sexual chemistry with your partner forever",
+        "ru": "Навсегда сохранить сильное притяжение с партнёром"
+      },
+      "Enjoy intensely romantic, candlelit seduction twice a week": {
+        "en": "Have slow, romantic candlelit sex twice a week",
+        "ru": "Дважды в неделю устраивать долгий романтический секс при свечах"
+      },
+      "Enjoy thrilling, heart-pounding hotel hookups every month": {
+        "en": "Have exciting hotel nights every single month",
+        "ru": "Каждый месяц устраивать жаркие ночи в отеле"
+      },
+      "Experience spontaneous, movie-worthy passion every vacation": {
+        "en": "Have wild, spontaneous sex on every single vacation",
+        "ru": "Каждый отпуск проводить со страстным и спонтанным сексом"
+      },
+      "Experience the best oral pleasure of your entire life": {
+        "en": "Have the best oral sex of your entire life",
+        "ru": "Получить лучший оральный секс в своей жизни"
+      },
+      "Get an unforgettable wild night with your ultimate crush": {
+        "en": "Spend one wild night with your biggest crush",
+        "ru": "Провести жаркую ночь с человеком, по которому давно сохнешь"
+      },
+      "Have a partner who fulfills your wildest fantasy on demand": {
+        "en": "Have a partner who says yes to your wildest fantasy anytime",
+        "ru": "Иметь партнёра, который в любой момент готов исполнить твою смелую фантазию"
+      },
+      "Have a partner who gives legendary sensual massages every night": {
+        "en": "Have a partner who gives amazing body massages every night",
+        "ru": "Иметь партнёра, который каждый вечер делает классный расслабляющий массаж"
+      },
+      "Have a passionate getaway in a luxury overwater bungalow": {
+        "en": "Have a romantic weekend in a private house over the water",
+        "ru": "Провести страстные выходные в домике прямо над водой"
+      },
+      "Have incredible, earth-shattering morning sex every Sunday": {
+        "en": "Have amazing morning sex every single Sunday",
+        "ru": "Каждое воскресенье просыпаться с отличным утренним сексом"
+      },
+      "Have mind-blowing 10/10 sex every single weekend": {
+        "en": "Have 10/10 sex every single weekend",
+        "ru": "Заниматься отличным сексом на 10 из 10 каждые выходные"
+      },
+      "Have telepathic awareness of what turns your partner on instantly": {
+        "en": "Always know right away what turns your partner on",
+        "ru": "Всегда сразу понимать, что именно сейчас заводит партнёра"
+      },
+      "Have unlimited stamina with zero fatigue afterward": {
+        "en": "Have endless energy in bed and never get tired",
+        "ru": "Вообще не уставать в постели и всегда иметь силы продолжать"
+      },
+      "Master every tantric technique for hours of pure ecstasy": {
+        "en": "Be amazing in bed and last for hours every time",
+        "ru": "Быть супер в постели и заниматься сексом часами"
+      },
+      "Never experience an awkward or dry moment in bed again": {
+        "en": "Never have an awkward moment in bed ever again",
+        "ru": "Больше никогда не сталкиваться с неловкостью в постели"
+      }
+    }
+  },
+  "right": {
+    "absurd": {
+      "a dramatic gong strikes loudly every time you sit down": {
+        "en": "a loud gong plays every time you sit down",
+        "ru": "каждый раз, когда ты садишься, будет громко бить гонг"
+      },
+      "all pigeons within a mile aggressively judge your hairstyle": {
+        "en": "every pigeon nearby stares and judges your hair",
+        "ru": "все голуби вокруг будут осуждающе смотреть на твою причёску"
+      },
+      "every banana you peel is somehow already sliced into tiny stars": {
+        "en": "every banana you peel is already cut into little stars",
+        "ru": "каждый очищенный банан уже будет нарезан маленькими звёздочками"
+      },
+      "every chair you sit on emits one quiet duck quack": {
+        "en": "every chair you sit on lets out a quiet duck quack",
+        "ru": "каждый стул, на который ты садишься, будет тихо крякать"
+      },
+      "every mirror reflects you wearing a tiny invisible-to-others top hat": {
+        "en": "mirrors always show you wearing a tiny hat nobody else sees",
+        "ru": "в любом зеркале на тебе будет маленькая шляпа, которую видишь только ты"
+      },
+      "every receipt you touch turns instantly into a mildly encouraging fortune cookie note": {
+        "en": "every receipt you touch turns into a fortune cookie note",
+        "ru": "каждый чек в твоих руках будет превращаться в записку с предсказанием"
+      },
+      "every sandwich you make automatically cuts itself into four tiny triangles": {
+        "en": "every sandwich you make cuts itself into four little triangles",
+        "ru": "каждый твой бутерброд сам будет разрезаться на четыре треугольника"
+      },
+      "you can only drink liquids through curly neon crazy straws": {
+        "en": "you can only drink through bright curly straws",
+        "ru": "пить можно будет только через яркие закрученные трубочки"
+      },
+      "you have to carry a decorative rubber chicken in your backpack everywhere": {
+        "en": "you must carry a rubber chicken in your bag everywhere",
+        "ru": "придётся везде носить с собой в сумке резиновую курицу"
+      },
+      "you have to refer to Tuesday exclusively as 'Mega-Monday Two'": {
+        "en": "you must always call Tuesday 'Mega-Monday Two'",
+        "ru": "вторник придётся всегда называть «Мега-понедельником два»"
+      },
+      "you must do a quick jazz-hands flourish every time you open a door": {
+        "en": "you have to wave your hands like you're on stage every time you open a door",
+        "ru": "каждый раз, открывая дверь, придётся делать жест руками как на сцене"
+      },
+      "you must greet every automatic door with a respectful bow": {
+        "en": "you have to bow politely to every automatic door",
+        "ru": "каждой автоматической двери придётся вежливо кланяться"
+      },
+      "you must wear neon lime-green Crocs on every single occasion": {
+        "en": "you have to wear bright neon-green Crocs everywhere you go",
+        "ru": "придётся везде ходить только в ярко-зелёных кроксах"
+      },
+      "you occasionally sneeze out a single harmless sparkling soap bubble": {
+        "en": "you sometimes sneeze out a soap bubble",
+        "ru": "иногда ты будешь чихать мыльным пузырём"
+      },
+      "your alarm clock yells 'RISE, MORTAL!' at maximum volume daily": {
+        "en": "your alarm yells 'GET UP, HUMAN!' at full volume every day",
+        "ru": "твой будильник каждый день на всю громкость будет орать: «ПОДЪЁМ!»"
+      },
+      "your footsteps play faint cartoon tiptoe piano notes on wood floors": {
+        "en": "your footsteps play quiet cartoon tiptoe notes on wood floors",
+        "ru": "твои шаги по дереву будут звучать как мультяшная музыка на цыпочках"
+      },
+      "your hair briefly stands straight up like Einstein whenever you laugh": {
+        "en": "your hair pops straight up like Einstein every time you laugh",
+        "ru": "каждый раз, когда ты смеёшься, волосы будут вставать дыбом"
+      },
+      "your phone ringtone is permanently a heroic kazoo solo": {
+        "en": "your phone ringtone is stuck on a loud kazoo song forever",
+        "ru": "на звонке телефона навсегда останется писклявая дудочка"
+      }
+    },
+    "classic": {
+      "you can never drink coffee, tea, or soda ever again": {
+        "en": "you can never drink coffee, tea, or soda again",
+        "ru": "больше никогда не сможешь пить кофе, чай и газировку"
+      },
+      "you can never drive a car yourself—only public transit or passengers": {
+        "en": "you can never drive a car yourself—only ride or take transit",
+        "ru": "больше никогда не сможешь водить машину сам — только пассажиром или на транспорте"
+      },
+      "you can never eat cheese, chocolate, or fried foods again": {
+        "en": "you can never eat cheese, chocolate, or fried food again",
+        "ru": "больше никогда не сможешь есть сыр, шоколад и жареную еду"
+      },
+      "you can never listen to music with lyrics—instrumentals only": {
+        "en": "you can only listen to music without words",
+        "ru": "сможешь слушать только музыку без слов"
+      },
+      "you can never own a smartphone—only a desktop computer at home": {
+        "en": "you can never own a smartphone—only a home computer",
+        "ru": "не сможешь иметь смартфон — только компьютер дома"
+      },
+      "you can never sleep in the same bed for more than 30 nights straight": {
+        "en": "you can never sleep in the same bed for more than 30 nights in a row",
+        "ru": "не сможешь спать в одной кровати больше 30 ночей подряд"
+      },
+      "you can never take photographs or appear in photos again": {
+        "en": "you can never take photos or be in any photo again",
+        "ru": "больше никогда не сможешь фотографировать и попадать на фото"
+      },
+      "you can never watch movies or TV shows again": {
+        "en": "you can never watch movies or TV shows again",
+        "ru": "больше никогда не сможешь смотреть фильмы и сериалы"
+      },
+      "you can only wear shades of beige and gray for the rest of your life": {
+        "en": "you can only wear beige and gray clothes for life",
+        "ru": "всю жизнь придётся носить только серую и бежевую одежду"
+      },
+      "you have to speak strictly in the truth with zero white lies ever": {
+        "en": "you always have to tell the complete truth—no white lies",
+        "ru": "придётся всегда говорить только правду, даже в мелочах"
+      },
+      "you have to spend one full month every winter in a freezing cabin": {
+        "en": "you have to spend one month every winter in a freezing cabin",
+        "ru": "каждую зиму придётся месяц жить в холодном деревянном доме"
+      },
+      "you have to wake up at 5:30 AM every single day of the year": {
+        "en": "you have to wake up at 5:30 AM every single day",
+        "ru": "придётся вставать в 5:30 утра каждый день"
+      },
+      "you lose your sense of taste for spicy and sweet foods": {
+        "en": "you can no longer taste sweet or spicy food",
+        "ru": "перестанешь чувствовать вкус сладкой и острой еды"
+      },
+      "you must donate 20% of your free time to community service": {
+        "en": "you have to spend 20% of your free time volunteering",
+        "ru": "придётся отдавать 20% свободного времени на волонтёрство"
+      },
+      "you must give up all social media and video games permanently": {
+        "en": "you have to give up all social media and video games forever",
+        "ru": "придётся навсегда отказаться от соцсетей и видеоигр"
+      },
+      "you must live at least 100 miles away from any major city": {
+        "en": "you have to live at least 100 miles from any big city",
+        "ru": "придётся жить минимум в 150 км от любого большого города"
+      },
+      "you must walk at least 10,000 steps every single day without fail": {
+        "en": "you have to walk 10,000 steps every single day",
+        "ru": "придётся каждый день проходить минимум 10 000 шагов"
+      },
+      "you must write a 500-word handwritten journal entry every night": {
+        "en": "you have to write a page in a paper diary every night",
+        "ru": "каждый вечер придётся писать от руки целую страницу в дневнике"
+      }
+    },
+    "couples": {
+      "neither of you can ever have social media accounts again": {
+        "en": "neither of you can ever use social media again",
+        "ru": "ни одному из вас нельзя будет заводить соцсети"
+      },
+      "you can never drink coffee or alcohol together again": {
+        "en": "you can never drink coffee or alcohol together again",
+        "ru": "вам больше никогда нельзя пить кофе и алкоголь вместе"
+      },
+      "you can never live closer than 500 miles to either family": {
+        "en": "you can never live closer than 500 miles to either family",
+        "ru": "вам нельзя будет жить ближе 800 км к родителям любого из вас"
+      },
+      "you can never order takeout or eat at fast-food places again": {
+        "en": "you can never order delivery or eat fast food again",
+        "ru": "вам больше никогда нельзя заказывать доставку и есть фастфуд"
+      },
+      "you can never own a TV in your house again": {
+        "en": "you can never have a TV at home again",
+        "ru": "у вас дома больше никогда не будет телевизора"
+      },
+      "you can never own a car and must rely on bikes and transit": {
+        "en": "you can never own a car—only bikes and public transit",
+        "ru": "у вас не будет машины — только велосипеды и транспорт"
+      },
+      "you can never sleep in past 7:00 AM on weekends": {
+        "en": "you can never sleep past 7:00 AM on weekends",
+        "ru": "вам нельзя будет спать дольше 7 утра по выходным"
+      },
+      "you can only travel by train or car—no airplanes for ten years": {
+        "en": "you can only travel by train or car for 10 years—no flights",
+        "ru": "10 лет можно будет ездить только на машине или поезде — без самолётов"
+      },
+      "you have to let your partner choose every haircut you get": {
+        "en": "your partner gets to pick every haircut you get",
+        "ru": "партнёр каждый раз будет сам выбирать тебе стрижку"
+      },
+      "you have to live in a place where it rains 200 days a year": {
+        "en": "you have to live somewhere that rains 200 days a year",
+        "ru": "вам придётся жить в городе, где 200 дней в году идёт дождь"
+      },
+      "you have to share one single smartphone between both of you": {
+        "en": "you both have to share one smartphone",
+        "ru": "вам придётся пользоваться одним телефоном на двоих"
+      },
+      "you have to share one tiny bathroom with a single sink forever": {
+        "en": "you have to share one tiny bathroom forever",
+        "ru": "вам придётся навсегда делить одну крошечную ванную"
+      },
+      "you have to wear matching outfits every single Sunday": {
+        "en": "you have to wear matching outfits every Sunday",
+        "ru": "каждое воскресенье вам придётся одеваться в одинаковую одежду"
+      },
+      "you must cook every single meal together from scratch": {
+        "en": "you have to cook every meal at home together from scratch",
+        "ru": "всю еду придётся каждый день готовить дома с нуля вместе"
+      },
+      "you must host a neighbor's noisy dog every other weekend": {
+        "en": "you have to watch a loud neighbor's dog every other weekend",
+        "ru": "каждые вторые выходные придётся сидеть с шумной соседской собакой"
+      },
+      "you must move to a brand-new city every three years": {
+        "en": "you have to move to a new city every 3 years",
+        "ru": "каждые 3 года вам придётся переезжать в новый город"
+      },
+      "you must share one single twin-sized bed for the next five years": {
+        "en": "you have to sleep on a narrow single bed together for 5 years",
+        "ru": "следующие 5 лет придётся спать вдвоём на одной узкой кровати"
+      },
+      "you must spend every major holiday at a campsite": {
+        "en": "you have to spend every big holiday camping in tents",
+        "ru": "все крупные праздники придётся встречать в палатке на природе"
+      }
+    },
+    "deep": {
+      "nobody outside your immediate circle will ever know your name": {
+        "en": "nobody outside your close circle will ever know your name",
+        "ru": "никто за пределами твоего близкого круга никогда не узнает твоего имени"
+      },
+      "you can never again enjoy competitive games or ambition": {
+        "en": "you won't feel excited by winning or chasing big goals anymore",
+        "ru": "ты больше не сможешь радоваться победам и большим целям"
+      },
+      "you can never capture photos or recordings of your memories": {
+        "en": "you can never take photos or videos to remember moments",
+        "ru": "ты никогда не сможешь снимать фото и видео на память"
+      },
+      "you can never live in your home country again": {
+        "en": "you can never live in your home country again",
+        "ru": "ты больше никогда не сможешь жить в родной стране"
+      },
+      "you can never receive public credit, awards, or applause for your work": {
+        "en": "you will never get praise, awards, or credit for your work",
+        "ru": "ты никогда не получишь славы, наград и благодарности за свой труд"
+      },
+      "you can never tell anyone the secret of how it happened": {
+        "en": "you can never tell anyone how it happened",
+        "ru": "ты никогда никому не сможешь рассказать, как это вышло"
+      },
+      "you can never travel faster than a train or sailboat again": {
+        "en": "you can never travel faster than a train or boat again",
+        "ru": "ты больше не сможешь передвигаться быстрее поезда или корабля"
+      },
+      "you have to live modestly with zero luxury possessions": {
+        "en": "you have to live simply with no expensive stuff",
+        "ru": "тебе придётся жить скромно и без дорогих вещей"
+      },
+      "you have to wake up before dawn every day for quiet reflection": {
+        "en": "you have to wake up before sunrise every day for quiet thinking",
+        "ru": "каждый день придётся вставать до рассвета, чтобы побыть в тишине"
+      },
+      "you lose all ability to feel nostalgic about the past": {
+        "en": "you stop feeling nostalgic about the past",
+        "ru": "ты больше никогда не будешь скучать по прошлому"
+      },
+      "you must give away 50% of everything you earn for the rest of your life": {
+        "en": "you have to give away half of all the money you earn for life",
+        "ru": "всю жизнь придётся отдавать половину всего, что зарабатываешь"
+      },
+      "you must give up all digital screens and live analog forever": {
+        "en": "you have to give up all screens and phones forever",
+        "ru": "придётся навсегда отказаться от телефонов, компьютеров и любых экранов"
+      },
+      "you must leave behind every current material item and start fresh": {
+        "en": "you have to leave behind everything you own and start from zero",
+        "ru": "придётся оставить все свои вещи и начать жизнь с нуля"
+      },
+      "you must move far away from the city to a quiet mountain village": {
+        "en": "you have to move far away to a small mountain village",
+        "ru": "придётся уехать далеко от города в тихую горную деревню"
+      },
+      "you must spend every winter in near-total darkness above the Arctic Circle": {
+        "en": "you have to spend every winter in dark northern towns",
+        "ru": "каждую зиму придётся проводить в темноте далеко на севере"
+      },
+      "you must spend two hours every single day in total solitude": {
+        "en": "you have to spend 2 hours completely alone every day",
+        "ru": "придётся каждый день проводить два часа совсем одному"
+      },
+      "you will always feel other people's sadness twice as intensely": {
+        "en": "you will always feel other people's sadness twice as strong",
+        "ru": "ты всегда будешь чувствовать чужую грусть вдвое острее"
+      },
+      "you will occasionally forget small trivial details like movie plots": {
+        "en": "you will sometimes forget small details like movie plots",
+        "ru": "иногда ты будешь забывать мелочи вроде сюжетов фильмов"
+      }
+    },
+    "spicy": {
+      "cheesy 1980s elevator jazz must play loudly in the background": {
+        "en": "loud 80s elevator music has to play in the background",
+        "ru": "на фоне всё время будет громко играть скучный джаз из 80-х"
+      },
+      "it can never happen in a bed—only elsewhere in the house": {
+        "en": "it can never happen in a bed—only somewhere else in the house",
+        "ru": "в кровати этим заниматься нельзя — только в других местах дома"
+      },
+      "it can only happen between 6 AM and 8 AM": {
+        "en": "it can only happen between 6 AM and 8 AM",
+        "ru": "делать это можно только с 6 до 8 утра"
+      },
+      "the lights must stay at 100% full brightness the entire time": {
+        "en": "all the lights have to stay super bright the whole time",
+        "ru": "яркий свет придётся держать включённым всё время"
+      },
+      "you can never kiss on the lips during the session": {
+        "en": "you can never kiss on the lips while doing it",
+        "ru": "во время секса нельзя целоваться в губы"
+      },
+      "you can never make a single sound during it": {
+        "en": "you can't make a single sound while doing it",
+        "ru": "при этом нельзя издать ни единого звука"
+      },
+      "you can never use any toys or accessories ever again": {
+        "en": "you can never use any sex toys again",
+        "ru": "больше никогда нельзя пользоваться секс-игрушками"
+      },
+      "you can never use dirty talk again": {
+        "en": "you can never use dirty talk again",
+        "ru": "тебе больше никогда нельзя говорить пошлости"
+      },
+      "you can never use your hands—only your lips and body": {
+        "en": "you can't use your hands—only your lips and body",
+        "ru": "руками пользоваться нельзя — только губами и телом"
+      },
+      "you can only ever do it in completely pitch-black darkness": {
+        "en": "you can only do it in total darkness",
+        "ru": "делать это можно только в полной темноте"
+      },
+      "you have to debrief and rate it out of 10 immediately afterward": {
+        "en": "you have to talk about it and rate it out of 10 right after",
+        "ru": "сразу после придётся всё обсудить и поставить оценку из 10"
+      },
+      "you have to keep socks on every single time": {
+        "en": "you have to keep your socks on every single time",
+        "ru": "каждый раз придётся оставаться в носках"
+      },
+      "you have to maintain unbroken eye contact the whole time": {
+        "en": "you have to keep looking each other in the eyes the whole time",
+        "ru": "всё время придётся не отрываясь смотреть друг другу в глаза"
+      },
+      "you have to whisper politely like you're in a library": {
+        "en": "you have to whisper politely like you're in a library",
+        "ru": "говорить придётся тихим вежливым шёпотом, как в библиотеке"
+      },
+      "you must keep at least one piece of clothing on the whole time": {
+        "en": "you have to keep at least one piece of clothing on",
+        "ru": "на тебе всё время должна оставаться хотя бы одна вещь"
+      },
+      "you must spend 30 full minutes cuddling quietly beforehand": {
+        "en": "you have to cuddle quietly for 30 minutes before starting",
+        "ru": "перед этим придётся 30 минут молча обниматься"
+      },
+      "you must wear a blindfold from start to finish": {
+        "en": "you have to wear a blindfold from start to finish",
+        "ru": "тебе придётся быть в повязке на глазах от начала и до конца"
+      },
+      "your partner gets to pick a ridiculous theme song every time": {
+        "en": "your partner picks a goofy theme song every time",
+        "ru": "партнёр каждый раз сам будет включать смешную песню"
+      }
+    }
+  }
+}

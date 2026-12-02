@@ -33,12 +33,12 @@ export const COUPLES_QUESTIONS: Question[] = [
     id: 'couples-03',
     category: 'couples',
     optionA: {
-      en: 'Have a partner who is brutally honest even when it stings',
-      ru: 'Партнёр, который всегда говорит правду в лоб, даже если это задевает',
+      en: 'Have a partner who is blunt and honest even when it hurts',
+      ru: 'Иметь партнёра, который всегда говорит правду прямо, даже если это обидно',
     },
     optionB: {
       en: 'Have a partner who softens every truth to keep the peace',
-      ru: 'Партнёр, который сглаживает углы и недоговаривает ради спокойствия',
+      ru: 'Иметь партнёра, который сглаживает углы и недоговаривает ради спокойствия',
     },
     seedVotesA: 1580,
     seedVotesB: 540,
@@ -146,7 +146,7 @@ export const COUPLES_QUESTIONS: Question[] = [
     category: 'couples',
     optionA: {
       en: 'Know every ex your partner ever dated in full detail',
-      ru: 'Знать все подробности о каждом бывшем партнёре вашей половинки',
+      ru: 'Знать все подробности о каждом бывшем партнёре твоей половинки',
     },
     optionB: {
       en: 'Know nothing about each other’s romantic past at all',
@@ -159,12 +159,12 @@ export const COUPLES_QUESTIONS: Question[] = [
     id: 'couples-12',
     category: 'couples',
     optionA: {
-      en: 'Celebrate anniversaries with heartfelt handwritten letters',
+      en: 'Celebrate anniversaries with sweet handwritten letters',
       ru: 'Отмечать годовщины искренними письмами от руки',
     },
     optionB: {
-      en: 'Celebrate anniversaries with fancy dinners and dressed-up nights out',
-      ru: 'Отмечать годовщины красивым ужином в ресторане при параде',
+      en: 'Celebrate anniversaries with nice dinners and dressing up',
+      ru: 'Отмечать годовщины красивым ужином в ресторане в нарядной одежде',
     },
     seedVotesA: 1090,
     seedVotesB: 1060,
@@ -174,11 +174,11 @@ export const COUPLES_QUESTIONS: Question[] = [
     category: 'couples',
     optionA: {
       en: 'Have your partner choose all your outfits for a month',
-      ru: 'Чтобы партнёр выбирал всю вашу одежду целый месяц',
+      ru: 'Чтобы партнёр выбирал всю твою одежду целый месяц',
     },
     optionB: {
       en: 'Have your partner order your food at every restaurant for a month',
-      ru: 'Чтобы партнёр заказывал за вас еду в каждом ресторане целый месяц',
+      ru: 'Чтобы партнёр заказывал за тебя еду в каждом ресторане целый месяц',
     },
     seedVotesA: 830,
     seedVotesB: 1290,
@@ -243,12 +243,12 @@ export const COUPLES_QUESTIONS: Question[] = [
     id: 'couples-18',
     category: 'couples',
     optionA: {
-      en: 'Hear “I love you” effortlessly ten times a day',
-      ru: 'Слышать «я тебя люблю» по десять раз на дню',
+      en: 'Hear “I love you” out loud ten times a day',
+      ru: 'Слышать «я тебя люблю» по десять раз в день',
     },
     optionB: {
-      en: 'Hear it rarely, only through big undeniable actions',
-      ru: 'Слышать это редко, но постоянно видеть заботу в поступках',
+      en: 'Hear it rarely, only see it through big caring actions',
+      ru: 'Слышать это редко, но постоянно видеть заботу в делах',
     },
     seedVotesA: 880,
     seedVotesB: 1260,

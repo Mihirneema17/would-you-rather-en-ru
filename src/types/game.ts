@@ -9,7 +9,14 @@ export interface BilingualText {
   ru: string;
 }
 
-export type CategoryId = 'classic' | 'deep' | 'absurd' | 'couples' | 'spicy';
+export type CategoryId =
+  | 'classic'
+  | 'deep'
+  | 'absurd'
+  | 'couples'
+  | 'humor'
+  | 'food'
+  | 'spicy';
 
 export interface CategoryMeta {
   id: CategoryId;

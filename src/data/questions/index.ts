@@ -5,6 +5,8 @@ import { ABSURD_QUESTIONS } from './absurd';
 import { CLASSIC_QUESTIONS } from './classic';
 import { COUPLES_QUESTIONS } from './couples';
 import { DEEP_QUESTIONS } from './deep';
+import { FOOD_QUESTIONS } from './food';
+import { HUMOR_QUESTIONS } from './humor';
 import { SPICY_QUESTIONS } from './spicy';
 
 export { CATEGORY_TOTAL_COUNTS, PACK_IMPORTED_COUNTS };
@@ -14,6 +16,8 @@ export const EXISTING_BY_CATEGORY: Record<CategoryId, Question[]> = {
   deep: DEEP_QUESTIONS,
   absurd: ABSURD_QUESTIONS,
   couples: COUPLES_QUESTIONS,
+  humor: HUMOR_QUESTIONS,
+  food: FOOD_QUESTIONS,
   spicy: SPICY_QUESTIONS,
 };
 
@@ -22,6 +26,8 @@ export const EXISTING_QUESTIONS: Question[] = [
   ...DEEP_QUESTIONS,
   ...ABSURD_QUESTIONS,
   ...COUPLES_QUESTIONS,
+  ...HUMOR_QUESTIONS,
+  ...FOOD_QUESTIONS,
   ...SPICY_QUESTIONS,
 ];
 
@@ -37,7 +43,7 @@ export const PUBLIC_QUESTION_COUNT =
   TOTAL_QUESTION_COUNT - CATEGORY_TOTAL_COUNTS.spicy;
 
 const ID_CATEGORY_RE =
-  /^(classic|deep|absurd|couples|spicy)-(?:\d{2}|wyr-\d{4})$/;
+  /^(classic|deep|absurd|couples|humor|food|spicy)-(?:\d{2}|wyr-\d{4})$/;
 
 const loadedByCategory: Partial<Record<CategoryId, Question[]>> = {};
 const inflightLoads: Partial<Record<CategoryId, Promise<Question[]>>> = {};
@@ -95,6 +101,10 @@ async function importRawPack(category: CategoryId): Promise<CompactQuestionPack>
       return (await import('../packs/absurd.json')).default;
     case 'couples':
       return (await import('../packs/couples.json')).default;
+    case 'humor':
+      return (await import('../packs/humor.json')).default;
+    case 'food':
+      return (await import('../packs/food.json')).default;
     case 'spicy':
       return (await import('../packs/spicy.json')).default;
   }
@@ -171,6 +181,8 @@ export async function loadAllQuestions(): Promise<Question[]> {
     'deep',
     'absurd',
     'couples',
+    'humor',
+    'food',
     'spicy',
   ]);
 }

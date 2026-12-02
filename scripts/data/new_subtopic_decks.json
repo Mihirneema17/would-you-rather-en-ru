@@ -1,0 +1,1514 @@
+{
+  "humor": [
+    {
+      "a": { "en": "Accidentally call your boss 'Mom' on a team call", "ru": "Случайно назвать начальника «мамой» на созвоне" },
+      "b": { "en": "Accidentally send a voice note of you singing in the shower to a work chat", "ru": "Случайно скинуть в рабочий чат голосовое, где ты поёшь в душе" }
+    },
+    {
+      "a": { "en": "Have your stomach growl loudly during every quiet moment in a meeting", "ru": "Чтобы живот громко урчал в каждую тихую паузу на встрече" },
+      "b": { "en": "Have your phone read every incoming text out loud at half volume", "ru": "Чтобы телефон вслух зачитывал каждое входящее сообщение на средней громкости" }
+    },
+    {
+      "a": { "en": "Wave back enthusiastically at someone waving at the person behind you", "ru": "Радостно помахать человеку, который на самом деле махал кому-то за твоей спиной" },
+      "b": { "en": "Say 'you too!' when a waiter says 'enjoy your meal' every single time", "ru": "Каждый раз отвечать официанту «и вам тоже!» на пожелание приятного аппетита" }
+    },
+    {
+      "a": { "en": "Have a sneeze that sounds exactly like a car horn", "ru": "Чихать со звуком автомобильного сигнала" },
+      "b": { "en": "Have a laugh that sounds like a seagull stealing fries", "ru": "Смеяться, как чайка, которая украла картошку фри" }
+    },
+    {
+      "a": { "en": "Forget someone's name five seconds after they tell you—every time", "ru": "Забывать имя человека через пять секунд после знакомства — всегда" },
+      "b": { "en": "Call every new person you meet 'chief' so you never mess up names", "ru": "Называть всех новых знакомых «шеф», чтобы точно не перепутать имена" }
+    },
+    {
+      "a": { "en": "Walk into a glass door in front of a crowded cafe", "ru": "Врезаться в стеклянную дверь на глазах у полного кафе" },
+      "b": { "en": "Trip over completely flat air on a busy sidewalk", "ru": "Споткнуться на абсолютно ровном месте на людной улице" }
+    },
+    {
+      "a": { "en": "Have your camera turn on by accident while you're making a weird face on Zoom", "ru": "Чтобы на созвоне случайно включилась камера, когда ты корчишь смешную рожицу" },
+      "b": { "en": "Forget you're unmuted while muttering about the boring meeting", "ru": "Забыть выключить микрофон и вслух проворчать, какая скучная встреча" }
+    },
+    {
+      "a": { "en": "Have every autocorrect mistake you send turn into a weird food word", "ru": "Чтобы любая опечатка в переписке исправлялась на смешное название еды" },
+      "b": { "en": "Only be able to reply to angry texts with cheerful smiley emojis", "ru": "Иметь возможность отвечать на злые сообщения только весёлыми смайликами" }
+    },
+    {
+      "a": { "en": "Always laugh at funerals and serious moments when you get nervous", "ru": "Начинать хихикать от нервов в самые серьёзные моменты" },
+      "b": { "en": "Cry like a baby at cheesy dog-food commercials", "ru": "Рыдать навзрыд от трогательной рекламы корма для собак" }
+    },
+    {
+      "a": { "en": "Wear your shirt inside out for a whole workday without noticing", "ru": "Проходить весь рабочий день в футболке наизнанку и не заметить" },
+      "b": { "en": "Have a piece of spinach stuck in your front teeth during a first date", "ru": "Сидеть с кусочком зелени на переднем зубе всё первое свидание" }
+    },
+    {
+      "a": { "en": "Get stuck in an elevator for 20 minutes with someone humming one note", "ru": "Застрять на 20 минут в лифте с человеком, который мычит одну и ту же ноту" },
+      "b": { "en": "Sit on a 3-hour flight next to someone explaining their dream from last night", "ru": "Лететь 3 часа рядом с человеком, который подробно пересказывает свой сон" }
+    },
+    {
+      "a": { "en": "Have your mom comment 'handsome!' on every single photo you post", "ru": "Чтобы мама писала «красавчик!» под каждым твоим фото" },
+      "b": { "en": "Have your dad reply to every long text with a single thumbs-up emoji", "ru": "Чтобы папа на любое длинное сообщение отвечал только одним пальцем вверх" }
+    },
+    {
+      "a": { "en": "Have to explain every joke you tell right after nobody laughs", "ru": "Всегда подробно объяснять свою шутку, когда никто не засмеялся" },
+      "b": { "en": "Say 'that's crazy' when you clearly didn't hear what your friend just said", "ru": "Говорить «ого, ничего себе», когда вообще не расслышал, что сказал друг" }
+    },
+    {
+      "a": { "en": "Push a 'PULL' door hard three times while someone watches from inside", "ru": "Три раза со всей силы толкнуть дверь с табличкой «НА СЕБЯ» на глазах у всех" },
+      "b": { "en": "Walk the wrong way after saying goodbye to someone and have to turn back", "ru": "Попрощаться, пойти не в ту сторону, а потом неловко разворачиваться" }
+    },
+    {
+      "a": { "en": "Have every bad dad joke you tell immediately get a real drum rimshot sound", "ru": "Чтобы после каждой твоей глупой шутки звучал барабанный «ба-дум-тсс»" },
+      "b": { "en": "Have sad violin music play quietly whenever you drop food on the floor", "ru": "Чтобы каждый раз, когда ты роняешь еду на пол, тихо играла грустная скрипка" }
+    },
+    {
+      "a": { "en": "Accidentally like a photo from 2016 while checking someone's profile", "ru": "Случайно лайкнуть фото 2016 года, листая чужой профиль" },
+      "b": { "en": "Send a screenshot of someone's chat right back to that same person", "ru": "Случайно отправить скриншот переписки тому же человеку, с которым переписываешься" }
+    },
+    {
+      "a": { "en": "Have to ask 'wait, what was the question?' after zoning out in class or work", "ru": "Переспрашивать «ой, а какой был вопрос?», потому что задумался на важном месте" },
+      "b": { "en": "Nod seriously for five minutes and realize they were asking you a question", "ru": "Пять минут серьёзно кивать и понять, что у тебя вообще-то что-то спрашивали" }
+    },
+    {
+      "a": { "en": "Only be able to dance like an inflatable wavy tube man at weddings", "ru": "Танцевать на всех праздниках только как надувной человечек у магазина" },
+      "b": { "en": "Sing the completely wrong lyrics super loudly at a concert", "ru": "Громко и уверенно петь на концерте совершенно неправильные слова песни" }
+    },
+    {
+      "a": { "en": "Have a parrot that repeats your worst morning grumbles to all guests", "ru": "Завести попугая, который повторяет гостям всё, что ты ворчишь по утрам" },
+      "b": { "en": "Have a dog that dramatically fakes limping just for extra treats", "ru": "Завести собаку, которая театрально притворяется хромой ради вкусняшки" }
+    },
+    {
+      "a": { "en": "Look really funny in every driver's license and passport photo", "ru": "Получаться ужасно смешным на всех фото в паспорте и правах" },
+      "b": { "en": "Blink in every single group photo for the rest of your life", "ru": "Получаться с закрытыми глазами на каждом групповом фото всю жизнь" }
+    },
+    {
+      "a": { "en": "Have to tell a waiter 'no, that's fine' even when they bring the wrong order", "ru": "Каждый раз вежливо говорить «да ничего страшного», даже если принесли совсем не то блюдо" },
+      "b": { "en": "Drop your phone straight onto your face while lying in bed once a week", "ru": "Раз в неделю ронять телефон прямо себе на лицо, лёжа в кровати" }
+    },
+    {
+      "a": { "en": "Try to catch a falling knife or plate and end up kicking it across the room", "ru": "Попытаться поймать падающую тарелку и случайно пнуть её через всю кухню" },
+      "b": { "en": "Spill water down your shirt every time you try to look cool drinking from a bottle", "ru": "Проливать воду на футболку каждый раз, когда пытаешься красиво попить из бутылки" }
+    },
+    {
+      "a": { "en": "Have a sneeze sneak up on you and vanish right when you make the weird face", "ru": "Каждый раз корчить смешное лицо перед чихом, а потом передумать чихать" },
+      "b": { "en": "Have hiccups only during serious job interviews", "ru": "Начинать громко икать только на важных собеседованиях" }
+    },
+    {
+      "a": { "en": "Spend 10 minutes looking for your phone while holding it in your hand", "ru": "Десять минут искать свой телефон, держа его в руке" },
+      "b": { "en": "Spend 10 minutes looking for your glasses while wearing them on your head", "ru": "Десять минут искать очки, которые сидят у тебя на голове" }
+    },
+    {
+      "a": { "en": "Always get the shopping cart with one squeaky, sideways wheel", "ru": "Всегда брать в магазине тележку с одним визжащим кривым колесом" },
+      "b": { "en": "Always have a cashier yell 'PRICE CHECK ON THIS ITEM!' for something embarrassing", "ru": "Чтобы кассир на весь зал кричал «Галя, у нас отмена!» именно на твоей кассе" }
+    },
+    {
+      "a": { "en": "Have your friend roast your outfit honestly before every date", "ru": "Чтобы друг честно и жёстко высмеивал твой наряд перед каждым свиданием" },
+      "b": { "en": "Have your grandma tell everyone at dinner how cute you were as a toddler", "ru": "Чтобы бабушка за каждым ужином рассказывала гостям твои неловкие детские истории" }
+    },
+    {
+      "a": { "en": "Have to run weirdly with a backpack whenever a bus is about to leave", "ru": "Нелепо бежать с рюкзаком за уходящим автобусом и всё равно не успеть" },
+      "b": { "en": "Have the crosswalk light turn red the exact second you reach the street", "ru": "Подходить к переходу именно в ту секунду, когда загорается красный" }
+    },
+    {
+      "a": { "en": "Always guess the wrong side of the USB cable three times in a row", "ru": "Всегда вставлять флешку не той стороной три раза подряд" },
+      "b": { "en": "Have to turn down the car music just to see house numbers better", "ru": "Всегда убавлять музыку в машине, чтобы лучше разглядеть номер дома" }
+    },
+    {
+      "a": { "en": "Have a cat that knocks your keys off the table while staring straight into your eyes", "ru": "Иметь кота, который сбрасывает твои вещи со стола, глядя прямо тебе в глаза" },
+      "b": { "en": "Have a dog that brings you one wet shoe whenever guests come over", "ru": "Иметь собаку, которая выносит гостям твой пожёванный тапок" }
+    },
+    {
+      "a": { "en": "Get caught singing full blast in your car at a red light", "ru": "Попасться на светофоре в тот момент, когда ты во всё горло поёшь в машине" },
+      "b": { "en": "Get caught practicing fake arguments in the bathroom mirror", "ru": "Попасться в тот момент, когда репетируешь спор перед зеркалом" }
+    },
+    {
+      "a": { "en": "Have a ringtone that sounds like a grumpy duck quacking", "ru": "Поставить на звонок звук недовольной крякающей утки" },
+      "b": { "en": "Have an alarm tone that's just a recording of you yelling at yourself to wake up", "ru": "Поставить на будильник запись твоего же голоса, который орёт «вставай!»" }
+    },
+    {
+      "a": { "en": "Always have one sock slide down inside your shoe while walking", "ru": "Чтобы один носок всегда сползал вниз внутри кроссовка во время ходьбы" },
+      "b": { "en": "Always get your belt loop or sleeve stuck on a door handle when you're in a rush", "ru": "Цепляться карманом или рукавом за дверную ручку именно тогда, когда торопишься" }
+    },
+    {
+      "a": { "en": "Open a snack bag and watch half the chips fly onto the couch", "ru": "Резко открыть пачку чипсов и рассыпать половину на диван" },
+      "b": { "en": "Shake a ketchup bottle with the cap loose and splash your shirt", "ru": "Встряхнуть бутылку кетчупа с открытой крышкой и забрызгать себе рубашку" }
+    },
+    {
+      "a": { "en": "Forget to take the sticker off a brand-new shirt or hat all day", "ru": "Проходить весь день с ценником или наклейкой размера на новой одежде" },
+      "b": { "en": "Walk around with toilet paper stuck to your shoe for twenty minutes", "ru": "Проходить двадцать минут с прилипшей к ботинку бумажкой" }
+    },
+    {
+      "a": { "en": "Always laugh five seconds after everyone else gets the joke", "ru": "Всегда начинать смеяться через пять секунд после того, как все уже замолчали" },
+      "b": { "en": "Never get a joke until someone explains it the next day", "ru": "Понимать смысл шутки только на следующий день перед сном" }
+    },
+    {
+      "a": { "en": "Have to take a 15-minute phone call from your barber about their weekend plans", "ru": "Выслушивать от парикмахера подробный рассказ о его выходных, не имея возможности уйти" },
+      "b": { "en": "Say 'looks great!' to a terrible haircut and cry quietly in the car", "ru": "Сказать «супер, спасибо!» после ужасной стрижки и вздохнуть уже на улице" }
+    },
+    {
+      "a": { "en": "Have your friend show everyone your old middle-school photos at a party", "ru": "Чтобы друг показал всем на вечеринке твои старые школьные фото" },
+      "b": { "en": "Have someone read your old teen diary entries out loud for a minute", "ru": "Чтобы кто-то минуту зачитывал вслух твои старые подростковые записи" }
+    },
+    {
+      "a": { "en": "Go to wave goodbye and accidentally give someone a weird awkward fist bump", "ru": "Потянуться пожать руку, когда человек лезет обниматься, и застыть на полпути" },
+      "b": { "en": "Try to high-five someone who was actually waving to someone else", "ru": "Потянуться дать пять человеку, который на самом деле поправлял волосы" }
+    },
+    {
+      "a": { "en": "Have your headphones unplug in a quiet library while loud pop music is playing", "ru": "Чтобы наушники выдернулись в тихой библиотеке на полной громкости попсы" },
+      "b": { "en": "Have your phone blast a loud meme video right when the boss walks past", "ru": "Чтобы на телефоне громко включился дурацкий мем ровно в ту секунду, как мимо идёт начальник" }
+    },
+    {
+      "a": { "en": "Always get caught pretending you're busy typing when someone walks by", "ru": "Всегда попадаться, когда делаешь очень занятой вид перед экраном" },
+      "b": { "en": "Send an email that says 'please see attached' with no file attached every week", "ru": "Раз в неделю отправлять письмо «файл во вложении» и забывать прикрепить файл" }
+    },
+    {
+      "a": { "en": "Try to whisper something gossip-worthy and realize the room just went dead silent", "ru": "Начать шептать кому-то сплетню именно в ту секунду, когда в комнате все замолчали" },
+      "b": { "en": "Walk into the wrong classroom or meeting room and sit down before realizing it", "ru": "Зайти не в ту аудиторию или переговорку и сесть за стол, прежде чем понять ошибку" }
+    },
+    {
+      "a": { "en": "Always lose your car in a huge mall parking lot for 20 minutes", "ru": "Каждый раз по 20 минут искать свою машину на огромной парковке" },
+      "b": { "en": "Try to unlock someone else's identical parked car while they watch from inside", "ru": "Пытаться открыть чужую точно такую же машину, пока хозяин смотрит на тебя изнутри" }
+    },
+    {
+      "a": { "en": "Have to take every call from an unknown number just in case it's delivery", "ru": "Отвечать на все незнакомые номера, потому что вдруг это курьер" },
+      "b": { "en": "Watch your phone ring and stare at it until it stops, then immediately text 'sorry missed it!'", "ru": "Смотреть на звонящий телефон, пока не сбросится, а потом сразу написать «ой, не успел!»" }
+    },
+    {
+      "a": { "en": "Say 'bye!' to a coworker and then walk together to the exact same subway exit", "ru": "Попрощаться с коллегой на выходе и потом идти с ним пять минут в одну сторону к метро" },
+      "b": { "en": "Hold the elevator door for someone who is still 40 feet away so they have to jog", "ru": "Придержать лифт человеку, который ещё далеко, чтобы ему пришлось бежать" }
+    },
+    {
+      "a": { "en": "Have a tiny frog living in your shoe that hops out only at fancy events", "ru": "Чтобы в твоём ботинке жила маленькая лягушка, которая выпрыгивает только на важных встречах" },
+      "b": { "en": "Have your stomach make dolphin noises whenever you're nervous", "ru": "Чтобы живот издавал звуки дельфина каждый раз, когда ты волнуешься" }
+    },
+    {
+      "a": { "en": "Spend two hours picking a movie and fall asleep in the first 10 minutes", "ru": "Два часа выбирать фильм и уснуть на первых десяти минутах" },
+      "b": { "en": "Rewatch the same sitcom for the ninth time instead of trying anything new", "ru": "В девятый раз пересматривать один и тот же сериал вместо того, чтобы включить что-то новое" }
+    },
+    {
+      "a": { "en": "Have to explain modern slang to your grandparents for an hour", "ru": "Час объяснять бабушке и дедушке, что значат современные мемы и сленг" },
+      "b": { "en": "Have to explain to your parents how to reset their Wi-Fi router over the phone", "ru": "Полчаса по телефону объяснять родителям, на какую кнопку нажать в компьютере" }
+    },
+    {
+      "a": { "en": "Have a tiny spotlight follow you whenever you trip or spill something", "ru": "Чтобы на тебя включался прожектор каждый раз, когда ты спотыкаешься или что-то проливаешь" },
+      "b": { "en": "Have slow-motion replay play on a big screen every time you drop your keys", "ru": "Чтобы каждый раз, когда у тебя падают ключи, рядом шёл замедленный повтор" }
+    },
+    {
+      "a": { "en": "Always look guilty walking out of a store without buying anything", "ru": "Всегда выходить из магазина с ничего не купившим, но очень виноватым видом" },
+      "b": { "en": "Always say 'thank you!' to the ATM after it gives you cash", "ru": "Всегда говорить «спасибо!» банкомату и голосовому помощнику" }
+    },
+    {
+      "a": { "en": "Have your friends pick your next tattoo while you can't see it until it's done", "ru": "Чтобы друзья выбрали тебе новую татуировку, а ты увидел её только после" },
+      "b": { "en": "Let your little cousin cut your hair once with safety scissors", "ru": "Дать маленькому племяннику один раз подстричь тебя безопасными ножницами" }
+    },
+    {
+      "a": { "en": "Always wake up two minutes before your alarm goes off and stare at the ceiling", "ru": "Всегда просыпаться за две минуты до будильника и смотреть в потолок" },
+      "b": { "en": "Set twelve alarms two minutes apart and sleep through the first eleven", "ru": "Ставить двенадцать будильников каждые две минуты и просыпать первые одиннадцать" }
+    },
+    {
+      "a": { "en": "Make a dramatic speech about going to the gym and stay on the couch instead", "ru": "Толкнуть пафосную речь про спорт и весь вечер пролежать на диване" },
+      "b": { "en": "Buy pricey running shoes just to wear them while walking to get donuts", "ru": "Купить дорогие беговые кроссовки только для того, чтобы ходить в них за пончиками" }
+    },
+    {
+      "a": { "en": "Try to sneeze silently in public and make a weird squeaky pig sound instead", "ru": "Попытаться тихо чихнуть в людном месте и вместо этого издать странный писк" },
+      "b": { "en": "Try to hold in a laugh during a serious talk and snort loudly", "ru": "Сдерживать смех на серьёзном разговоре и громко хрюкнуть" }
+    },
+    {
+      "a": { "en": "Do a silly fake jog across the street when a car lets you cross", "ru": "Нелепо изображать лёгкий бег на переходе, когда машина тебя пропускает" },
+      "b": { "en": "Give an exaggerated polite wave to a car with tinted windows so you can't even see the driver", "ru": "Усиленно махать рукой машине с тонировкой, даже не видя водителя" }
+    },
+    {
+      "a": { "en": "Have an AI voice assistant misunderstand everything you say into hilarious nonsense", "ru": "Чтобы голосовой помощник понимал все твои слова как полную ерунду" },
+      "b": { "en": "Have your spellcheck change 'Best regards' to 'Best retards' on one work email", "ru": "Чтобы автозамена один раз смешно испортила концовку важного рабочего письма" }
+    },
+    {
+      "a": { "en": "Accidentally walk into a photo someone else is taking on vacation and smile awkwardly", "ru": "Случайно влезть в чужое фото на улице и неловко улыбнуться" },
+      "b": { "en": "Ask a stranger to take your photo and watch them drop your phone", "ru": "Попросить прохожего сфотографировать тебя и увидеть, как он роняет телефон" }
+    },
+    {
+      "a": { "en": "Spend $80 on groceries and still say 'there's nothing to eat in this house'", "ru": "Потратить кучу денег на продукты и вечером сказать «дома вообще нечего есть»" },
+      "b": { "en": "Buy healthy salad greens every week just to throw them out untouched on Sunday", "ru": "Каждую неделю покупать полезный салат просто чтобы выбросить его в воскресенье" }
+    },
+    {
+      "a": { "en": "Have a neighbor who always starts mowing the lawn at 7 AM on Saturday", "ru": "Чтобы сосед начинал сверлить или косить траву ровно в 7 утра в субботу" },
+      "b": { "en": "Have a neighbor who blasts terrible karaoke every Friday night", "ru": "Чтобы сосед каждую пятницу вечером громко и фальшиво пел в караоке" }
+    },
+    {
+      "a": { "en": "Tell a terrible joke at dinner and watch your friend stare blankly for five seconds", "ru": "Рассказать за ужином шутку и наблюдать, как все пять секунд молча смотрят на тебя" },
+      "b": { "en": "Laugh hard at a meme on your phone while everyone thinks you're smiling at something else", "ru": "Громко засмеяться над мемом в телефоне, когда вокруг обсуждают что-то серьёзное" }
+    },
+    {
+      "a": { "en": "Start cleaning your room and end up reading old receipts for an hour", "ru": "Начать генеральную уборку и через пять минут залипнуть на старых фотках или чеках" },
+      "b": { "en": "Open a fresh notebook for big plans and abandon it on page three", "ru": "Купить красивый блокнот для великих планов и забросить его на третьей странице" }
+    },
+    {
+      "a": { "en": "Have a stubborn umbrella flip inside out right in front of your crush", "ru": "Чтобы твой зонт вывернулся наизнанку прямо на глазах у человека, который тебе нравится" },
+      "b": { "en": "Step into a deep puddle with brand-new white sneakers on day one", "ru": "В первый же день наступить в глубокую лужу в новых белых кроссовках" }
+    },
+    {
+      "a": { "en": "Get stuck in a polite 'no, you go first' standoff at a doorway for ten seconds", "ru": "Десять секунд вежливо пропускать друг друга в дверях и шагать в одну сторону" },
+      "b": { "en": "Do the awkward sidewalk left-right dance with a stranger coming the other way", "ru": "Пять секунд синхронно шагать влево-вправо навстречу незнакомцу на тротуаре" }
+    },
+    {
+      "a": { "en": "Open the fridge five times in 20 minutes hoping new snacks magically appeared", "ru": "Пять раз за 20 минут открывать холодильник, надеясь, что там появилось что-то новое" },
+      "b": { "en": "Microwave your coffee twice and still forget to drink it while it's warm", "ru": "Два раза греть остывший кофе и всё равно забывать его выпить" }
+    },
+    {
+      "a": { "en": "Have your friend order for you when they think they know your taste—and get it totally wrong", "ru": "Чтобы друг заказал за тебя еду с уверенным видом и вообще не угадал" },
+      "b": { "en": "Spend 20 minutes reading a menu and order the exact same thing you always get", "ru": "Двадцать минут изучать меню и в итоге заказать ровно то же самое, что всегда" }
+    },
+    {
+      "a": { "en": "Sing dramatic breakup songs loudly in the shower even when you're super happy", "ru": "Петь грустные песни о расставании в душе, даже когда у тебя всё отлично" },
+      "b": { "en": "Do full concert choreography in front of the mirror with a hairbrush microphone", "ru": "Устраивать целый концерт перед зеркалом с расчёской вместо микрофона" }
+    },
+    {
+      "a": { "en": "Get caught taking 14 selfies to get one 'casual' photo", "ru": "Попасться на том, что делаешь 14 дублей ради одного «случайного» селфи" },
+      "b": { "en": "Accidentally turn on the front-facing camera looking down at your double chin", "ru": "Случайно открыть фронтальную камеру, когда держишь телефон низко у подбородка" }
+    },
+    {
+      "a": { "en": "Have your cat sit directly on your laptop keyboard during every important email", "ru": "Чтобы кот садился ровно на клавиатуру каждый раз, когда ты пишешь важное письмо" },
+      "b": { "en": "Have your dog bark furiously at an empty corner of the wall at 2 AM", "ru": "Чтобы собака в 2 часа ночи грозно лаяла в пустой угол комнаты" }
+    },
+    {
+      "a": { "en": "Spend $40 on food delivery instead of walking two blocks", "ru": "Заказать доставку еды из кафе через дорогу, потому что лень одеваться" },
+      "b": { "en": "Wait an hour for delivery and eat half of it standing next to the fridge", "ru": "Час ждать доставку, а потом съесть половину стоя прямо на кухне" }
+    },
+    {
+      "a": { "en": "Always get the middle seat on every plane between two loud chatty strangers", "ru": "Всегда сидеть в самолёте посередине между двумя слишком болтливыми соседями" },
+      "b": { "en": "Always sit in front of a kid kicking the back of your seat for the whole flight", "ru": "Весь полёт сидеть впереди ребёнка, который пинает твоё кресло сзади" }
+    },
+    {
+      "a": { "en": "Think someone was waving at you, wave back, and realize they're wiping their window", "ru": "Помахать человеку в ответ и понять, что он просто протирал стекло" },
+      "b": { "en": "Talk for 30 seconds before noticing the person has earbuds in and didn't hear a word", "ru": "Полчаса рассказывать историю и понять, что у собеседника в ушах наушники" }
+    },
+    {
+      "a": { "en": "Have a tiny confetti popper go off every time you successfully parallel park", "ru": "Чтобы над твоей машиной хлопало конфетти каждый раз, когда ты удачно припарковался" },
+      "b": { "en": "Hear crowd cheering whenever you finally find matching Tupperware lids", "ru": "Слышать овации стадиона каждый раз, когда находишь крышку ровно под контейнер" }
+    },
+    {
+      "a": { "en": "Use five minutes of small talk to avoid saying 'I actually forgot your name'", "ru": "Пять минут общаться общими фразами, чтобы скрыть, что забыл имя собеседника" },
+      "b": { "en": "Ask 'how have you been?' twice in the same three-minute conversation", "ru": "Два раза за три минуты спросить у человека «ну как ты вообще?»" }
+    },
+    {
+      "a": { "en": "Try to look cool leaning against something and accidentally knock it over", "ru": "Красиво облокотиться на что-нибудь и случайно это уронить" },
+      "b": { "en": "Try to wink smoothly and accidentally blink both eyes like something's in your eye", "ru": "Попытаться эффектно подмигнуть и нелепо моргнуть обоими глазами" }
+    },
+    {
+      "a": { "en": "Have to listen to a coworker explain their fantasy football team for 40 minutes", "ru": "Сорок минут слушать, как коллега рассказывает о своих снах или ремонте" },
+      "b": { "en": "Have to watch a stranger's 10-minute blurry concert video from last summer", "ru": "Смотреть десятиминутное трясущееся видео с чужого летнего концерта" }
+    },
+    {
+      "a": { "en": "Drop your toast butter-side down every single morning for a year", "ru": "Целый год каждое утро ронять бутерброд маслом вниз" },
+      "b": { "en": "Have your spoon slide completely down into the hot soup bowl once a week", "ru": "Раз в неделю ронять ложку целиком в тарелку с горячим супом" }
+    },
+    {
+      "a": { "en": "Accidentally leave 'sent from my iPhone' at the bottom of a funny fake meme", "ru": "Случайно ответить одному словом «ок» на длинное эмоциональное сообщение" },
+      "b": { "en": "Reply 'lol' to a message that was actually super serious", "ru": "Случайно поставить весёлый смайлик под очень серьёзной новостью" }
+    },
+    {
+      "a": { "en": "Have to wear wet sleeves for two hours after washing your hands", "ru": "Два часа ходить с мокрыми рукавами после того, как помыл руки" },
+      "b": { "en": "Have a tiny annoying itch on your foot right after putting on tight boots", "ru": "Почувствовать, как зачесалась пятка ровно в ту секунду, как зашнуровал ботинки" }
+    },
+    {
+      "a": { "en": "Realize halfway through a story that it isn't funny and speed up to the end", "ru": "Посреди длинной истории понять, что она вообще не смешная, и быстро её свернуть" },
+      "b": { "en": "Say the punchline of a joke in the wrong order and ruin it completely", "ru": "Перепутать слова в самой главной строчке анекдота и всё испортить" }
+    },
+    {
+      "a": { "en": "Always get asked for ID when buying energy drinks at age 35", "ru": "Чтобы в 35 лет у тебя всё ещё просили паспорт на кассе" },
+      "b": { "en": "Have a teenager call you 'sir' or 'ma'am' when you're only 23", "ru": "Чтобы школьники обращались к тебе на «вы» и «дядя/тётя» уже в 23 года" }
+    },
+    {
+      "a": { "en": "Do a full stretching routine like an athlete and pull a muscle reaching for the remote", "ru": "Потянуть спину, просто потянувшись за пультом на диване" },
+      "b": { "en": "Sleep on your arm funny and wake up thinking a stranger's arm is in your bed", "ru": "Отлежать руку во сне и утром испугаться, чья это чужая рука на кровати" }
+    },
+    {
+      "a": { "en": "Say 'here!' when the teacher calls someone else's name", "ru": "Громко крикнуть «я!» или «здесь!», когда назвали вообще другое имя" },
+      "b": { "en": "Raise your hand to ask a question and forget what you wanted to ask", "ru": "Поднять руку, чтобы задать вопрос, и начисто забыть, что хотел спросить" }
+    },
+    {
+      "a": { "en": "Take 30 minutes to parallel park while three people watch from a cafe window", "ru": "Полчаса парковаться на узкое место, пока на тебя смотрят все гости кафе у окна" },
+      "b": { "en": "Stall your car twice at a green light with people honking behind you", "ru": "Два раза заглохнуть на зелёный свет под гудки машин сзади" }
+    },
+    {
+      "a": { "en": "Have every hotel pillow be either rock-hard or as flat as a pancake", "ru": "Чтобы во всех отелях подушка была либо каменной, либо плоской как блин" },
+      "b": { "en": "Spend five minutes fighting a hotel shower knob just to get warm water", "ru": "Пять минут воевать с душем в гостях, пытаясь настроить тёплую воду" }
+    },
+    {
+      "a": { "en": "Wear a bright neon fanny pack and white socks with sandals for a whole summer", "ru": "Всё лето ходить в белых носках с сандалиями и яркой поясной сумкой" },
+      "b": { "en": "Wear a goofy novelty winter hat with big ears to work all winter", "ru": "Всю зиму ходить на работу в смешной шапке с длинными ушами" }
+    },
+    {
+      "a": { "en": "Have your friend's mom follow and comment on every TikTok or Reel you post", "ru": "Чтобы мама твоего друга лайкала и комментировала все твои старые посты" },
+      "b": { "en": "Have your boss try to add you on every social media app", "ru": "Чтобы начальник добавился в друзья во всех твоих соцсетях" }
+    },
+    {
+      "a": { "en": "Accidentally bring a giant loud bag of chips into a silent movie theater", "ru": "Принести самую громко шуршащую пачку чипсов в тихий зал кинотеатра" },
+      "b": { "en": "Have your ice cubes loudly crash down into an empty cup right during a quiet scene", "ru": "Громко хлюпнуть пустым стаканом через трубочку в самой тихой сцене фильма" }
+    },
+    {
+      "a": { "en": "Get stuck behind someone walking 0.5 mph right down the middle of the sidewalk", "ru": "Пять минут плестись за человеком, который идёт со скоростью черепахи ровно посередине тротуара" },
+      "b": { "en": "Get stuck behind a group of four friends walking side-by-side who refuse to move", "ru": "Идти за компанией из четырёх человек, которые заняли всю ширину дороги и идут очень медленно" }
+    },
+    {
+      "a": { "en": "Try to take a sneaky photo of something funny and forget the flash is ON", "ru": "Пытаться незаметно сфотографировать что-то смешное и забыть, что включена вспышка" },
+      "b": { "en": "Watch a funny video in public and forget your Bluetooth earbuds aren't connected", "ru": "Включить смешное видео в автобусе и понять, что наушники не подключились" }
+    },
+    {
+      "a": { "en": "Have a mosquito buzz near your ear only when you finally turn the lights off", "ru": "Чтобы комар начинал пищать прямо над ухом ровно тогда, когда ты выключаешь свет" },
+      "b": { "en": "Have a fly dodge every single swing you take for an entire evening", "ru": "Целый вечер гоняться за одной наглой мухой с полотенцем и ни разу не попасть" }
+    },
+    {
+      "a": { "en": "Spend 40 minutes assembling IKEA furniture and realize a crucial piece is backwards", "ru": "Сорок минут собирать шкаф и понять, что главная стенка прикручена задом наперёд" },
+      "b": { "en": "Finish building a shelf and find four extra screws sitting on the floor", "ru": "Собрать стол и обнаружить на полу четыре «лишних» винтика" }
+    },
+    {
+      "a": { "en": "Always have a sneeze hit while driving through a busy roundabout", "ru": "Всегда начинать чихать именно на сложном повороте за рулём" },
+      "b": { "en": "Always hit an itch on your nose right when both hands are covered in raw chicken or dough", "ru": "Чтобы нос зачесался ровно в ту секунду, когда обе руки в тесте или муке" }
+    },
+    {
+      "a": { "en": "Try to look athletic jumping over a puddle and land straight in the middle of it", "ru": "Пытаться красиво перепрыгнуть лужу и приземлиться ровно в её центр" },
+      "b": { "en": "Catch yourself slipping on ice with five seconds of wild windmill arm waving", "ru": "Поскользнуться на льду, пять секунд махать руками как мельница и чудом устоять" }
+    },
+    {
+      "a": { "en": "Order 'just a quick snack' with friends and spend $75", "ru": "Зайти с друзьями «просто выпить по кофе» и оставить кучу денег" },
+      "b": { "en": "Promise yourself 'one episode before bed' and watch until 3 AM", "ru": "Пообещать себе «всего одну серию перед сном» и досмотреть сезон до 3 ночи" }
+    },
+    {
+      "a": { "en": "Accidentally open 100 browser tabs and close the whole window by mistake", "ru": "Накопить 80 вкладок в браузере и случайно закрыть всё окно без сохранения" },
+      "b": { "en": "Spend 20 minutes typing a long text and watch the other person reply 'k'", "ru": "Двадцать минут писать длинное сообщение и получить в ответ просто «ок»" }
+    },
+    {
+      "a": { "en": "Try to blow out trick relighting candles on your birthday cake in front of everyone", "ru": "Пять раз подряд безуспешно задувать незадуваемые свечи на торте на глазах у всех" },
+      "b": { "en": "Stand awkwardly staring at the wall while 20 people sing Happy Birthday to you", "ru": "Неловко улыбаться и не знать, куда деть руки, пока тебе поют «С днём рождения»" }
+    },
+    {
+      "a": { "en": "Drop your AirPod down a sidewalk grate once in your life", "ru": "Один раз уронить наушник прямо в решётку ливнёвки на улице" },
+      "b": { "en": "Wash your pants with a tissue inside the pocket so everything comes out covered in white lint", "ru": "Постирать вещи с бумажной салфеткой в кармане и потом час всё отряхивать" }
+    },
+    {
+      "a": { "en": "Spend all day thinking it's Friday when it's actually Wednesday", "ru": "Весь день радоваться, что сегодня пятница, а потом узнать, что ещё среда" },
+      "b": { "en": "Wake up in a panic on Saturday thinking you're two hours late for work", "ru": "В субботу утром в панике вскочить с мыслью, что проспал на работу" }
+    },
+    {
+      "a": { "en": "Have a pigeon steal an entire slice of pizza right out of your hand", "ru": "Чтобы наглый голубь выхватил кусок пиццы прямо у тебя из рук" },
+      "b": { "en": "Get chased across a park by an angry goose while holding a sandwich", "ru": "Убегать по парку от злого гуся с бутербродом в руках" }
+    },
+    {
+      "a": { "en": "Ask 'where is the bathroom?' and walk confidently into a broom closet", "ru": "Спросить, где туалет, и уверенно зайти в кладовку со швабрами" },
+      "b": { "en": "Lock yourself out of your apartment in pajamas and flip-flops", "ru": "Выйти выбросить мусор в пижаме и тапочках и захлопнуть дверь без ключей" }
+    },
+    {
+      "a": { "en": "Realize halfway down the street that you're wearing two different shoes", "ru": "На полпути на работу заметить, что вышел из дома в двух разных кроссовках" },
+      "b": { "en": "Go to the gym and realize you forgot to pack deodorant and a towel", "ru": "Приехать в спортзал и понять, что забыл положить в сумку футболку или кроссовки" }
+    },
+    {
+      "a": { "en": "Have your friend tag you in the single worst angle photo from the whole trip", "ru": "Чтобы друг выложил из поездки единственное фото, где ты с ужасного ракурса" },
+      "b": { "en": "Have your face frozen in a mid-sneeze screenshot on your group chat forever", "ru": "Чтобы твой смешной стоп-кадр с созвона стал главным стикером в чате друзей" }
+    },
+    {
+      "a": { "en": "Talk smoothly for two minutes in a foreign language and not understand a word of the reply", "ru": "Бойко задать вопрос на иностранном языке и вообще не понять ни слова в ответе" },
+      "b": { "en": "Say 'merci' or 'gracias' to a local barista in your own hometown by habit", "ru": "По привычке сказать «бонжур» или «спасибо» не на том языке в магазине у дома" }
+    },
+    {
+      "a": { "en": "Have every automated voice menu hang up on you after five minutes on hold", "ru": "Чтобы робот в поддержке сбрасывал звонок после десяти минут ожидания на линии" },
+      "b": { "en": "Keep shouting 'AGENT!' at an automated phone robot in public", "ru": "Стоять на улице и громко кричать роботу в телефоне «ОПЕРАТОР! ЖИВОЙ ЧЕЛОВЕК!»" }
+    },
+    {
+      "a": { "en": "Always drop the TV remote behind the heaviest couch in the house", "ru": "Вечно ронять пульт ровно в самую глубокую щель за тяжёлым диваном" },
+      "b": { "en": "Realize you sat on the remote and changed the language to Japanese", "ru": "Сесть на пульт и случайно переключить язык телевизора на китайский" }
+    },
+    {
+      "a": { "en": "Buy something weird at 2 AM online and completely forget until the box arrives", "ru": "Заказать какую-то ерунду в два часа ночи и через неделю удивляться посылке" },
+      "b": { "en": "Spend three days comparing $15 water bottles with 40 browser tabs open", "ru": "Три дня выбирать кружку за 500 рублей с сорока открытыми вкладками" }
+    },
+    {
+      "a": { "en": "Take your dog to the park and watch them only want to eat random sticks and grass", "ru": "Купить собаке дорогую игрушку, а она играет только с картонной коробкой" },
+      "b": { "en": "Buy a fancy cat bed and watch the cat sleep strictly inside the shipping box", "ru": "Купить коту мягкий домик за дорого, а он спит только в пустом пакете" }
+    },
+    {
+      "a": { "en": "Have a friend who spoils movies five seconds before the twist by saying 'watch this part!'", "ru": "Иметь друга, который за пять секунд до финала фильма говорит «щас будет жёстко, смотри!»" },
+      "b": { "en": "Have a friend who asks 'wait who is that guy?' every five minutes during a thriller", "ru": "Иметь друга, который каждые пять минут фильма спрашивает «а это кто? а он хороший?»" }
+    },
+    {
+      "a": { "en": "Try to open a stubborn pickle jar for 10 minutes before your little sister opens it in one second", "ru": "Десять минут со всей силы пытаться открыть банку, а потом её легко открывает кто-то другой" },
+      "b": { "en": "Pull on a cereal bag until it explodes everywhere like confetti", "ru": "Тянуть за край пакета с хлопьями, пока он резко не разорвётся на всю кухню" }
+    },
+    {
+      "a": { "en": "Always get the slowest self-checkout machine that yells 'UNEXPECTED ITEM IN BAGGING AREA'", "ru": "Всегда попадать на кассу самообслуживания, которая пищит на каждый пакет" },
+      "b": { "en": "Have the store alarm beep when you walk out even though you paid for everything", "ru": "Чтобы на выходе из магазина пищала рамка, хотя ты всё честно оплатил" }
+    },
+    {
+      "a": { "en": "Smile and nod along when you completely missed someone's punchline", "ru": "Улыбаться и смеяться вместе со всеми, вообще не поняв, над чем все смеются" },
+      "b": { "en": "Ask 'what?' three times and still have to just laugh and nod anyway", "ru": "Три раза переспросить «что?» и всё равно просто неловко засмеяться и кивнуть" }
+    },
+    {
+      "a": { "en": "Have your phone autocorrect 'home' to 'hoe' when texting your family", "ru": "Чтобы телефон смешно исправил слово в семейном чате прямо перед отправкой" },
+      "b": { "en": "Accidentally react with a heart emoji to a super boring work spreadsheet email", "ru": "Случайно поставить лайк-сердечко на скучную рабочую таблицу в чате" }
+    },
+    {
+      "a": { "en": "Start telling a joke and forget the ending halfway through", "ru": "Начать рассказывать смешную историю и на середине забыть, чем она закончилась" },
+      "b": { "en": "Laugh so hard trying to tell a joke that you can't even finish speaking", "ru": "Так сильно смеяться в начале своего же анекдота, что даже не договорить его" }
+    },
+    {
+      "a": { "en": "Watch someone else hold the door way too early so you both speed-walk awkwardly", "ru": "Подбегать к двери, которую тебе открыли слишком рано, с неловкой улыбкой" },
+      "b": { "en": "Hold the door for someone who turns left into another hallway instead", "ru": "Держать дверь человеку, который внезапно сворачивает в другой коридор" }
+    },
+    {
+      "a": { "en": "Show up to a party way overdressed in a suit while everyone else is in hoodies", "ru": "Прийти на вечеринку в костюме и туфлях, когда все остальные в толстовках" },
+      "b": { "en": "Show up in sweatpants to a dinner where everyone else dressed super fancy", "ru": "Прийти в кроссовках и худи на ужин, где все в вечерних нарядах" }
+    },
+    {
+      "a": { "en": "Spend all afternoon hyping yourself up to make one 2-minute phone call", "ru": "Два часа собираться с силами, чтобы сделать один двухминутный звонок" },
+      "b": { "en": "Practice ordering your coffee in your head and still mess up the words at the counter", "ru": "Три раза прорепетировать заказ кофе в голове и всё равно оговориться на кассе" }
+    },
+    {
+      "a": { "en": "Get stuck in a group chat that sends 200 memes an hour while you're working", "ru": "Сидеть в групповом чате, куда падает по 200 мемов в час, пока ты работаешь" },
+      "b": { "en": "Leave a group chat and immediately get awkward texts asking why you left", "ru": "Выйти из надоевшего чата и сразу получить вопросы «эй, ты чего вышел?»" }
+    },
+    {
+      "a": { "en": "Always look straight into the camera when someone is actually filming a video of the view", "ru": "Смотреть и позировать, думая что снимают фото, а на самом деле идёт видео" },
+      "b": { "en": "Stand frozen smiling for ten seconds before they say 'oh wait, it's a video'", "ru": "Десять секунд стоять с застывшей улыбкой, пока друг говорит «ой, тут видео»" }
+    },
+    {
+      "a": { "en": "Forget why you walked into the kitchen and walk back out empty-handed", "ru": "Зайти на кухню, забыть зачем пришёл, и просто уйти обратно" },
+      "b": { "en": "Walk upstairs for one thing and come back down holding three completely unrelated things", "ru": "Пойти в комнату за одной вещью и вернуться с тремя совсем другими" }
+    },
+    {
+      "a": { "en": "Have a bird poop on your shoulder right before a job interview", "ru": "Чтобы птица «пометила» тебе плечо ровно за пять минут до собеседования" },
+      "b": { "en": "Step in chewing gum right before walking onto a clean white rug", "ru": "Наступить на жвачку прямо перед тем, как зайти в гости" }
+    },
+    {
+      "a": { "en": "Have your friend record a video of you failing to open a beach umbrella in the wind", "ru": "Чтобы друг снял на видео, как ты десять минут воюешь с зонтом на ветру" },
+      "b": { "en": "Fall sideways off a pool float in front of the entire beach", "ru": "Эффектно свалиться с надувного матраса в воду на глазах у всего пляжа" }
+    },
+    {
+      "a": { "en": "Have an embarrassingly loud yawn during a completely silent toast", "ru": "Сладко и громко зевнуть ровно в тот момент, когда кто-то говорит тост" },
+      "b": { "en": "Have your phone screen light up at 100% brightness in a dark movie theater", "ru": "Включить телефон на 100% яркости в тёмном зале кинотеатра" }
+    },
+    {
+      "a": { "en": "Always get picked by street magicians and stand-up comedians in the front row", "ru": "Чтобы уличные фокусники и комики в зале всегда выбирали из толпы именно тебя" },
+      "b": { "en": "Always get asked by tourists for directions in your own city—even when you're lost too", "ru": "Чтобы прохожие всегда спрашивали дорогу именно у тебя, даже когда ты в наушниках" }
+    },
+    {
+      "a": { "en": "Take a big confident sip of water that turns out to be sparkling when you expected still", "ru": "Уверенно глотнуть газированную воду, думая, что она обычная" },
+      "b": { "en": "Think a cookie is chocolate chip and bite into oatmeal raisin", "ru": "Откусить печенье, думая, что оно с шоколадом, а оно с изюмом" }
+    },
+    {
+      "a": { "en": "Accidentally wear sunglasses inside a dark store for ten minutes before noticing", "ru": "Десять минут ходить по магазину в тёмных очках, не замечая, что их не снял" },
+      "b": { "en": "Look frantically for your car keys while they're hanging in the front door lock", "ru": "Полчаса искать ключи от дома, пока не увидишь, что они торчат в замке снаружи" }
+    },
+    {
+      "a": { "en": "Spend an hour trying to remember an actor's name instead of just Googling it", "ru": "Час мучительно вспоминать имя актёра принципиально не залезая в поиск" },
+      "b": { "en": "Look up one quick fact online and end up reading about penguins at 2 AM", "ru": "Открыть поиск на минутку и в 2 часа ночи читать статью про пингвинов" }
+    },
+    {
+      "a": { "en": "Have your friend's parrot learn your exact laugh and mock you with it", "ru": "Чтобы попугай выучил твой смех и передразнивал тебя каждый вечер" },
+      "b": { "en": "Have a cat jump onto your chest at 5 AM every morning just to stare at your face", "ru": "Чтобы кот в 5 утра садился тебе на грудь и молча смотрел прямо в лицо" }
+    },
+    {
+      "a": { "en": "Have to explain your ridiculous browser search history to your best friend", "ru": "Показать лучшему другу всю историю своего поиска за последнюю неделю" },
+      "b": { "en": "Let your best friend post one random photo from your camera roll online", "ru": "Дать другу выложить одно случайное фото из твоей галереи" }
+    },
+    {
+      "a": { "en": "Get stuck clapping alone for two extra seconds after everyone else stopped", "ru": "Хлопать в одиночестве ещё пару секунд, когда весь зал уже замолчал" },
+      "b": { "en": "Start clapping at the wrong pause in a classical music concert", "ru": "Начать аплодировать в тихую паузу посреди концерта, когда никто не хлопает" }
+    },
+    {
+      "a": { "en": "Realize your zipper has been down the entire time you were giving a presentation", "ru": "После важного выступления заметить, что всё время была расстёгнута ширинка" },
+      "b": { "en": "Realize you had a huge toothpaste spot on your shirt during three meetings", "ru": "Вечером заметить большое белое пятно от зубной пасты на футболке после всех встреч" }
+    },
+    {
+      "a": { "en": "Try to sound smart using a fancy word and mispronounce it completely", "ru": "Пытаться сказать умное слово в компании и смешно поставить не то ударение" },
+      "b": { "en": "Confidently answer a trivia question with the wildest wrong guess ever", "ru": "С очень уверенным лицом сказать в игре совершенно глупый неправильный ответ" }
+    },
+    {
+      "a": { "en": "Have a tiny dramatic theme song play whenever you finally sit down after chores", "ru": "Чтобы звучала победная музыка каждый раз, когда ты закончил уборку и лёг на диван" },
+      "b": { "en": "Have an imaginary coach yell 'ONE MORE!' when you try to carry all groceries in one trip", "ru": "Слышать голос комментатора, когда тащишь все тяжёлые пакеты из машины за один раз" }
+    },
+    {
+      "a": { "en": "Always get the loose restaurant chair that wobbles loudly every time you move", "ru": "Всегда садиться на шаткий стул в кафе, который громко стучит при каждом движении" },
+      "b": { "en": "Always sit at the exact spot under the freezing air conditioner vent in every cafe", "ru": "Всегда оказываться за столиком прямо под ледяным кондиционером" }
+    },
+    {
+      "a": { "en": "Accidentally double-tap an ex's friend's post from three years ago at 1 AM", "ru": "Случайно лайкнуть в час ночи старое фото друга бывшего или бывшей" },
+      "b": { "en": "Send 'miss you!' to your food delivery driver instead of your partner", "ru": "Случайно отправить «скучаю!» курьеру вместо любимого человека" }
+    },
+    {
+      "a": { "en": "Pretend you didn't see someone you know at the grocery store so you can stay in sweatpants", "ru": "Спрятаться за полкой в магазине, чтобы не здороваться со знакомым в старых трениках" },
+      "b": { "en": "Make weird eye contact with a stranger across the subway and both look away fast", "ru": "Неловко встретиться взглядом с человеком в метро и синхронно отвернуться" }
+    },
+    {
+      "a": { "en": "Have your alarm go off on a Saturday in a quiet house because you forgot to turn it off", "ru": "Забыть выключить будильник на выходные и в 7 утра разбудить весь дом" },
+      "b": { "en": "Fall asleep for a 'quick 20-minute nap' and wake up wondering what year it is", "ru": "Лечь подремать на 20 минут днём и проснуться в темноте, не понимая, какой сегодня день" }
+    },
+    {
+      "a": { "en": "Say 'have a nice flight!' to the gate agent who isn't even getting on the plane", "ru": "Сказать «хорошего полёта!» сотруднику в аэропорту, который остаётся на земле" },
+      "b": { "en": "Say 'happy birthday!' back when someone wishes you a happy birthday", "ru": "Ответить «и тебя с днём рождения!» человеку, который только что поздравил тебя" }
+    },
+    {
+      "a": { "en": "Buy a fancy blender to make smoothies and use it strictly once a year", "ru": "Купить крутой блендер для смузи и доставать его строго раз в год" },
+      "b": { "en": "Pay for a gym membership for six months while going literally twice", "ru": "Купить абонемент в зал на полгода и сходить туда ровно два раза" }
+    },
+    {
+      "a": { "en": "Drop your keys three times in a row while trying to unlock your door with groceries", "ru": "Три раза подряд уронить ключи, пытаясь открыть дверь с полными пакетами в руках" },
+      "b": { "en": "Rip a paper grocery bag right at the bottom when you reach your doorstep", "ru": "Увидеть, как бумажный пакет с продуктами рвётся ровно на пороге квартиры" }
+    },
+    {
+      "a": { "en": "Try to look cool catching a ball and watch it bounce straight off your forehead", "ru": "Попытаться эффектно поймать мяч и получить им прямо в лоб" },
+      "b": { "en": "Swing hard at a piñata or golf ball and miss by two whole feet", "ru": "Замахнуться по мячу со всей силы и эффектно промахнуться на полметра" }
+    },
+    {
+      "a": { "en": "Have to explain why you have 17,000 unread emails in your inbox", "ru": "Показать кому-нибудь, что у тебя на почте 17 тысяч непрочитанных писем" },
+      "b": { "en": "Have your friend see your phone storage is 99% screenshots of memes and recipes", "ru": "Показать, что 90% памяти в телефоне занято скриншотами мемов и рецептов" }
+    },
+    {
+      "a": { "en": "Have a sneeze come out right when someone puts a cup of hot coffee in your hand", "ru": "Чихнуть ровно в ту секунду, как тебе передают полный стакан горячего кофе" },
+      "b": { "en": "Bite into a crunchy taco and watch the entire filling fall onto your lap", "ru": "Откусить хрустящий тако и увидеть, как вся начинка вываливается с другой стороны" }
+    },
+    {
+      "a": { "en": "Always get the shopping cart with a sticky handle and a squeaky wheel", "ru": "Всегда брать на кассе последнюю оставшуюся тележку с кривым колесом" },
+      "b": { "en": "Always pick the grocery line where the person in front has 12 coupons and a price question", "ru": "Всегда вставать именно в ту очередь, где перед тобой кто-то пять минут спорит о цене" }
+    },
+    {
+      "a": { "en": "Have to eat soup with a tiny baby spoon in front of everyone at dinner", "ru": "Есть суп крошечной чайной ложкой на глазах у всех гостей" },
+      "b": { "en": "Have to drink water out of a giant soup ladle during one family meal", "ru": "Пить чай из гигантской поварёшки во время семейного ужина" }
+    },
+    {
+      "a": { "en": "Always leave the toilet lid up by accident and hear about it every single day", "ru": "Вечно оставлять дверцы шкафов открытыми и слышать об этом каждый день" },
+      "b": { "en": "Always put an empty milk carton back in the fridge with two drops left", "ru": "Оставлять в холодильнике пустую коробку молока буквально с одной каплей на дне" }
+    },
+    {
+      "a": { "en": "Have your dog embarrass you by sitting on a stranger's feet at the park", "ru": "Чтобы твоя собака без спросу залезла в чужую сумку на пикнике" },
+      "b": { "en": "Have your cat stare blankly at guests from the top of the fridge all evening", "ru": "Чтобы кот весь вечер грозно сверлил гостей взглядом с верхушки холодильника" }
+    },
+    {
+      "a": { "en": "Hear your own recorded voice on a speaker and cringe every single time", "ru": "Каждый раз морщиться, когда слышишь свой записанный голос в голосовом сообщении" },
+      "b": { "en": "Watch a video of yourself dancing at a wedding and deny it was you", "ru": "Смотреть видео своих танцев со свадьбы и делать вид, что это кто-то другой" }
+    },
+    {
+      "a": { "en": "Accidentally walk into a quiet room chewing the crunchiest apple on Earth", "ru": "Зайти в абсолютно тихую комнату с самым громким и хрустящим яблоком на свете" },
+      "b": { "en": "Try to quietly open a Velcro wallet or bag during a silent test", "ru": "Пытаться тихо оторвать липучку на сумке или куртке в полной тишине" }
+    },
+    {
+      "a": { "en": "Spend 15 minutes trying to fold a fitted bedsheet neatly before giving up and rolling it into a ball", "ru": "Десять минут пытаться ровно сложить простыню на резинке, а потом просто скомкать её" },
+      "b": { "en": "Keep a giant pile of clean laundry on 'the chair' for a week straight", "ru": "Неделю держать гору чистой одежды на «том самом стуле» в спальне" }
+    },
+    {
+      "a": { "en": "Have your friend play your terrible 2012 playlist in front of everyone at a party", "ru": "Чтобы друг включил на вечеринке твой неловкий плейлист 2012 года" },
+      "b": { "en": "Have everyone hear your shower singing through an open bathroom window", "ru": "Чтобы все соседи под окнами услышали, как ты фальшиво поёшь в душе" }
+    },
+    {
+      "a": { "en": "Try to take a sneaky screenshot and accidentally turn the volume down so the popup shows", "ru": "Попытаться сделать тайный скриншот и случайно сфотографировать со звуком затвора на весь зал" },
+      "b": { "en": "Try to record a quiet voice memo and accidentally start a video call", "ru": "Случайно нажать видеозвонок человеку, чей профиль ты просто рассматривал" }
+    },
+    {
+      "a": { "en": "Always look weirdly furious when you're actually just trying to concentrate", "ru": "Всегда выглядеть очень злым, когда ты на самом деле просто думаешь или читаешь" },
+      "b": { "en": "Always smile awkwardly by reflex even when someone tells you bad news", "ru": "Нервно улыбаться в самые неподходящие серьёзные моменты" }
+    },
+    {
+      "a": { "en": "Carry ten grocery bags in one painful trip so you refuse to walk back twice", "ru": "Нести десять тяжёлых пакетов за один раз и страдать, но ни за что не идти второй раз" },
+      "b": { "en": "Forget your reusable bags in the trunk every single week and buy new ones", "ru": "Каждую неделю забывать шопер дома и покупать сотый пакет на кассе" }
+    },
+    {
+      "a": { "en": "Have a friend who insists on sharing blurry screenshots of memes instead of saving them", "ru": "Иметь друга, который скидывает кривые скриншоты мемов с кнопками телефона" },
+      "b": { "en": "Have a friend who sends a 7-minute voice message that says 'anyway, never mind'", "ru": "Иметь друга, который присылает голосовое на 7 минут с выводом «ну короче ладно»" }
+    },
+    {
+      "a": { "en": "Think your alarm didn't ring and realize it's your day off at 11 AM", "ru": "Вскочить в ужасе, что проспал, и через минуту вспомнить, что сегодня суббота" },
+      "b": { "en": "Wake up super refreshed on a Tuesday thinking it's Saturday morning", "ru": "Проснуться бодрым с мыслью о выходных и понять, что сейчас вторник" }
+    },
+    {
+      "a": { "en": "Try to catch a falling phone and accidentally punt it across the room", "ru": "Пытаться поймать падающий телефон и случайно отбить его в стену ещё сильнее" },
+      "b": { "en": "Drop your toast and try to catch it with your knee against the counter", "ru": "Пытаться поймать падающий бутерброд и размазать его по футболке" }
+    },
+    {
+      "a": { "en": "Always hit 'reply all' on one mildly sarcastic office email", "ru": "Один раз случайно нажать «ответить всем» на смешной рабочий комментарий" },
+      "b": { "en": "Accidentally leave your screen sharing on in a Zoom call while reading memes", "ru": "Забыть выключить демонстрацию экрана на созвоне и открыть переписку с друзьями" }
+    },
+    {
+      "a": { "en": "Spend 20 minutes picking a funny birthday card and forget to sign your name inside", "ru": "Долго выбирать красивую открытку и забыть подписать, от кого она" },
+      "b": { "en": "Show up to a friend's birthday dinner a full day early by mistake", "ru": "Приехать в ресторан на день рождения друга ровно на один день раньше" }
+    },
+    {
+      "a": { "en": "Have a pigeon stare directly through the café window judging your croissant choice", "ru": "Чтобы за окном кафе на тебя в упор осуждающе смотрел толстый голубь" },
+      "b": { "en": "Have a squirrel square up on a park bench eyeing your bag of nuts", "ru": "Чтобы наглая белка в парке бесстрашно выпрашивала у тебя еду прямо с колен" }
+    },
+    {
+      "a": { "en": "Hear your GPS cheerfully yell 'MAKE A U-TURN' five times in a row while you ignore it", "ru": "Пять минут спорить вслух с навигатором, пока он упорно кричит «поверните направо»" },
+      "b": { "en": "Walk two blocks in the wrong direction before realizing your map arrow is backwards", "ru": "Пройти два квартала не в ту сторону, прежде чем понять, как крутить карту" }
+    },
+    {
+      "a": { "en": "Always get trapped in small talk with your neighbor while holding melting ice cream", "ru": "Застрять в долгом разговоре с соседом у подъезда, когда в руках тает мороженое" },
+      "b": { "en": "Wave awkwardly through the window as your food driver hands your food to the wrong porch", "ru": "Бежать в тапочках за курьером, который перепутал подъезд и уходит с твоей едой" }
+    },
+    {
+      "a": { "en": "Try to blow out a single stubborn sparkler candle for 30 seconds while everyone films", "ru": "Полминуты пытаться затушить упрямую свечку, пока все снимают это на видео" },
+      "b": { "en": "Drop the first slice of birthday cake straight onto the floor at a party", "ru": "Уронить самый первый кусок торта кремом вниз прямо на глазах у всех гостей" }
+    },
+    {
+      "a": { "en": "Say 'sorry' out loud to a mannequin or chair after bumping into it", "ru": "Автоматически сказать «ой, извините» стулу или манекену, когда задел его в магазине" },
+      "b": { "en": "Say 'thank you' to an automated phone robot right after it hangs up on you", "ru": "Вежливо поблагодарить голосового робота, когда он сбросил звонок" }
+    },
+    {
+      "a": { "en": "Spend 15 minutes reading reviews for a $4 sponge before buying it", "ru": "Двадцать минут читать отзывы на губку для посуды за сто рублей" },
+      "b": { "en": "Buy five things you don't need just to hit the free-shipping minimum", "ru": "Докинуть в корзину кучу ненужных мелочей ради бесплатной доставки" }
+    },
+    {
+      "a": { "en": "Always have one shoelace come untied the moment your hands are full", "ru": "Чтобы шнурок развязывался строго в тот момент, когда обе руки заняты" },
+      "b": { "en": "Always drop your fork right after wiping the kitchen floor clean", "ru": "Ронять ложку с соусом на пол ровно через пять минут после того, как помыл кухню" }
+    }
+  ],
+  "food": [
+    {
+      "a": { "en": "Eat only pizza for dinner for an entire month", "ru": "Целый месяц ужинать только пиццей" },
+      "b": { "en": "Eat only sushi for dinner for an entire month", "ru": "Целый месяц ужинать только суши и роллами" }
+    },
+    {
+      "a": { "en": "Never eat cheese again", "ru": "Больше никогда не есть сыр" },
+      "b": { "en": "Never eat chocolate again", "ru": "Больше никогда не есть шоколад" }
+    },
+    {
+      "a": { "en": "Have free coffee for life from any cafe", "ru": "Пить бесплатный кофе в любой кофейне всю жизнь" },
+      "b": { "en": "Have free ice cream for life from any shop", "ru": "Есть бесплатное мороженое в любом кафе всю жизнь" }
+    },
+    {
+      "a": { "en": "Only eat sweet food for a whole week", "ru": "Целую неделю есть только сладкую еду" },
+      "b": { "en": "Only eat salty and savory food for a whole week", "ru": "Целую неделю есть только солёную и сытную еду" }
+    },
+    {
+      "a": { "en": "Give up burgers and fries for two years", "ru": "Отказаться от бургеров и картошки фри на два года" },
+      "b": { "en": "Give up pasta and pizza for two years", "ru": "Отказаться от пасты и пиццы на два года" }
+    },
+    {
+      "a": { "en": "Eat cold leftover pizza straight from the fridge for breakfast", "ru": "Есть холодную вчерашнюю пиццу на завтрак прямо из холодильника" },
+      "b": { "en": "Eat hot pancakes with butter and syrup for dinner", "ru": "Есть горячие блины с маслом и сиропом на ужин" }
+    },
+    {
+      "a": { "en": "Have every meal you cook come out way too salty", "ru": "Чтобы вся еда, которую ты готовишь, всегда была пересолена" },
+      "b": { "en": "Have every meal you cook taste totally bland with zero seasoning", "ru": "Чтобы вся твоя домашняя еда всегда была совсем пресной без соли и специй" }
+    },
+    {
+      "a": { "en": "Always eat pineapple on every slice of pizza you ever eat", "ru": "Всю жизнь есть пиццу только с ананасами" },
+      "b": { "en": "Never eat melted cheese on pizza again—just tomato sauce and toppings", "ru": "Никогда больше не есть сыр на пицце — только соус и начинку" }
+    },
+    {
+      "a": { "en": "Drink only plain water for the rest of the year", "ru": "До конца года пить только обычную воду" },
+      "b": { "en": "Drink only coffee, tea, and juice—no plain water—for a month", "ru": "Месяц пить только кофе, чай и соки — вообще без обычной воды" }
+    },
+    {
+      "a": { "en": "Eat a whole raw onion like an apple once", "ru": "Один раз съесть целую сырую луковицу как яблоко" },
+      "b": { "en": "Eat a spoonful of super hot ghost-pepper sauce once", "ru": "Один раз съесть ложку очень жгучего острого соуса" }
+    },
+    {
+      "a": { "en": "Only eat crispy crunchy food (chips, toast, fried chicken) for a week", "ru": "Неделю есть только хрустящую еду — тосты, чипсы и сухарики" },
+      "b": { "en": "Only eat soft food (mashed potatoes, soup, yogurt) for a week", "ru": "Неделю есть только мягкую еду — пюре, супы и йогурты" }
+    },
+    {
+      "a": { "en": "Never wait in line at any restaurant or coffee shop ever again", "ru": "Никогда больше не стоять в очереди в кафе и ресторанах" },
+      "b": { "en": "Always get free extra dessert and fries with every meal you order", "ru": "Всегда получать бесплатный десерт и картошку фри к любому заказу" }
+    },
+    {
+      "a": { "en": "Eat Mexican food (tacos, burritos, guacamole) for a week straight", "ru": "Неделю подряд есть только тако, буррито и мексиканскую кухню" },
+      "b": { "en": "Eat Italian food (pasta, pizza, tiramisu) for a week straight", "ru": "Неделю подряд есть только пасту, пиццу и итальянскую кухню" }
+    },
+    {
+      "a": { "en": "Give up ketchup and mayo forever", "ru": "Навсегда отказаться от кетчупа и майонеза" },
+      "b": { "en": "Give up garlic and onions in every dish forever", "ru": "Навсегда отказаться от чеснока и лука в любых блюдах" }
+    },
+    {
+      "a": { "en": "Always burn your tongue slightly on the first sip of hot soup or coffee", "ru": "Всегда слегка обжигать язык первым глотком горячего кофе или супа" },
+      "b": { "en": "Always get brain freeze on your first bite of ice cream", "ru": "Всегда чувствовать холодную ломоту в голове от первого кусочка мороженого" }
+    },
+    {
+      "a": { "en": "Only eat food cooked by yourself for an entire year", "ru": "Целый год есть только то, что приготовил сам дома" },
+      "b": { "en": "Only eat restaurant and delivery food for an entire year", "ru": "Целый год есть только в кафе или заказывать доставку" }
+    },
+    {
+      "a": { "en": "Have crispy bacon at every single breakfast for life", "ru": "Есть хрустящий бекон или яичницу на каждый завтрак всю жизнь" },
+      "b": { "en": "Have warm fresh croissants and jam at every single breakfast for life", "ru": "Есть тёплые свежие круассаны на каждый завтрак всю жизнь" }
+    },
+    {
+      "a": { "en": "Give up French fries forever", "ru": "Навсегда отказаться от картошки фри" },
+      "b": { "en": "Give up potato chips and popcorn forever", "ru": "Навсегда отказаться от чипсов и попкорна" }
+    },
+    {
+      "a": { "en": "Only drink iced coffee even in freezing winter snow", "ru": "Пить только холодный кофе со льдом даже в мороз зимой" },
+      "b": { "en": "Only drink piping hot coffee or tea even on a 95-degree beach day", "ru": "Пить только кипяток — горячий чай или кофе — даже в жару на пляже" }
+    },
+    {
+      "a": { "en": "Eat every single meal super spicy for a month", "ru": "Целый месяц есть всю еду очень острой" },
+      "b": { "en": "Eat every single meal totally plain with no pepper or spices for a month", "ru": "Целый месяц есть всю еду вообще без перца и специй" }
+    },
+    {
+      "a": { "en": "Always have warm freshly baked bread and butter in your kitchen", "ru": "Чтобы на кухне всегда был свежий тёплый хлеб со сливочным маслом" },
+      "b": { "en": "Always have ripe, sweet fresh fruit cut up and ready in your fridge", "ru": "Чтобы в холодильнике всегда были нарезанные сладкие свежие фрукты" }
+    },
+    {
+      "a": { "en": "Give up cake and cookies for five years", "ru": "На пять лет отказаться от тортов и печенья" },
+      "b": { "en": "Give up soda and sweet juice for five years", "ru": "На пять лет отказаться от газировки и сладких соков" }
+    },
+    {
+      "a": { "en": "Eat at one favorite cozy diner every week for life", "ru": "Всю жизнь ходить в одно и то же любимое уютное кафе" },
+      "b": { "en": "Never visit the same restaurant twice—always try a brand-new place", "ru": "Никогда не ходить в один ресторан дважды — каждый раз пробовать новое место" }
+    },
+    {
+      "a": { "en": "Have a fridge that never runs out of your favorite snacks", "ru": "Иметь холодильник, где никогда не заканчиваются твои любимые вкусняшки" },
+      "b": { "en": "Have a dishwasher that loads, washes, and puts away all dishes by itself", "ru": "Иметь посудомойку, которая сама убирает грязную посуду и раскладывает чистую" }
+    },
+    {
+      "a": { "en": "Dip your French fries in chocolate milkshake", "ru": "Макать картошку фри в шоколадный молочный коктейль" },
+      "b": { "en": "Put hot sauce on vanilla ice cream", "ru": "Полить ванильное мороженое острым соусом" }
+    },
+    {
+      "a": { "en": "Always overcook pasta slightly so it's too soft", "ru": "Всегда немного переваривать макароны, чтобы они были слишком мягкими" },
+      "b": { "en": "Always undercook rice slightly so it's a bit crunchy", "ru": "Всегда слегка недоваривать рис, чтобы он хрустел на зубах" }
+    },
+    {
+      "a": { "en": "Never have to peel garlic, onions, or potatoes ever again", "ru": "Больше никогда не чистить картошку, лук и чеснок" },
+      "b": { "en": "Never have to wash greasy pans after cooking ever again", "ru": "Больше никогда не мыть жирные сковородки после готовки" }
+    },
+    {
+      "a": { "en": "Only eat breakfast foods (eggs, pancakes, cereal, toast) for every meal for a month", "ru": "Целый месяц есть на завтрак, обед и ужин только еду для завтрака" },
+      "b": { "en": "Never eat breakfast foods again—only lunch and dinner meals", "ru": "Больше никогда не есть завтраки — сразу переходить к обеду и ужину" }
+    },
+    {
+      "a": { "en": "Be able to cook five amazing dishes from memory without a recipe", "ru": "Уметь идеально готовить пять крутых блюд без всякого рецепта" },
+      "b": { "en": "Be able to bake awesome homemade cakes and cinnamon rolls anytime", "ru": "Уметь вкусно печь домашние торты и булочки с корицей" }
+    },
+    {
+      "a": { "en": "Give up avocados and guacamole forever", "ru": "Навсегда отказаться от авокадо" },
+      "b": { "en": "Give up bacon and burgers forever", "ru": "Навсегда отказаться от бекона и колбасы" }
+    },
+    {
+      "a": { "en": "Only eat foods that are red (tomatoes, strawberries, steak, red velvet) for a week", "ru": "Неделю есть только красную еду — клубнику, томаты, борщ, мясо" },
+      "b": { "en": "Only eat foods that are yellow or orange (cheese, mango, pasta, fries) for a week", "ru": "Неделю есть только жёлтую еду — сыр, манго, пасту и картошку" }
+    },
+    {
+      "a": { "en": "Eat warm soup on a hot summer day", "ru": "Есть горячий суп в тридцатиградусную летнюю жару" },
+      "b": { "en": "Eat cold ice cream outside in freezing winter snow", "ru": "Есть холодное мороженое на улице в зимний мороз" }
+    },
+    {
+      "a": { "en": "Always get the crispy corner piece of lasagna or brownies", "ru": "Всегда брать хрустящий угловой кусочек пирога или лазаньи" },
+      "b": { "en": "Always get the soft, gooey center piece", "ru": "Всегда брать самый мягкий кусочек из самой середины" }
+    },
+    {
+      "a": { "en": "Eat a super messy burger that drips everywhere in front of a date", "ru": "Есть огромный сочный бургер, с которого всё течёт, на первом свидании" },
+      "b": { "en": "Slurp long ramen noodles loudly in a super quiet restaurant", "ru": "Громко прихлёбывать лапшу в очень тихом ресторане" }
+    },
+    {
+      "a": { "en": "Have all your snacks come in tiny mini portions that run out fast", "ru": "Чтобы все твои любимые вкусняшки продавались только в крошечных пачках" },
+      "b": { "en": "Only be able to buy giant family-size bags so you always overeat", "ru": "Покупать чипсы и сладости только в огромных пачках и съедать всё за раз" }
+    },
+    {
+      "a": { "en": "Give up tacos and burritos for three years", "ru": "На три года отказаться от шаурмы, тако и буррито" },
+      "b": { "en": "Give up hot dogs and grilled sandwiches for three years", "ru": "На три года отказаться от хот-догов и горячих сэндвичей" }
+    },
+    {
+      "a": { "en": "Drink bubble tea with boba pearls every day for free", "ru": "Каждый день бесплатно пить бабл-ти или молочные коктейли" },
+      "b": { "en": "Eat fresh warm donuts every morning for free", "ru": "Каждое утро бесплатно есть свежие тёплые пончики" }
+    },
+    {
+      "a": { "en": "Put butter on everything instead of oil", "ru": "Готовить всё только на сливочном масле" },
+      "b": { "en": "Put olive oil on everything instead of butter", "ru": "Готовить всё только на оливковом масле" }
+    },
+    {
+      "a": { "en": "Never eat melted chocolate again", "ru": "Больше никогда не есть шоколадную пасту и горячий шоколад" },
+      "b": { "en": "Never eat caramel or peanut butter again", "ru": "Больше никогда не есть карамель и арахисовую пасту" }
+    },
+    {
+      "a": { "en": "Have every watermelon you buy be super sweet and seedless", "ru": "Чтобы каждый купленный арбуз всегда был сахарным и без косточек" },
+      "b": { "en": "Have every avocado you buy be perfectly ripe the exact second you cut it", "ru": "Чтобы каждый авокадо всегда был идеально спелым внутри" }
+    },
+    {
+      "a": { "en": "Spend 2 hours cooking an amazing dinner and eat it in 10 minutes", "ru": "Два часа готовить шикарный ужин и съесть его за 10 минут" },
+      "b": { "en": "Spend 5 minutes making toast and eat it happily every night", "ru": "За пять минут сделать горячие бутерброды и быть довольным каждый вечер" }
+    },
+    {
+      "a": { "en": "Eat dinner every night at 5:00 PM like a grandparent", "ru": "Каждый день ужинать в 5 вечера, а потом не есть до утра" },
+      "b": { "en": "Eat dinner every night at 11:00 PM right before bed", "ru": "Каждый день плотно ужинать в 11 вечера прямо перед сном" }
+    },
+    {
+      "a": { "en": "Only eat foods you can eat with your hands (no forks or spoons) for a month", "ru": "Целый месяц есть только ту еду, которую можно брать руками — без вилок и ложек" },
+      "b": { "en": "Have to eat even pizza, burgers, and fries with a knife and fork for a month", "ru": "Целый месяц есть даже пиццу, бургеры и картошку фри только ножом и вилкой" }
+    },
+    {
+      "a": { "en": "Have free unlimited street food whenever you travel abroad", "ru": "Есть бесплатную уличную еду в любых поездках за границей" },
+      "b": { "en": "Have free five-star hotel breakfast buffets every day of your life", "ru": "Каждый день бесплатно завтракать на шведском столе хорошего отеля" }
+    },
+    {
+      "a": { "en": "Always share your favorite dish with friends so everyone tries a bite", "ru": "Всегда делиться едой с друзьями за столом, чтобы все попробовали разное" },
+      "b": { "en": "Keep your whole plate strictly to yourself ('Joey doesn't share food!')", "ru": "Никому не давать пробовать со своей тарелки и есть всё самому" }
+    },
+    {
+      "a": { "en": "Give up strawberries and berries forever", "ru": "Навсегда отказаться от клубники, малины и любых ягод" },
+      "b": { "en": "Give up mangoes, bananas, and citrus fruit forever", "ru": "Навсегда отказаться от манго, бананов и апельсинов" }
+    },
+    {
+      "a": { "en": "Have every cup of tea or coffee come with a free fresh cookie", "ru": "Чтобы к каждой чашке чая или кофе бесплатно приносили свежее печенье" },
+      "b": { "en": "Have every dinner come with free warm garlic bread", "ru": "Чтобы к каждому ужину бесплатно приносили тёплый чесночный хлеб" }
+    },
+    {
+      "a": { "en": "Always drop a tiny bit of tomato sauce on your favorite white shirt", "ru": "Каждый раз, надевая белую футболку, случайно капать на неё соусом" },
+      "b": { "en": "Always get sticky syrup on your fingers when eating pancakes", "ru": "Всегда пачкать руки липким мёдом или сиропом за завтраком" }
+    },
+    {
+      "a": { "en": "Drink flat warm soda once a week", "ru": "Раз в неделю пить тёплую выдохшуюся газировку" },
+      "b": { "en": "Drink lukewarm milk once a week", "ru": "Раз в неделю пить тёплое молоко" }
+    },
+    {
+      "a": { "en": "Only drink tea for the rest of your life (zero coffee)", "ru": "Всю жизнь пить только чай — без единой чашки кофе" },
+      "b": { "en": "Only drink coffee for the rest of your life (zero tea)", "ru": "Всю жизнь пить только кофе — без единой чашки чая" }
+    },
+    {
+      "a": { "en": "Eat only frozen pizza and instant ramen for a whole month", "ru": "Целый месяц питаться только замороженной пиццей и быстрой лапшой" },
+      "b": { "en": "Eat only plain boiled chicken, rice, and broccoli for a whole month", "ru": "Целый месяц есть только варёную курицу, рис и брокколи без соусов" }
+    },
+    {
+      "a": { "en": "Be able to smell freshly baked cookies every time you walk into your house", "ru": "Чтобы у тебя дома всегда вкусно пахло свежей выпечкой" },
+      "b": { "en": "Have every cup of coffee you make taste like it came from the best cafe in town", "ru": "Чтобы любой кофе, который ты варишь дома, был как из лучшей кофейни" }
+    },
+    {
+      "a": { "en": "Eat a super sour lemon slice without making a face", "ru": "Съесть дольку кислого лимона с абсолютно каменным лицом" },
+      "b": { "en": "Eat a giant spoonful of cinnamon without coughing", "ru": "Съесть ложку острого васаби, не поморщившись" }
+    },
+    {
+      "a": { "en": "Eat sushi with too much wasabi by mistake once a month", "ru": "Раз в месяц случайно съесть слишком много васаби с роллом" },
+      "b": { "en": "Bite into a hidden whole peppercorn in soup once a week", "ru": "Раз в неделю случайно раскусить горошину чёрного перца в супе" }
+    },
+    {
+      "a": { "en": "Have a personal chef cook healthy food for you, but you can never eat snacks", "ru": "Чтобы личный повар готовил тебе вкусную полезную еду, но без сладостей и снеков" },
+      "b": { "en": "Cook your own food forever, with unlimited guilt-free dessert anytime", "ru": "Готовить всё самому, но есть любые десерты без вреда для здоровья" }
+    },
+    {
+      "a": { "en": "Always eat dinner while watching your favorite show", "ru": "Всегда есть ужин под любимый сериал или YouTube" },
+      "b": { "en": "Eat every meal at a proper table with zero screens allowed", "ru": "Всегда есть за столом без телефона и телевизора" }
+    },
+    {
+      "a": { "en": "Only eat cold sandwiches for lunch for a year", "ru": "Целый год обедать только холодными сэндвичами" },
+      "b": { "en": "Only eat hot soup for lunch for a year", "ru": "Целый год обедать только горячим супом" }
+    },
+    {
+      "a": { "en": "Have your favorite local restaurant never close or change its menu", "ru": "Чтобы твоё любимое кафе никогда не закрывалось и не меняло меню" },
+      "b": { "en": "Get a brand-new exciting restaurant opening down the street every month", "ru": "Чтобы каждый месяц рядом с домом открывалось классное новое заведение" }
+    },
+    {
+      "a": { "en": "Put crunchy potato chips inside your sandwich", "ru": "Класть хрустящие чипсы внутрь бутерброда" },
+      "b": { "en": "Dip your pizza crust in ranch or garlic sauce", "ru": "Макать корочку от пиццы в чесночный соус" }
+    },
+    {
+      "a": { "en": "Only eat thick-crust deep-dish pizza", "ru": "Есть только пышную пиццу на толстом тесте" },
+      "b": { "en": "Only eat super thin crispy crust pizza", "ru": "Есть только тонкую хрустящую пиццу" }
+    },
+    {
+      "a": { "en": "Eat freshly grilled steak and baked potatoes", "ru": "Поужинать сочным стейком на гриле с печёной картошкой" },
+      "b": { "en": "Eat grilled salmon with lemon and roasted veggies", "ru": "Поужинать запечённой сёмгой с лимоном и овощами" }
+    },
+    {
+      "a": { "en": "Give up ice cream cones and milkshakes for three years", "ru": "На три года отказаться от мороженого и молочных коктейлей" },
+      "b": { "en": "Give up warm apple pie and cheesecake for three years", "ru": "На три года отказаться от чизкейка и тёплых пирогов" }
+    },
+    {
+      "a": { "en": "Always eat the soggy bottom fry at the end of the bag", "ru": "Всегда съедать мягкие недожаренные картошки со дна пачки" },
+      "b": { "en": "Always accidentally get the burnt extra-dark piece of toast", "ru": "Всегда есть слегка подгоревший тост вместо румяного" }
+    },
+    {
+      "a": { "en": "Eat sweet waffles with whipped cream and berries", "ru": "Съесть сладкие вафли со взбитыми сливками и ягодами" },
+      "b": { "en": "Eat savory eggs Benedict on warm toasted muffins", "ru": "Съесть вкусную яичницу с беконом и хрустящим тостом" }
+    },
+    {
+      "a": { "en": "Spend Sunday baking homemade bread and cinnamon rolls", "ru": "Провести воскресенье, выпекая дома свежий хлеб и булочки с корицей" },
+      "b": { "en": "Spend Sunday grilling burgers and corn outside with friends", "ru": "Провести воскресенье на природе за шашлыками и бургерами с друзьями" }
+    },
+    {
+      "a": { "en": "Have every mango and peach you eat be dripping with sweet juice", "ru": "Чтобы каждый персик и манго всегда были сладкими и сочными" },
+      "b": { "en": "Have every apple and grape you eat be super crisp and cold", "ru": "Чтобы каждое яблоко и виноград всегда были хрустящими и сладкими" }
+    },
+    {
+      "a": { "en": "Never have an avocado go brown before you finish it", "ru": "Чтобы разрезанный авокадо или яблоко никогда не темнели в холодильнике" },
+      "b": { "en": "Never have a loaf of bread go stale or moldy before you finish it", "ru": "Чтобы хлеб никогда не черствел, пока ты его не доешь" }
+    },
+    {
+      "a": { "en": "Drink freshly squeezed orange juice every morning", "ru": "Пить свежевыжатый апельсиновый сок каждое утро" },
+      "b": { "en": "Drink a cold berry smoothie every morning", "ru": "Пить холодный ягодный смузи каждое утро" }
+    },
+    {
+      "a": { "en": "Eat dumplings (pelmeni, gyoza, ravioli) for dinner every Friday", "ru": "Каждый вечер пятницы есть пельмени, гёдза или равиоли" },
+      "b": { "en": "Eat hot noodle soup (ramen, pho) for dinner every Friday", "ru": "Каждый вечер пятницы есть горячий рамен или фо-бо" }
+    },
+    {
+      "a": { "en": "Only use chopsticks for a whole month (even for rice and salad)", "ru": "Целый месяц есть всё только палочками — даже рис и салаты" },
+      "b": { "en": "Only use one big spoon for everything for a whole month", "ru": "Целый месяц есть всё одной ложкой — даже макароны и мясо" }
+    },
+    {
+      "a": { "en": "Have unlimited free toppings on every pizza you order", "ru": "Добавлять любые начинки в пиццу бесплатно и без ограничений" },
+      "b": { "en": "Have unlimited free refills on any drink at every restaurant", "ru": "Бесплатно доливать любой напиток сколько угодно раз в любом кафе" }
+    },
+    {
+      "a": { "en": "Give up butter and olive oil—cook only with water or air-fryer for a year", "ru": "Год готовить без единой капли масла" },
+      "b": { "en": "Give up sugar and honey—no sweet drinks or desserts for a year", "ru": "Год жить вообще без сахара, мёда и сладкого" }
+    },
+    {
+      "a": { "en": "Eat dark bitter chocolate (85%+) every day", "ru": "Есть только горький тёмный шоколад" },
+      "b": { "en": "Eat super sweet milk or white chocolate every day", "ru": "Есть только сладкий молочный или белый шоколад" }
+    },
+    {
+      "a": { "en": "Always eat popcorn with extra butter and salt at the movies", "ru": "В кино всегда брать солёный попкорн с маслом" },
+      "b": { "en": "Always eat sweet caramel popcorn at the movies", "ru": "В кино всегда брать сладкий карамельный попкорн" }
+    },
+    {
+      "a": { "en": "Have one giant delicious cookie instead of a birthday cake", "ru": "Получить на день рождения одно огромное вкусное печенье вместо торта" },
+      "b": { "en": "Have a tower of crispy waffles instead of a birthday cake", "ru": "Получить на день рождения башню из вафель со сливками вместо торта" }
+    },
+    {
+      "a": { "en": "Never eat fried chicken or wings again", "ru": "Больше никогда не есть жареную курицу и крылышки" },
+      "b": { "en": "Never eat hot wings with blue-cheese or ranch dip again", "ru": "Больше никогда не есть любые соусы к картошке и курице" }
+    },
+    {
+      "a": { "en": "Have your coffee shop barista know your exact order before you speak", "ru": "Чтобы бариста всегда помнил твой любимый заказ без слов" },
+      "b": { "en": "Try a random surprise drink picked by the barista every single day", "ru": "Каждый день пить напиток-сюрприз, который выберет бариста" }
+    },
+    {
+      "a": { "en": "Always cook huge batches and eat the exact same meal for four days straight", "ru": "Готовить большую кастрюлю еды и четыре дня подряд есть одно и то же" },
+      "b": { "en": "Have to cook a brand-new meal from scratch every single night", "ru": "Каждый вечер готовить свежее блюдо с нуля без вчерашних остатков" }
+    },
+    {
+      "a": { "en": "Eat a fresh bagel with cream cheese and salmon every morning", "ru": "Завтракать свежим бейглом со сливочным сыром и красной рыбой" },
+      "b": { "en": "Eat avocado toast with a runny poached egg every morning", "ru": "Завтракать хрустящим тостом с авокадо и яйцом пашот" }
+    },
+    {
+      "a": { "en": "Give up salty movie snacks forever", "ru": "Навсегда отказаться от любых чипсов и сухариков" },
+      "b": { "en": "Give up chewing gum and mints forever", "ru": "Навсегда отказаться от жвачки и мятных леденцов" }
+    },
+    {
+      "a": { "en": "Eat ice cream directly out of the pint tub on the couch", "ru": "Есть мороженое прямо из большой банки ложкой на диване" },
+      "b": { "en": "Eat warm brownie with a scoop of vanilla ice cream in a bowl", "ru": "Есть тёплый брауни с шариком пломбира из тарелки" }
+    },
+    {
+      "a": { "en": "Always get the crunchiest, hottest fries straight out of the fryer", "ru": "Всегда получать самую свежую, хрустящую и горячую картошку фри" },
+      "b": { "en": "Always get the biggest, fluffiest baked potato with melted butter and cheese", "ru": "Всегда получать огромную запечённую картошку с маслом и сыром" }
+    },
+    {
+      "a": { "en": "Eat cold watermelon on a hot summer afternoon", "ru": "Есть ледяной сладкий арбуз в летний зной" },
+      "b": { "en": "Drink hot cocoa with marshmallows on a snowy winter night", "ru": "Пить горячее какао с маршмеллоу в снежный зимний вечер" }
+    },
+    {
+      "a": { "en": "Have a spice rack that magically refills itself with fresh spices forever", "ru": "Чтобы дома всегда были любые свежие специи и травы" },
+      "b": { "en": "Have a fridge drawer that always stays stocked with fresh cheese and cold cuts", "ru": "Чтобы в холодильнике всегда лежали свежие сыры и нарезка" }
+    },
+    {
+      "a": { "en": "Eat homemade grandma-style comfort food every Sunday", "ru": "Каждое воскресенье есть простую уютную домашнюю еду как у бабушки" },
+      "b": { "en": "Go out for trendy new fusion street food every Sunday", "ru": "Каждое воскресенье пробовать модные блюда в новых кафе" }
+    },
+    {
+      "a": { "en": "Eat chocolate chip cookies warm and soft out of the oven", "ru": "Есть мягкое тёплое печенье с шоколадом прямо из духовки" },
+      "b": { "en": "Eat crunchy cookies dipped into cold milk", "ru": "Есть хрустящее печенье, макая его в холодное молоко" }
+    },
+    {
+      "a": { "en": "Always order the exact same trusted favorite at every restaurant", "ru": "Всегда заказывать в кафе своё проверенное любимое блюдо" },
+      "b": { "en": "Always order the weirdest new thing on the menu just to try it", "ru": "Всегда заказывать самое необычное блюдо из меню ради эксперимента" }
+    },
+    {
+      "a": { "en": "Have free unlimited delivery fees on every food app for life", "ru": "Всегда заказывать доставку еды с бесплатной доставкой и без наценок" },
+      "b": { "en": "Get 50% off the bill whenever you sit down and eat inside a restaurant", "ru": "Всегда получать скидку 50% на весь счёт, если ешь внутри кафе" }
+    },
+    {
+      "a": { "en": "Give up rice and noodles forever", "ru": "Навсегда отказаться от риса и любой лапши" },
+      "b": { "en": "Give up potatoes in every form (fries, mash, chips) forever", "ru": "Навсегда отказаться от картошки в любом виде — пюре, жареной и фри" }
+    },
+    {
+      "a": { "en": "Eat crunchy peanut butter on toast", "ru": "Есть тосты с хрустящей арахисовой пастой с кусочками орехов" },
+      "b": { "en": "Eat smooth creamy Nutella on toast", "ru": "Есть тосты с мягкой шоколадно-ореховой пастой" }
+    },
+    {
+      "a": { "en": "Eat tacos with soft warm corn tortillas", "ru": "Есть тако в мягкой тёплой лепёшке" },
+      "b": { "en": "Eat crunchy hard-shell tacos", "ru": "Есть хрустящие тако, которые весело разваливаются" }
+    },
+    {
+      "a": { "en": "Always eat salad first before your main meal", "ru": "Всегда начинать обед со свежего салата" },
+      "b": { "en": "Always eat dessert first before anything else", "ru": "Всегда съедать десерт первым, ещё до основного блюда" }
+    },
+    {
+      "a": { "en": "Eat fresh cold mango and pineapple for breakfast", "ru": "Завтракать сладким холодным манго и ананасом" },
+      "b": { "en": "Eat warm oatmeal with honey, cinnamon, and berries", "ru": "Завтракать тёплой овсянкой с мёдом, корицей и ягодами" }
+    },
+    {
+      "a": { "en": "Drink cold lemonade with fresh mint on a sunny terrace", "ru": "Пить холодный лимонад с мятой на летней веранде" },
+      "b": { "en": "Drink hot spiced chai latte on a rainy autumn afternoon", "ru": "Пить горячий пряный чай-латте дождливым осенним днём" }
+    },
+    {
+      "a": { "en": "Only eat green snacks (pistachios, kiwi, guacamole, matcha) for a week", "ru": "Неделю перекусывать только зелёным — фисташками, киви и гуакамоле" },
+      "b": { "en": "Only eat brown snacks (chocolate, pretzels, coffee, cookies) for a week", "ru": "Неделю перекусывать только шоколадом, орехами и печеньем" }
+    },
+    {
+      "a": { "en": "Always eat your burger plain—just patty, cheese, and bun", "ru": "Всегда есть простой чизбургер — только булка, котлета и сыр" },
+      "b": { "en": "Load your burger up with pickles, onion rings, bacon, egg, and three sauces", "ru": "Класть в бургер всё сразу — бекон, солёные огурцы, яйцо и три соуса" }
+    },
+    {
+      "a": { "en": "Have your fridge automatically restock fresh milk, eggs, and fruit every Monday", "ru": "Чтобы в холодильнике каждый понедельник сами появлялись свежие молоко, яйца и фрукты" },
+      "b": { "en": "Have your freezer automatically restock your favorite ice cream and dumplings", "ru": "Чтобы в морозилке никогда не заканчивались мороженое и пельмени" }
+    },
+    {
+      "a": { "en": "Eat warm soft pretzels with melted cheese dip", "ru": "Есть тёплые мягкие крендели с горячим сырным соусом" },
+      "b": { "en": "Eat crispy churros rolled in cinnamon sugar with melted chocolate", "ru": "Есть хрустящие чуррос с корицей и горячим шоколадом" }
+    },
+    {
+      "a": { "en": "Give up soda with fizz—only still drinks—for life", "ru": "Всю жизнь пить только напитки без газа" },
+      "b": { "en": "Only drink sparkling bubbly drinks—never still water—for a month", "ru": "Целый месяц пить только газированную воду и шипучие напитки" }
+    },
+    {
+      "a": { "en": "Eat cold crunchy pickles straight from the jar as a midnight snack", "ru": "Хрустеть ночью холодными солёными огурчиками прямо из банки" },
+      "b": { "en": "Eat shredded cheese straight from the bag at the open fridge door at midnight", "ru": "Есть сыр ночью прямо у открытой дверцы холодильника" }
+    },
+    {
+      "a": { "en": "Always get a free extra scoop of ice cream on every cone", "ru": "Всегда получать бесплатный лишний шарик мороженого в рожке" },
+      "b": { "en": "Always get free extra guacamole or cheese on every burrito", "ru": "Всегда получать бесплатный двойной сыр или авокадо в любом блюде" }
+    },
+    {
+      "a": { "en": "Eat hot grilled cheese dipped in creamy tomato soup", "ru": "Макать горячий сэндвич с сыром в тёплый томатный суп" },
+      "b": { "en": "Eat hot crispy chicken strips with honey mustard sauce", "ru": "Есть хрустящие куриные стрипсы с медово-горчичным соусом" }
+    },
+    {
+      "a": { "en": "Spend a month eating delicious street tacos in Mexico", "ru": "Провести месяц в Мексике, пробуя вкуснейшие уличные тако" },
+      "b": { "en": "Spend a month eating fresh ramen and sushi in Japan", "ru": "Провести месяц в Японии, пробуя свежие суши и рамен" }
+    },
+    {
+      "a": { "en": "Never burn toast or cookies ever again", "ru": "Больше никогда не поджигать тосты и пироги в духовке" },
+      "b": { "en": "Always chop onions without crying a single tear", "ru": "Всегда резать лук без единой слезинки" }
+    },
+    {
+      "a": { "en": "Eat hot fresh croissants from a Paris bakery", "ru": "Позавтракать горячими круассанами прямо из парижской пекарни" },
+      "b": { "en": "Eat fluffy Belgian waffles covered in fruit in Brussels", "ru": "Позавтракать пышными бельгийскими вафлями с ягодами и шоколадом" }
+    },
+    {
+      "a": { "en": "Eat spicy wings so hot your eyes water", "ru": "Съесть порцию огненных крылышек, от которых текут слёзы" },
+      "b": { "en": "Drink super strong black espresso with zero sugar or milk", "ru": "Выпить двойной крепкий эспрессо без сахара и молока" }
+    },
+    {
+      "a": { "en": "Always eat dinner early at 6 PM and never snack at night", "ru": "Всегда ужинать до 6 вечера и никогда не перекусывать на ночь" },
+      "b": { "en": "Skip breakfast and eat a huge late-night snack every single night", "ru": "Пропускать завтрак и плотно перекусывать каждый день перед сном" }
+    },
+    {
+      "a": { "en": "Give up ketchup forever—use only hot sauce or mustard", "ru": "Навсегда отказаться от кетчупа и использовать только горчицу или острый соус" },
+      "b": { "en": "Give up mustard and hot sauce forever—use only ketchup or mayo", "ru": "Навсегда отказаться от горчицы и острого соуса — оставить только кетчуп и майонез" }
+    },
+    {
+      "a": { "en": "Eat freshly baked apple pie with vanilla ice cream", "ru": "Съесть тёплый яблочный пирог с шариком ванильного мороженого" },
+      "b": { "en": "Eat rich New York cheesecake with fresh berries", "ru": "Съесть нежный чизкейк со свежей клубникой и малиной" }
+    },
+    {
+      "a": { "en": "Have a backyard pizza oven that makes restaurant pizza in 90 seconds", "ru": "Иметь дома печку, в которой идеальная пицца готовится за 90 секунд" },
+      "b": { "en": "Have an espresso machine that pulls café-level lattes with one button", "ru": "Иметь дома кофемашину, которая делает идеальный латте одной кнопкой" }
+    },
+    {
+      "a": { "en": "Only eat cold leftover Chinese takeout for three days", "ru": "Три дня есть только вчерашнюю холодную лапшу из доставки" },
+      "b": { "en": "Only eat plain buttered toast and scrambled eggs for three days", "ru": "Три дня есть только тосты с маслом и яичницу" }
+    },
+    {
+      "a": { "en": "Eat sweet kettle corn at a summer fair", "ru": "Есть тёплую сладкую кукурузу или попкорн на летней ярмарке" },
+      "b": { "en": "Eat hot buttered corn on the cob with salt", "ru": "Есть горячую варёную кукурузу со сливочным маслом и солью" }
+    },
+    {
+      "a": { "en": "Always eat the pizza crust first so the best bite is last", "ru": "Всегда начинать есть пиццу с корочки, чтобы вкусное осталось напоследок" },
+      "b": { "en": "Always eat the cheesy tip first and throw half the dry crusts away", "ru": "Всегда съедать серединку пиццы с сыром и оставлять сухие корочки" }
+    },
+    {
+      "a": { "en": "Have every burger you eat taste like it came from a 10/10 burger joint", "ru": "Чтобы любой бургер, который ты ешь, всегда был на 10 из 10" },
+      "b": { "en": "Have every bowl of pasta you eat taste like an Italian grandma made it", "ru": "Чтобы любая паста всегда была как у лучшей итальянской бабушки" }
+    },
+    {
+      "a": { "en": "Only eat meals cooked in under 15 minutes for a whole year", "ru": "Целый год есть только блюда, которые готовятся быстрее 15 минут" },
+      "b": { "en": "Have to spend at least an hour cooking every single dinner for a month", "ru": "Целый месяц тратить минимум час на готовку каждого ужина" }
+    },
+    {
+      "a": { "en": "Eat chocolate-covered strawberries", "ru": "Съесть свежую клубнику в шоколаде" },
+      "b": { "en": "Eat salted caramel brownie bites", "ru": "Съесть шоколадный брауни с солёной карамелью" }
+    },
+    {
+      "a": { "en": "Never run out of fresh milk and coffee beans at home", "ru": "Чтобы дома никогда не заканчивались свежие зёрна кофе и молоко" },
+      "b": { "en": "Never run out of olive oil, salt, and garlic at home", "ru": "Чтобы дома никогда не заканчивались масло, соль и любимые специи" }
+    },
+    {
+      "a": { "en": "Eat a giant plate of loaded nachos with cheese, salsa, and jalapeños", "ru": "Съесть большую тарелку начос с расплавленным сыром, сальсой и перчиками" },
+      "b": { "en": "Eat a giant plate of loaded cheese fries with bacon and ranch", "ru": "Съесть большую тарелку картошки фри с сыром, беконом и соусом" }
+    },
+    {
+      "a": { "en": "Have every meal taste 10% better when eaten outdoors in good weather", "ru": "Каждые выходные обедать на свежем воздухе на пикнике в хорошую погоду" },
+      "b": { "en": "Eat hot comfort food wrapped in a cozy blanket while it rains outside", "ru": "Есть горячий суп или пасту под тёплым пледом, пока за окном льёт дождь" }
+    },
+    {
+      "a": { "en": "Eat cold crunchy cereal with milk for dessert at midnight", "ru": "Есть сладкие хлопья с холодным молоком в полночь вместо десерта" },
+      "b": { "en": "Make hot cheesy quesadillas in a pan at midnight", "ru": "Жарить горячую кесадилью с сыром в полночь" }
+    },
+    {
+      "a": { "en": "Give up ice cream forever—keep cake", "ru": "Навсегда отказаться от мороженого, но оставить торты и пирожные" },
+      "b": { "en": "Give up cake forever—keep ice cream", "ru": "Навсегда отказаться от тортов и пирожных, но оставить мороженое" }
+    },
+    {
+      "a": { "en": "Always get fresh hot food when ordering delivery—never lukewarm", "ru": "Чтобы доставка еды всегда приезжала с пылу с жару, никогда не остывшей" },
+      "b": { "en": "Never have a restaurant forget your extra sauce or napkins again", "ru": "Чтобы в заказах навынос никогда не забывали соусы, приборы и салфетки" }
+    },
+    {
+      "a": { "en": "Eat spicy ramen with a soft-boiled egg", "ru": "Съесть горячий рамен с мягким яйцом и зелёным луком" },
+      "b": { "en": "Eat creamy mac and cheese with crispy breadcrumbs on top", "ru": "Съесть нежную пасту с тянущимся сыром и хрустящей корочкой" }
+    },
+    {
+      "a": { "en": "Try weird exotic street food in every country you visit", "ru": "Пробовать самую необычную местную еду в каждой стране, куда едешь" },
+      "b": { "en": "Stick strictly to safe familiar food when traveling abroad", "ru": "В любых поездках есть только привычную и проверенную еду" }
+    },
+    {
+      "a": { "en": "Eat pancakes with real maple syrup and butter", "ru": "Съесть стопку блинчиков со сливочным маслом и сиропом" },
+      "b": { "en": "Eat French toast with powdered sugar and strawberries", "ru": "Съесть горячие сладкие гренки с сахарной пудрой и ягодами" }
+    },
+    {
+      "a": { "en": "Always have one extra chicken nugget in every box you buy", "ru": "Всегда находить в коробке на один наггетс или ролл больше, чем заказывал" },
+      "b": { "en": "Always find two bonus onion rings at the bottom of your fries bag", "ru": "Всегда находить пару хрустящих луковых колечек на дне пакета с картошкой" }
+    },
+    {
+      "a": { "en": "Never have to wait 45 minutes for restaurant brunch on Sundays", "ru": "Никогда не ждать столик на воскресный бранч по 45 минут" },
+      "b": { "en": "Always get a quiet corner booth instead of a table next to the kitchen door", "ru": "Всегда получать самый уютный столик в углу вместо места на проходе" }
+    },
+    {
+      "a": { "en": "Eat a crisp Caesar salad with warm garlic croutons and grilled chicken", "ru": "Съесть свежий салат «Цезарь» с тёплыми сухариками и курицей" },
+      "b": { "en": "Eat a Greek salad with ripe tomatoes, olives, and creamy feta", "ru": "Съесть греческий салат со спелыми томатами, оливками и сыром фета" }
+    },
+    {
+      "a": { "en": "Drink fresh mango lassi on a hot afternoon", "ru": "Выпить холодный манго-шейк в жаркий день" },
+      "b": { "en": "Drink iced matcha latte with oat milk", "ru": "Выпить холодный матча-латте на овсяном молоке" }
+    },
+    {
+      "a": { "en": "Always have perfectly crispy fried potatoes with breakfast", "ru": "Есть на завтрак хрустящий картофельный хашбраун" },
+      "b": { "en": "Always have hot buttered sourdough toast with jam", "ru": "Есть на завтрак хрустящий тост с маслом и ягодным джемом" }
+    },
+    {
+      "a": { "en": "Have your kitchen always stocked with fresh herbs and ripe lemons", "ru": "Чтобы на кухне всегда были свежая зелень и спелые лимоны" },
+      "b": { "en": "Have your pantry always stocked with good pasta, rice, and olive oil", "ru": "Чтобы в шкафу всегда были отличная паста, рис и вкусные соусы" }
+    },
+    {
+      "a": { "en": "Eat hot buttered popcorn while watching a movie at home", "ru": "Хрустеть тёплым попкорном дома перед фильмом" },
+      "b": { "en": "Eat tortilla chips with fresh spicy guacamole while watching a movie", "ru": "Хрустеть кукурузными чипсами со свежим гуакамоле перед фильмом" }
+    },
+    {
+      "a": { "en": "Only eat foods that come in bowls (ramen, curry, poke, chili) for a month", "ru": "Месяц есть только блюда в глубокой миске — рамен, карри, поке и супы" },
+      "b": { "en": "Only eat foods wrapped in bread or tortillas (sandwiches, wraps, tacos) for a month", "ru": "Месяц есть только бургеры, сэндвичи, шаурму и тако" }
+    },
+    {
+      "a": { "en": "Be an amazing barbecue grill master at every summer cookout", "ru": "Идеально жарить шашлык и стейки на любых летних пикниках" },
+      "b": { "en": "Make the best homemade pasta sauce that everyone begs for the recipe", "ru": "Готовить лучший домашний соус к пасте, рецепт которого все просят" }
+    },
+    {
+      "a": { "en": "Eat a fresh hot pretzel with mustard at a ballgame", "ru": "Съесть тёплый крендель с горчицей на прогулке" },
+      "b": { "en": "Eat sweet roasted cinnamon almonds at a winter street market", "ru": "Съесть тёплый миндаль в сахаре с корицей на зимней ярмарке" }
+    },
+    {
+      "a": { "en": "Give up ice-cold water—drink only room-temperature water forever", "ru": "Всю жизнь пить воду только комнатной температуры — без льда" },
+      "b": { "en": "Never add sugar or syrup to coffee or tea again", "ru": "Больше никогда не добавлять сахар и сиропы в кофе и чай" }
+    },
+    {
+      "a": { "en": "Eat crispy thin-cut French fries", "ru": "Есть тонкую хрустящую картошку фри" },
+      "b": { "en": "Eat thick seasoned potato wedges", "ru": "Есть крупные запечённые картофельные дольки со специями" }
+    },
+    {
+      "a": { "en": "Always pick the sweetest fruit at the grocery store on the first try", "ru": "Всегда с первого раза выбирать самые сладкие фрукты на рынке" },
+      "b": { "en": "Always get the freshest loaf of bread right out of the bakery oven", "ru": "Всегда успевать забирать самую свежую, ещё тёплую буханку из пекарни" }
+    },
+    {
+      "a": { "en": "Have a 24/7 taco truck parked right outside your apartment", "ru": "Чтобы прямо у твоего дома круглосуточно стоял вкусный фургончик с тако" },
+      "b": { "en": "Have a 24/7 warm bakery right across the street from your place", "ru": "Чтобы прямо через дорогу от дома круглосуточно работала свежая пекарня" }
+    },
+    {
+      "a": { "en": "Eat spicy kung pao chicken with fried rice", "ru": "Съесть острую курицу по-азиатски с жареным рисом" },
+      "b": { "en": "Eat creamy butter chicken with warm garlic naan", "ru": "Съесть нежную курицу карри с тёплой чесночной лепёшкой" }
+    },
+    {
+      "a": { "en": "Always have ice-cold sweet watermelon ready in summer", "ru": "Всегда держать в холодильнике сладкий арбуз и дыню летом" },
+      "b": { "en": "Always have sweet peeled tangerines ready all winter", "ru": "Всегда держать на столе сладкие мандарины всю зиму" }
+    },
+    {
+      "a": { "en": "Never burn the roof of your mouth on hot pizza cheese again", "ru": "Больше никогда не обжигать нёбо горячим сыром на пицце" },
+      "b": { "en": "Never break a tortilla chip in half inside thick guacamole again", "ru": "Больше никогда не ломать чипс внутри густого соуса" }
+    },
+    {
+      "a": { "en": "Eat warm freshly made donuts filled with vanilla cream", "ru": "Съесть свежий пончик с нежным ванильным кремом" },
+      "b": { "en": "Eat flaky almond croissants with powdered sugar", "ru": "Съесть хрустящий миндальный круассан к утреннему кофе" }
+    },
+    {
+      "a": { "en": "Always eat breakfast within 10 minutes of waking up", "ru": "Всегда завтракать через 10 минут после пробуждения" },
+      "b": { "en": "Wait until noon for a big brunch every day", "ru": "Завтракать только ближе к обеду большой вкусной порцией" }
+    },
+    {
+      "a": { "en": "Drink fresh iced tea with peach and lemon", "ru": "Выпить холодный персиковый чай со льдом и лимоном" },
+      "b": { "en": "Drink sparkling berry water with lime", "ru": "Выпить газированную воду со свежими ягодами и лаймом" }
+    },
+    {
+      "a": { "en": "Eat warm soup and crusty bread on a rainy day", "ru": "Съесть тарелку горячего супа со свежим хрустящим хлебом" },
+      "b": { "en": "Eat cheesy baked lasagna straight from the oven", "ru": "Съесть горячую запечённую лазанью прямо из духовки" }
+    },
+    {
+      "a": { "en": "Spend Saturday morning wandering a busy farmers market sampling cheese and berries", "ru": "Погулять утром по фермерскому рынку, пробуя свежие сыры и ягоды" },
+      "b": { "en": "Spend Saturday night cooking a big feast with friends and good music", "ru": "Собрать друзей вечером в субботу и вместе приготовить вкусный ужин" }
+    },
+    {
+      "a": { "en": "Eat crunchy pistachio gelato on a hot evening", "ru": "Съесть шарик фисташкового мороженого тёплым вечером" },
+      "b": { "en": "Eat creamy salted-caramel ice cream on a hot evening", "ru": "Съесть мороженое с солёной карамелью тёплым вечером" }
+    },
+    {
+      "a": { "en": "Eat savory cheese and ham crepes for lunch", "ru": "Пообедать блинчиками с сыром и ветчиной" },
+      "b": { "en": "Eat sweet crepes stuffed with Nutella and sliced bananas", "ru": "Пообедать сладкими блинчиками с бананом и шоколадной пастой" }
+    },
+    {
+      "a": { "en": "Have unlimited free fresh sushi delivered to your house once a week", "ru": "Раз в неделю получать бесплатный большой сет свежих суши домой" },
+      "b": { "en": "Have unlimited free hot wood-fired pizza delivered to your house once a week", "ru": "Раз в неделю получать бесплатную горячую пиццу из печи домой" }
+    },
+    {
+      "a": { "en": "Always eat crisp green apples", "ru": "Есть только хрустящие зелёные яблоки с кислинкой" },
+      "b": { "en": "Always eat sweet juicy red apples", "ru": "Есть только сладкие сочные красные яблоки" }
+    },
+    {
+      "a": { "en": "Eat roasted garlic mashed potatoes with gravy", "ru": "Съесть нежное картофельное пюре с ароматной подливкой" },
+      "b": { "en": "Eat crispy roasted baby potatoes with rosemary and salt", "ru": "Съесть хрустящий запечённый картофель с солью и травами" }
+    },
+    {
+      "a": { "en": "Drink hot chocolate topped with whipped cream", "ru": "Выпить густой горячий шоколад со взбитыми сливками" },
+      "b": { "en": "Drink a frothy iced cappuccino", "ru": "Выпить прохладный капучино с плотной пенкой" }
+    },
+    {
+      "a": { "en": "Only eat spicy food with chopsticks", "ru": "Есть только азиатскую еду палочками целый месяц" },
+      "b": { "en": "Only eat pizza, burgers, and salads for a month", "ru": "Есть только европейскую и американскую кухню целый месяц" }
+    },
+    {
+      "a": { "en": "Always cook following exact recipes step by step", "ru": "Всегда готовить строго по рецепту с кухонными весами" },
+      "b": { "en": "Always cook by throwing random ingredients in the pan and tasting as you go", "ru": "Всегда готовить на глаз, добавляя специи и продукты по настроению" }
+    },
+    {
+      "a": { "en": "Have every soup you order come with warm crusty bread", "ru": "Чтобы к любому супу всегда подавали тёплые гренки или свежий хлеб" },
+      "b": { "en": "Have every coffee you order come with a warm little cookie", "ru": "Чтобы к каждому кофе всегда приносили маленькую вкусную конфету или печенье" }
+    },
+    {
+      "a": { "en": "Give up salty cheese forever", "ru": "Навсегда отказаться от твёрдых и рассольных сыров" },
+      "b": { "en": "Give up creamy yogurt and ice cream forever", "ru": "Навсегда отказаться от йогуртов, сливок и мороженого" }
+    },
+    {
+      "a": { "en": "Eat hot chicken noodle soup whenever you have a cold", "ru": "Есть горячий куриный суп с лапшой каждый раз, когда простудился" },
+      "b": { "en": "Drink warm ginger tea with lemon and honey whenever you have a cold", "ru": "Пить тёплый чай с имбирём, лимоном и мёдом при любой простуде" }
+    },
+    {
+      "a": { "en": "Always have ripe sweet berries on your morning yogurt", "ru": "Всегда добавлять свежие сладкие ягоды в утренний йогурт или кашу" },
+      "b": { "en": "Always have crunchy granola and honey on your morning yogurt", "ru": "Всегда добавлять хрустящую гранолу и мёд в утренний йогурт" }
+    },
+    {
+      "a": { "en": "Eat a hot smash burger with melted American cheese", "ru": "Съесть сочный горячий бургер с расплавленным сыром чеддер" },
+      "b": { "en": "Eat crispy fish and chips with tartar sauce and lemon", "ru": "Съесть хрустящую рыбу с картошкой фри и соусом тартар" }
+    },
+    {
+      "a": { "en": "Have unlimited free dumplings at any dumpling spot in the world", "ru": "Бесплатно есть пельмени, хинкали и димсамы в любом месте мира" },
+      "b": { "en": "Have unlimited free tacos at any taco spot in the world", "ru": "Бесплатно есть тако и бурито в любом месте мира" }
+    },
+    {
+      "a": { "en": "Eat crispy toasted garlic bread with melted mozzarella", "ru": "Съесть горячие чесночные гренки с расплавленным сыром" },
+      "b": { "en": "Eat warm buttery mashed potatoes with chives", "ru": "Съесть нежное картофельное пюре с маслом и зелёным луком" }
+    },
+    {
+      "a": { "en": "Start every morning with fresh orange juice and scrambled eggs", "ru": "Начинать каждое утро со свежего сока и горячего омлета" },
+      "b": { "en": "Start every morning with strong coffee and a warm pastry", "ru": "Начинать каждое утро с крепкого кофе и свежей булочки" }
+    },
+    {
+      "a": { "en": "Eat sweet crispy cinnamon toast for a late snack", "ru": "Похрустеть вечером тёплыми тостами с корицей и сахаром" },
+      "b": { "en": "Eat salty crackers and sharp cheddar cheese for a late snack", "ru": "Похрустеть вечером крекерами со вкусным сыром" }
+    },
+    {
+      "a": { "en": "Always find fresh strawberries sweet as candy even in winter", "ru": "Чтобы клубника и малина всегда были сладкими даже посреди зимы" },
+      "b": { "en": "Always find fresh tomatoes super juicy and tasty even in winter", "ru": "Чтобы помидоры всегда пахли летом и были вкусными даже в январе" }
+    },
+    {
+      "a": { "en": "Eat hot cheesy pizza rolls after a night out", "ru": "Забежать за горячей шаурмой или пиццей после поздней прогулки" },
+      "b": { "en": "Stop at a 24-hour diner for pancakes and bacon at 2 AM", "ru": "Заехать в круглосуточное кафе на блины и яичницу в 2 часа ночи" }
+    },
+    {
+      "a": { "en": "Drink fresh cold coconut water right out of a coconut on the beach", "ru": "Пить прохладную кокосовую воду прямо из кокоса на пляже" },
+      "b": { "en": "Drink a cold fruit milkshake at a retro roadside diner", "ru": "Пить густой фруктовый молочный коктейль в уютном придорожном кафе" }
+    },
+    {
+      "a": { "en": "Eat spicy shrimp stir-fry with noodles", "ru": "Съесть острую лапшу с креветками и овощами" },
+      "b": { "en": "Eat tender slow-cooked beef stew with crusty bread", "ru": "Съесть нежное тушёное мясо с картошкой и свежим хлебом" }
+    },
+    {
+      "a": { "en": "Have a secret family cookie recipe that wins every bake-off", "ru": "Знать секретный рецепт печенья, от которого все в восторге" },
+      "b": { "en": "Have a secret homemade soup recipe that cures every bad mood", "ru": "Уметь варить такой вкусный домашний суп, который лечит любое плохое настроение" }
+    },
+    {
+      "a": { "en": "Always have a fresh pot of coffee ready the second you walk into the kitchen", "ru": "Чтобы свежий горячий кофе всегда ждал тебя на кухне, как только ты проснёшься" },
+      "b": { "en": "Always have cold fresh-squeezed juice ready in the fridge", "ru": "Чтобы в холодильнике всегда стоял кувшин свежевыжатого сока" }
+    },
+    {
+      "a": { "en": "Give up cheese pizza—only eat veggie or pepperoni without cheese", "ru": "Есть пиццу вообще без сыра, но с любыми другими начинками" },
+      "b": { "en": "Give up tomato sauce—only eat white garlic sauce pizza forever", "ru": "Есть пиццу только с белым сливочным соусом вместо томатного" }
+    },
+    {
+      "a": { "en": "Eat warm fudge brownies straight out of the baking pan", "ru": "Есть тёплый шоколадный брауни прямо из формы для запекания" },
+      "b": { "en": "Eat cold chocolate mousse out of a chilled glass", "ru": "Есть охлаждённый нежный шоколадный мусс ложечкой" }
+    },
+    {
+      "a": { "en": "Eat crispy fried dumplings with soy-garlic dipping sauce", "ru": "Есть хрустящие жареные гёдза с соево-чесночным соусом" },
+      "b": { "en": "Eat fluffy steamed pork buns hot out of a bamboo steamer", "ru": "Есть горячие пышные паровые булочки с начинкой" }
+    },
+    {
+      "a": { "en": "Have free unlimited pastries at your favorite neighborhood bakery", "ru": "Бесплатно брать любую свежую выпечку в пекарне у дома" },
+      "b": { "en": "Have free unlimited specialty coffee at your favorite local cafe", "ru": "Бесплатно брать любой кофе в любимой кофейне у дома" }
+    },
+    {
+      "a": { "en": "Never have to wash lettuce or chop veggies again", "ru": "Больше никогда не мыть зелень и не резать овощи на салат" },
+      "b": { "en": "Never have to scrub baked-on cheese off a baking tray again", "ru": "Больше никогда не оттирать пригоревший сыр от противня" }
+    },
+    {
+      "a": { "en": "Eat sweet crunchy kettle chips with sea salt", "ru": "Хрустеть толстыми картофельными чипсами с морской солью" },
+      "b": { "en": "Eat spicy chili-lime tortilla chips", "ru": "Хрустеть острыми кукурузными чипсами с лаймом и перцем" }
+    },
+    {
+      "a": { "en": "Have every burger patty stay juicy and never dry", "ru": "Чтобы любая котлета для бургера всегда получалась сочной" },
+      "b": { "en": "Have every French fry stay crispy and never get soggy", "ru": "Чтобы картошка фри никогда не размокала даже после доставки" }
+    },
+    {
+      "a": { "en": "Eat warm cinnamon rolls with cream-cheese icing every Sunday", "ru": "Каждое воскресенье завтракать тёплыми синнабонами с глазурью" },
+      "b": { "en": "Eat crispy bacon, fried eggs, and hash browns every Sunday", "ru": "Каждое воскресенье завтракать яичницей с беконом и хрустящей картошкой" }
+    },
+    {
+      "a": { "en": "Always eat dinner early with friends at 6 PM", "ru": "Собираться с друзьями на ранний ужин в 6 вечера" },
+      "b": { "en": "Meet friends for late-night ramen and dessert at 10 PM", "ru": "Собираться с друзьями на поздний рамен и десерт в 10 вечера" }
+    },
+    {
+      "a": { "en": "Give up salty snacks like pretzels and peanuts for a year", "ru": "На год отказаться от солёных орешков, крендельков и сухариков" },
+      "b": { "en": "Give up sweet candy and gummy bears for a year", "ru": "На год отказаться от мармелада и любых конфет" }
+    },
+    {
+      "a": { "en": "Eat creamy pesto pasta with cherry tomatoes and parmesan", "ru": "Съесть пасту с соусом песто, черри и пармезаном" },
+      "b": { "en": "Eat rich carbonara pasta with crispy bacon and black pepper", "ru": "Съесть горячую пасту карбонара с беконом и чёрным перцем" }
+    },
+    {
+      "a": { "en": "Have every apple pie you make turn out golden and flaky", "ru": "Чтобы каждый твой домашний пирог всегда пропекался идеально" },
+      "b": { "en": "Have every steak you cook turn out medium-rare perfection", "ru": "Чтобы каждый твой стейк всегда получался идеальной прожарки" }
+    },
+    {
+      "a": { "en": "Eat fresh sweet cherries all summer", "ru": "Всё лето есть сладкую свежую черешню" },
+      "b": { "en": "Eat cold sweet watermelon all summer", "ru": "Всё лето есть прохладный сладкий арбуз" }
+    },
+    {
+      "a": { "en": "Have every cup of soup you order be piping hot and full of flavor", "ru": "Чтобы любой суп в кафе всегда был насыщенным и горячим" },
+      "b": { "en": "Have every salad you order be super crisp with amazing dressing", "ru": "Чтобы любой салат в кафе всегда был хрустящим и с вкусной заправкой" }
+    },
+    {
+      "a": { "en": "Eat warm soft banana bread with melted butter", "ru": "Съесть кусочек тёплого бананового хлеба со сливочным маслом" },
+      "b": { "en": "Eat warm blueberry muffin with a crunchy sugar top", "ru": "Съесть тёплый черничный маффин с хрустящей корочкой" }
+    },
+    {
+      "a": { "en": "Never have to wait for water to boil when making pasta or tea", "ru": "Чтобы вода для чая и макарон закипала ровно за одну секунду" },
+      "b": { "en": "Never have to wait for frozen butter to soften for baking", "ru": "Чтобы холодное масло из холодильника всегда легко намазывалось на хлеб" }
+    },
+    {
+      "a": { "en": "Eat fresh poke bowls with salmon, avocado, and spicy mayo", "ru": "Пообедать свежим поке-боулом с лососем, рисом и авокадо" },
+      "b": { "en": "Eat a loaded burrito bowl with grilled chicken, rice, and guacamole", "ru": "Пообедать сытным буррито с курицей, рисом, фасолью и гуакамоле" }
+    },
+    {
+      "a": { "en": "Always eat lunch at your desk while working", "ru": "Всегда обедать прямо за рабочим столом, не отрываясь от дел" },
+      "b": { "en": "Always take a full 1-hour screen-free lunch break at a cafe", "ru": "Каждый день брать честный часовой перерыв на обед без телефона" }
+    },
+    {
+      "a": { "en": "Eat crunchy celery and carrots with hummus as your daily snack", "ru": "Каждый день перекусывать свежими овощами с хумусом" },
+      "b": { "en": "Eat roasted salted almonds and dark chocolate as your daily snack", "ru": "Каждый день перекусывать жареным миндалём с долькой шоколада" }
+    },
+    {
+      "a": { "en": "Drink sparkling water with fresh lemon at every meal", "ru": "Запивать любую еду прохладной газированной водой с лимоном" },
+      "b": { "en": "Drink hot green or black tea after every meal", "ru": "После каждой еды обязательно пить чашку горячего чая" }
+    },
+    {
+      "a": { "en": "Never accidentally bite into a sour unripe strawberry again", "ru": "Никогда больше не натыкаться на кислую неспелую клубнику" },
+      "b": { "en": "Never accidentally get a mushy mealy apple again", "ru": "Никогда больше не покупать рыхлое невкусное яблоко" }
+    },
+    {
+      "a": { "en": "Eat street-style hot dogs with crispy onions and mustard", "ru": "Съесть горячий хот-дог с хрустящим луком и горчицей" },
+      "b": { "en": "Eat hot loaded shawarma or gyro with garlic sauce", "ru": "Съесть горячую сочную шаурму с чесночным соусом" }
+    },
+    {
+      "a": { "en": "Give up mayonnaise on sandwiches and burgers forever", "ru": "Навсегда отказаться от майонеза в салатах и сэндвичах" },
+      "b": { "en": "Give up cream cheese on bagels and desserts forever", "ru": "Навсегда отказаться от сливочного сыра в роллах и тортах" }
+    },
+    {
+      "a": { "en": "Have a magical thermos that keeps coffee hot for 48 hours straight", "ru": "Иметь термос, в котором кофе остаётся горячим 48 часов подряд" },
+      "b": { "en": "Have a lunchbox that keeps cold food chilled all day without ice packs", "ru": "Иметь ланч-бокс, который держит еду свежей и прохладной весь день" }
+    },
+    {
+      "a": { "en": "Eat warm crispy falafel pita with tahini and fresh veggies", "ru": "Съесть тёплую питу с хрустящим фалафелем, овощами и соусом" },
+      "b": { "en": "Eat grilled halloumi salad with warm pita bread", "ru": "Съесть тёплый салат с жареным сыром и хрустящей лепёшкой" }
+    },
+    {
+      "a": { "en": "Always eat the edges of your sandwich first and save the middle", "ru": "Сначала съедать края сэндвича, оставляя самую вкусную середину" },
+      "b": { "en": "Cut every sandwich diagonally into neat triangles", "ru": "Всегда разрезать сэндвич пополам по диагонали" }
+    },
+    {
+      "a": { "en": "Eat ice cream only in waffle cones (never in a cup)", "ru": "Есть мороженое только в хрустящем вафельном рожке" },
+      "b": { "en": "Eat ice cream only in a cup with extra hot fudge and toppings", "ru": "Есть мороженое только в стаканчике с сиропом и посыпкой" }
+    },
+    {
+      "a": { "en": "Give up cold breakfast smoothies forever", "ru": "Навсегда отказаться от любых фруктовых смузи и коктейлей" },
+      "b": { "en": "Give up energy drinks and iced canned coffee forever", "ru": "Навсегда отказаться от энергетиков и баночного холодного кофе" }
+    },
+    {
+      "a": { "en": "Eat a cheesy slice of pepperoni pizza right out of the oven", "ru": "Съесть горячий кусок пиццы с пепперони прямо из печи" },
+      "b": { "en": "Eat a cheesy slice of margherita pizza with fresh basil", "ru": "Съесть горячую пиццу «Маргарита» со свежим базиликом" }
+    },
+    {
+      "a": { "en": "Spend a weekend learning how to make real Neapolitan pizza dough", "ru": "Провести выходные за мастер-классом по настоящей неаполитанской пицце" },
+      "b": { "en": "Spend a weekend learning how to roll fresh sushi and dumplings", "ru": "Провести выходные за мастер-классом по свежим суши и пельменям" }
+    },
+    {
+      "a": { "en": "Have your morning coffee wake you up instantly without ever feeling jittery", "ru": "Чтобы утренний кофе бодрил мгновенно, но никогда не вызывал дрожи и тревоги" },
+      "b": { "en": "Be able to drink a huge double espresso at 10 PM and fall asleep fine", "ru": "Спокойно пить вкусный кофе даже в 10 вечера и сразу засыпать" }
+    },
+    {
+      "a": { "en": "Always get free extra crispy fries when you order takeout", "ru": "Всегда получать двойную порцию хрустящей картошки фри с заказом" },
+      "b": { "en": "Always get a free warm chocolate chip cookie in every delivery bag", "ru": "Всегда находить в пакете с доставкой бесплатное тёплое печенье" }
+    },
+    {
+      "a": { "en": "Eat creamy mashed potatoes with crispy fried chicken", "ru": "Поужинать хрустящей курицей с нежным картофельным пюре" },
+      "b": { "en": "Eat juicy meatballs with hot spaghetti and tomato sauce", "ru": "Поужинать спагетти с сочными фрикадельками и томатным соусом" }
+    },
+    {
+      "a": { "en": "Never have a chip bag be 70% air ever again", "ru": "Чтобы каждая пачка чипсов всегда была набита до самого верха без воздуха" },
+      "b": { "en": "Never have an ice cream tub get icy freezer burn on top again", "ru": "Чтобы мороженое в морозилке никогда не покрывалось льдом" }
+    },
+    {
+      "a": { "en": "Eat sweet honeydew and cantaloupe melon on a sunny morning", "ru": "Завтракать прохладной сладкой дыней летним утром" },
+      "b": { "en": "Eat sweet ripe peaches and cherries on a sunny morning", "ru": "Завтракать спелыми персиками и черешней летним утром" }
+    },
+    {
+      "a": { "en": "Have a spice level tolerance where nothing ever feels too hot for you", "ru": "Спокойно есть любую острую еду мира без слёз и жжения" },
+      "b": { "en": "Never get a stomachache from eating way too much late at night", "ru": "Никогда не чувствовать тяжести в животе даже после позднего плотного ужина" }
+    },
+    {
+      "a": { "en": "Always have a warm baguette and good butter in your bag", "ru": "Чтобы дома всегда лежал свежий хрустящий багет и хорошее масло" },
+      "b": { "en": "Always have hot homemade soup waiting in your fridge after work", "ru": "Чтобы в холодильнике после работы всегда ждал готовый домашний суп" }
+    },
+    {
+      "a": { "en": "Eat savory cheese pancakes (syrniki) with sour cream and berries", "ru": "Позавтракать тёплыми сырниками со сметаной и ягодами" },
+      "b": { "en": "Eat fluffy buttermilk pancakes with maple syrup", "ru": "Позавтракать пышными панкейками с кленовым сиропом" }
+    },
+    {
+      "a": { "en": "Eat crunchy cucumber and dill potato salad", "ru": "Пообедать свежим окрошечным или картофельным салатом с зеленью" },
+      "b": { "en": "Eat warm crispy roasted veggies with feta and lemon", "ru": "Пообедать тёплыми запечёнными овощами с сыром и лимоном" }
+    },
+    {
+      "a": { "en": "Never spill soup or coffee on your clothes ever again", "ru": "Больше никогда в жизни не проливать на себя суп, чай или кофе" },
+      "b": { "en": "Never get food stuck between your teeth in public ever again", "ru": "Чтобы еда больше никогда не застревала между зубов в компании" }
+    },
+    {
+      "a": { "en": "Eat hot cheesy onion soup with toasted bread on top", "ru": "Согреться тарелкой горячего сырного супа с хрустящей гренкой" },
+      "b": { "en": "Eat creamy mushroom risotto with parmesan", "ru": "Поужинать сливочным ризотто с грибами и пармезаном" }
+    },
+    {
+      "a": { "en": "Always have perfectly seasoned, crispy roasted chicken skin", "ru": "Всегда готовить самую хрустящую и сочную запечённую курицу" },
+      "b": { "en": "Always bake homemade brownies with the exact right gooey middle", "ru": "Всегда печь идеальный брауни с нежной серединкой" }
+    },
+    {
+      "a": { "en": "Have every soda you drink stay fizzy for days after opening", "ru": "Чтобы открытая газировка никогда не выдыхалась в холодильнике" },
+      "b": { "en": "Have every banana stay perfectly yellow for two weeks without browning", "ru": "Чтобы купленные бананы две недели оставались спелыми и не чернели" }
+    }
+  ]
+}

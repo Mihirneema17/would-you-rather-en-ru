@@ -8,9 +8,13 @@ import {
   TOTAL_QUESTION_COUNT,
 } from '../questions';
 
+const BANNED_PHRASING_RE =
+  /near-spiritual|rare craft|timeless masterpiece|pure ecstasy|tantric|sacred art form|unshakable inner peace|fiercest storms|gilded cage|always never|fluent in fluent|духовного совершенства|бессмертный шедевр|чистого экстаза|незыблемый внутренний покой|кулинарный шедевр|благородством, как к королевским/i;
+
 describe('bilingual question bank integrity', () => {
-  it('contains all 25,088 questions across every declared category', async () => {
+  it('contains all compiled and starter questions across all 7 categories', async () => {
     const allQuestions = await loadAllQuestions();
+    expect(CATEGORIES).toHaveLength(7);
     expect(allQuestions).toHaveLength(TOTAL_QUESTION_COUNT);
     expect(allQuestions.length).toBeGreaterThanOrEqual(25000);
 
@@ -19,11 +23,11 @@ describe('bilingual question bank integrity', () => {
         (q) => q.category === category.id
       ).length;
       expect(count).toBe(CATEGORY_TOTAL_COUNTS[category.id]);
-      expect(count).toBeGreaterThanOrEqual(5000);
+      expect(count).toBeGreaterThanOrEqual(500);
     }
   });
 
-  it('has unique IDs, valid categories, non-empty EN & RU strings, and positive seed counts', async () => {
+  it('has unique IDs, valid categories, plain EN & RU text, no difficulty field, and positive seed counts', async () => {
     const allQuestions = await loadAllQuestions();
     const seenIds = new Set<string>();
     const seenPairs = new Set<string>();
@@ -52,6 +56,12 @@ describe('bilingual question bank integrity', () => {
       // Ensure Russian fields actually contain Cyrillic characters
       expect(/[а-яА-ЯёЁ]/.test(q.optionA.ru)).toBe(true);
       expect(/[а-яА-ЯёЁ]/.test(q.optionB.ru)).toBe(true);
+      expect('difficulty' in q).toBe(false);
+
+      expect(BANNED_PHRASING_RE.test(q.optionA.en)).toBe(false);
+      expect(BANNED_PHRASING_RE.test(q.optionA.ru)).toBe(false);
+      expect(BANNED_PHRASING_RE.test(q.optionB.en)).toBe(false);
+      expect(BANNED_PHRASING_RE.test(q.optionB.ru)).toBe(false);
 
       const pairKey = `${q.category}|${q.prompt?.en ?? ''}|${q.optionA.en.toLowerCase()}|${q.optionB.en.toLowerCase()}`;
       expect(seenPairs.has(pairKey)).toBe(false);
@@ -62,5 +72,5 @@ describe('bilingual question bank integrity', () => {
       expect(q.seedVotesA).toBeGreaterThan(0);
       expect(q.seedVotesB).toBeGreaterThan(0);
     }
-  });
+  }, 15_000);
 });

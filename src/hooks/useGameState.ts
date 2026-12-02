@@ -157,6 +157,43 @@ export function useGameState() {
     };
   }, [user.spicyUnlocked]);
 
+  // Prune any unknown question IDs once their category pack has loaded
+  useEffect(() => {
+    if (packRevision === 0) return;
+
+    setSession((prev) => {
+      let votesChanged = false;
+      const nextVotes: Record<string, VoteChoice> = {};
+      for (const [id, choice] of Object.entries(prev.user.votes)) {
+        const cat = inferCategoryFromQuestionId(id);
+        if (cat && isCategoryLoaded(cat) && getQuestionById(id) === null) {
+          votesChanged = true;
+          continue;
+        }
+        nextVotes[id] = choice;
+      }
+
+      const nextFavorites = prev.user.favorites.filter((id) => {
+        const cat = inferCategoryFromQuestionId(id);
+        return !(cat && isCategoryLoaded(cat) && getQuestionById(id) === null);
+      });
+      const favsChanged = nextFavorites.length !== prev.user.favorites.length;
+
+      if (!votesChanged && !favsChanged) {
+        return prev;
+      }
+
+      return {
+        ...prev,
+        user: {
+          ...prev.user,
+          ...(votesChanged ? { votes: nextVotes } : {}),
+          ...(favsChanged ? { favorites: nextFavorites } : {}),
+        },
+      };
+    });
+  }, [packRevision]);
+
   const ensureLoadedForUserHistory = useCallback(() => {
     const needed = new Set<CategoryId>();
     for (const id of Object.keys(user.votes)) {
@@ -647,13 +684,9 @@ export function useGameState() {
     let totalAnswered = 0;
     let resolvedVotesForMajority = 0;
     let majorityCount = 0;
-    const answeredByCat: Record<CategoryId, number> = {
-      classic: 0,
-      deep: 0,
-      absurd: 0,
-      couples: 0,
-      spicy: 0,
-    };
+    const answeredByCat = Object.fromEntries(
+      CATEGORIES.map((c) => [c.id, 0])
+    ) as Record<CategoryId, number>;
 
     for (const [id, choice] of Object.entries(user.votes)) {
       const question = getQuestionById(id);

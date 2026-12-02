@@ -19,12 +19,12 @@ export const ABSURD_QUESTIONS: Question[] = [
     id: 'absurd-02',
     category: 'absurd',
     optionA: {
-      en: 'Have dramatic movie soundtrack music follow you everywhere aloud',
-      ru: 'Чтобы за вами повсюду громко играла эпичная музыка из кино',
+      en: 'Have dramatic movie music follow you everywhere out loud',
+      ru: 'Чтобы за тобой повсюду громко играла эпичная музыка из кино',
     },
     optionB: {
-      en: 'Have an invisible studio audience laugh or gasp at everything you say',
-      ru: 'Чтобы невидимый зал из ситкома реагировал на каждую вашу фразу',
+      en: 'Have an invisible crowd laugh or gasp at everything you say',
+      ru: 'Чтобы невидимый зал из сериала реагировал на каждую твою фразу',
     },
     seedVotesA: 1430,
     seedVotesB: 680,
@@ -48,11 +48,11 @@ export const ABSURD_QUESTIONS: Question[] = [
     category: 'absurd',
     optionA: {
       en: 'Only be able to whisper when you are angry',
-      ru: 'Когда злитесь, уметь говорить только шёпотом',
+      ru: 'Когда злишься, уметь говорить только шёпотом',
     },
     optionB: {
       en: 'Only be able to shout dramatically when you are telling a secret',
-      ru: 'Когда делитесь секретом, говорить только театральным криком',
+      ru: 'Когда делишься секретом, говорить только громким театральным криком',
     },
     seedVotesA: 1710,
     seedVotesB: 410,
@@ -61,12 +61,12 @@ export const ABSURD_QUESTIONS: Question[] = [
     id: 'absurd-05',
     category: 'absurd',
     optionA: {
-      en: 'Have pigeons treat you as their supreme leader',
-      ru: 'Чтобы все голуби города считали вас своим верховным вождём',
+      en: 'Have pigeons treat you as their main boss',
+      ru: 'Чтобы все голуби города слушались тебя как главного начальника',
     },
     optionB: {
       en: 'Have every vending machine give you two snacks by mistake',
-      ru: 'Чтобы каждый вендинговый автомат случайно выдавал вам две порции',
+      ru: 'Чтобы каждый автомат с едой случайно выдавал тебе две порции',
     },
     seedVotesA: 980,
     seedVotesB: 1260,
@@ -75,8 +75,8 @@ export const ABSURD_QUESTIONS: Question[] = [
     id: 'absurd-06',
     category: 'absurd',
     optionA: {
-      en: 'Walk in slow motion whenever you enter a grocery store',
-      ru: 'Заходить в любой супермаркет исключительно в замедленной съёмке',
+      en: 'Walk in slow motion every time you enter a grocery store',
+      ru: 'Заходить в любой супермаркет в замедленном движении, как в кино',
     },
     optionB: {
       en: 'Have to narrate your own cooking in third person out loud',
@@ -117,8 +117,8 @@ export const ABSURD_QUESTIONS: Question[] = [
     id: 'absurd-09',
     category: 'absurd',
     optionA: {
-      en: 'Have a tiny loyal crab living in your shirt pocket forever',
-      ru: 'Держать в нагрудном кармане крошечного преданного краба',
+      en: 'Have a tiny tame crab living in your shirt pocket forever',
+      ru: 'Держать в нагрудном кармане маленького ручного краба',
     },
     optionB: {
       en: 'Have a squirrel deliver your mail every morning by hand',
@@ -163,8 +163,8 @@ export const ABSURD_QUESTIONS: Question[] = [
       ru: 'Говорить на всех собеседованиях исключительно в рифму',
     },
     optionB: {
-      en: 'Do a tiny ballet twirl before sitting down in any meeting',
-      ru: 'Делать небольшой балетный пируэт перед тем как сесть на встрече',
+      en: 'Do a quick spin like a dancer before sitting down in any meeting',
+      ru: 'Крутиться на носке перед тем, как сесть на любой встрече',
     },
     seedVotesA: 780,
     seedVotesB: 1220,
@@ -173,12 +173,12 @@ export const ABSURD_QUESTIONS: Question[] = [
     id: 'absurd-13',
     category: 'absurd',
     optionA: {
-      en: 'Have hair that changes color strictly based on your mood',
-      ru: 'Иметь волосы, цвет которых меняется строго от вашего настроения',
+      en: 'Have hair that changes color straight from your mood',
+      ru: 'Иметь волосы, цвет которых меняется от твоего настроения',
     },
     optionB: {
-      en: 'Glow faintly neon blue whenever you are embarrassed',
-      ru: 'Слегка светиться неоново-синим цветом, когда смущаетесь',
+      en: 'Glow bright blue whenever you get embarrassed',
+      ru: 'Слегка светиться ярко-синим, когда смущаешься',
     },
     seedVotesA: 1410,
     seedVotesB: 670,
@@ -201,8 +201,8 @@ export const ABSURD_QUESTIONS: Question[] = [
     id: 'absurd-15',
     category: 'absurd',
     optionA: {
-      en: 'Have Wi-Fi speed proportional to how loudly you sing',
-      ru: 'Скорость интернета зависит от того, насколько громко вы поёте',
+      en: 'Have your Wi-Fi speed depend on how loudly you sing',
+      ru: 'Чтобы скорость Wi-Fi зависела от того, насколько громко ты поёшь',
     },
     optionB: {
       en: 'Charge your phone only by riding an exercise bike',
@@ -215,12 +215,12 @@ export const ABSURD_QUESTIONS: Question[] = [
     id: 'absurd-16',
     category: 'absurd',
     optionA: {
-      en: 'Replace all mirrors in your house with oil paintings of you judging yourself',
-      ru: 'Заменить все зеркала дома портретами, где вы осуждающе смотрите на себя',
+      en: 'Replace all mirrors in your house with paintings where you look grumpy at yourself',
+      ru: 'Заменить все зеркала дома картинами, где ты сердито смотришь на себя',
     },
     optionB: {
-      en: 'Have your toaster politely critique your breakfast choices out loud',
-      ru: 'Чтобы тостер каждое утро вежливо критиковал ваш завтрак вслух',
+      en: 'Have your toaster politely comment on your breakfast out loud every morning',
+      ru: 'Чтобы тостер каждое утро вежливо обсуждал твой завтрак вслух',
     },
     seedVotesA: 570,
     seedVotesB: 1490,
@@ -244,11 +244,11 @@ export const ABSURD_QUESTIONS: Question[] = [
     category: 'absurd',
     optionA: {
       en: 'Have every cat you pass give you a slow blink of respect',
-      ru: 'Чтобы каждый встречный кот уважительно прищуривался при виде вас',
+      ru: 'Чтобы каждый встречный кот уважительно прищуривался, глядя на тебя',
     },
     optionB: {
       en: 'Have every automatic door open dramatically like an action movie',
-      ru: 'Чтобы любые автоматические двери распахивались перед вами как в боевике',
+      ru: 'Чтобы любые автоматические двери распахивались перед тобой как в боевике',
     },
     seedVotesA: 1080,
     seedVotesB: 1040,

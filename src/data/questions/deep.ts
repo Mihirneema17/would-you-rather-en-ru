@@ -24,7 +24,7 @@ export const DEEP_QUESTIONS: Question[] = [
     },
     optionB: {
       en: 'Keep every memory, knowing the pain shaped who you are',
-      ru: 'Сохранить все воспоминания, принимая их как часть своего пути',
+      ru: 'Сохранить все воспоминания, потому что они сделали тебя тем, кто ты есть',
     },
     seedVotesA: 420,
     seedVotesB: 1690,
@@ -37,7 +37,7 @@ export const DEEP_QUESTIONS: Question[] = [
       ru: 'Остаться в истории ещё на сто лет после ухода',
     },
     optionB: {
-      en: 'Live a quiet, deeply happy life completely forgotten by history',
+      en: 'Live a quiet, happy life completely forgotten by history',
       ru: 'Прожить тихую и счастливую жизнь, о которой никто не напишет в книгах',
     },
     seedVotesA: 530,
@@ -61,11 +61,11 @@ export const DEEP_QUESTIONS: Question[] = [
     id: 'deep-05',
     category: 'deep',
     optionA: {
-      en: 'Know the absolute truth behind every unsolved mystery in the universe',
-      ru: 'Узнать абсолютную правду о каждой загадке Вселенной',
+      en: 'Know the real truth behind every mystery in the world',
+      ru: 'Узнать правду о каждой загадке мира',
     },
     optionB: {
-      en: 'Be able to read the genuine thoughts of anyone you look at',
+      en: 'Be able to hear the real thoughts of anyone you look at',
       ru: 'Уметь слышать настоящие мысли любого человека при взгляде на него',
     },
     seedVotesA: 1380,
@@ -76,7 +76,7 @@ export const DEEP_QUESTIONS: Question[] = [
     category: 'deep',
     optionA: {
       en: 'Live to 150 in good health while watching friends age faster',
-      ru: 'Прожить до 150 лет в полном здравии, пережив своё поколение',
+      ru: 'Прожить до 150 лет в хорошем здоровье, но пережить всех ровесников',
     },
     optionB: {
       en: 'Live a normal lifespan alongside everyone you love',
@@ -90,11 +90,11 @@ export const DEEP_QUESTIONS: Question[] = [
     category: 'deep',
     optionA: {
       en: 'See a replay of every moment people talked kindly about you behind your back',
-      ru: 'Увидеть все моменты, когда о вас тепло отзывались за глаза',
+      ru: 'Увидеть все моменты, когда о тебе тепло отзывались за глаза',
     },
     optionB: {
-      en: 'Hear every harsh honest critique people held back to protect your feelings',
-      ru: 'Услышать всю жёсткую правду, которую люди скрывали ради вашей обиды',
+      en: 'Hear every harsh honest thing people held back to protect your feelings',
+      ru: 'Услышать всю жёсткую правду, которую люди скрывали, чтобы не обидеть тебя',
     },
     seedVotesA: 1290,
     seedVotesB: 840,
@@ -107,8 +107,8 @@ export const DEEP_QUESTIONS: Question[] = [
       ru: 'Иметь полную свободу без финансовой стабильности',
     },
     optionB: {
-      en: 'Have total financial security in a predictable routine',
-      ru: 'Иметь полную финансовую защищённость в предсказуемом графике',
+      en: 'Have steady money in a predictable routine',
+      ru: 'Иметь стабильные деньги и предсказуемый график',
     },
     seedVotesA: 870,
     seedVotesB: 1180,
@@ -159,12 +159,12 @@ export const DEEP_QUESTIONS: Question[] = [
     id: 'deep-12',
     category: 'deep',
     optionA: {
-      en: 'Save one stranger’s life in total secrecy',
+      en: 'Save one stranger’s life without anyone knowing',
       ru: 'Спасти жизнь незнакомцу так, чтобы никто об этом не узнал',
     },
     optionB: {
-      en: 'Inspire a million people through words without directly saving anyone',
-      ru: 'Вдохновить миллион людей своими идеями, но никого не спасти напрямую',
+      en: 'Give a million people hope with your words without directly saving anyone',
+      ru: 'Дать надежду миллиону людей своими словами, но никого не спасти напрямую',
     },
     seedVotesA: 1420,
     seedVotesB: 630,
@@ -177,8 +177,8 @@ export const DEEP_QUESTIONS: Question[] = [
       ru: 'Чувствовать всё вдвое сильнее — и счастье, и боль',
     },
     optionB: {
-      en: 'Experience calm emotional balance where nothing ever overwhelms you',
-      ru: 'Жить в спокойном равновесии, где ничто не выбивает из колеи',
+      en: 'Experience calm balance where nothing ever knocks you down',
+      ru: 'Жить спокойно и ровно, чтобы ничто не выбивало из колеи',
     },
     seedVotesA: 890,
     seedVotesB: 1210,
@@ -188,7 +188,7 @@ export const DEEP_QUESTIONS: Question[] = [
     category: 'deep',
     optionA: {
       en: 'Read a book detailing your entire future up to age 90',
-      ru: 'Прочитать книгу, где расписано всё ваше будущее до 90 лет',
+      ru: 'Прочитать книгу, где расписано всё твоё будущее до 90 лет',
     },
     optionB: {
       en: 'Burn the book immediately and let life surprise you',
@@ -215,12 +215,12 @@ export const DEEP_QUESTIONS: Question[] = [
     id: 'deep-16',
     category: 'deep',
     optionA: {
-      en: 'Have complete confidence with average talent',
-      ru: 'Обладать непоколебимой уверенностью при обычных способностях',
+      en: 'Have steady confidence with average talent',
+      ru: 'Иметь крепкую уверенность при обычных способностях',
     },
     optionB: {
-      en: 'Have extraordinary genius mixed with constant self-doubt',
-      ru: 'Обладать гениальным талантом, но вечно сомневаться в себе',
+      en: 'Have huge talent mixed with constant self-doubt',
+      ru: 'Иметь большой талант, но вечно сомневаться в себе',
     },
     seedVotesA: 1490,
     seedVotesB: 580,
@@ -233,8 +233,8 @@ export const DEEP_QUESTIONS: Question[] = [
       ru: 'Навсегда покинуть Землю ради строительства первого города на Марсе',
     },
     optionB: {
-      en: 'Stay on Earth and explore the deepest uncharted ocean trenches',
-      ru: 'Остаться на Земле и исследовать самые глубокие тайны океана',
+      en: 'Stay on Earth and explore the deepest hidden parts of the ocean',
+      ru: 'Остаться на Земле и исследовать самые глубокие места океана',
     },
     seedVotesA: 740,
     seedVotesB: 1320,
@@ -248,7 +248,7 @@ export const DEEP_QUESTIONS: Question[] = [
     },
     optionB: {
       en: 'Walk away completely without forgiving, keeping clear boundaries',
-      ru: 'Уйти навсегда и не прощать, сохранив жёсткие границы',
+      ru: 'Уйти навсегда и не прощать, сохранив чёткие границы',
     },
     seedVotesA: 1060,
     seedVotesB: 980,

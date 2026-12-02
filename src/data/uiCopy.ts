@@ -32,6 +32,9 @@ export function formatDualLabel(
   topLanguage: LanguageCode
 ): string {
   const { primary, secondary } = orderPair(text, topLanguage);
+  if (primary.trim().toLowerCase() === secondary.trim().toLowerCase()) {
+    return primary;
+  }
   return `${primary} · ${secondary}`;
 }
 

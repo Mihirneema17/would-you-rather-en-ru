@@ -1,7 +1,9 @@
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
+import { formatDualLabel } from '../../data/uiCopy';
 import type { Question } from '../../types/game';
+import { BilingualBlock } from '../BilingualBlock';
 import { QuestionCard } from '../QuestionCard';
 
 const SAMPLE_QUESTION: Question = {
@@ -81,5 +83,15 @@ describe('QuestionCard', () => {
     );
     expect(screen.getByTestId('vote-summary')).toHaveTextContent('1,001');
     expect(screen.getByText('Ваш выбор')).toBeInTheDocument();
+  });
+
+  it('deduplicates identical EN and RU strings in formatDualLabel and BilingualBlock', () => {
+    expect(formatDualLabel({ en: '18+', ru: '18+' }, 'en')).toBe('18+');
+    expect(formatDualLabel({ en: 'Spicy 18+', ru: 'Острое 18+' }, 'ru')).toBe(
+      'Острое 18+ · Spicy 18+'
+    );
+
+    render(<BilingualBlock text={{ en: '18+', ru: '18+' }} topLanguage="en" />);
+    expect(screen.getAllByText('18+')).toHaveLength(1);
   });
 });

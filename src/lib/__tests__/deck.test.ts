@@ -18,6 +18,14 @@ describe('deck filtering and shuffling', () => {
     expect(eligible.every((q) => q.category === 'spicy')).toBe(true);
   });
 
+  it('loads and filters public humor and food categories without unlocking 18+', async () => {
+    const pool = await loadQuestionsForCategories(['humor', 'food']);
+    const eligible = getEligibleQuestions(pool, ['humor', 'food'], false);
+    expect(eligible.some((q) => q.category === 'humor')).toBe(true);
+    expect(eligible.some((q) => q.category === 'food')).toBe(true);
+    expect(eligible.every((q) => q.category === 'humor' || q.category === 'food')).toBe(true);
+  });
+
   it('excludes already answered questions from unanswered queue', async () => {
     const pool = await loadQuestionsForCategories(['classic']);
     const sample = pool.slice(0, 4);

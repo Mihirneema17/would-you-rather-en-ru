@@ -5,12 +5,12 @@ export const SPICY_QUESTIONS: Question[] = [
     id: 'spicy-01',
     category: 'spicy',
     optionA: {
-      en: 'Give an unfiltered 60-second compliment about what turns you on most',
-      ru: 'Сделать откровенный комплимент за 60 секунд о том, что тебя заводит больше всего',
+      en: 'Give an honest 60-second compliment about what turns you on most',
+      ru: 'Честно за минуту рассказать, что именно тебя больше всего заводит',
     },
     optionB: {
-      en: 'Answer any three rapid-fire spicy questions from the room with total honesty',
-      ru: 'Честно ответить на три любых пикантных вопроса подряд',
+      en: 'Answer any three quick spicy questions from the room with total honesty',
+      ru: 'Честно ответить на три любых смелых вопроса подряд',
     },
     seedVotesA: 1190,
     seedVotesB: 960,
@@ -51,8 +51,8 @@ export const SPICY_QUESTIONS: Question[] = [
       ru: 'Испытывать сумасшедшую химию без каких-либо серьёзных планов',
     },
     optionB: {
-      en: 'Have deep lifelong devotion with calmer, predictable intimacy',
-      ru: 'Иметь глубокую преданность на всю жизнь со спокойной близостью',
+      en: 'Stay deeply loyal for life with calmer, steady intimacy',
+      ru: 'Верность на всю жизнь со спокойной и нежной близостью',
     },
     seedVotesA: 780,
     seedVotesB: 1340,
@@ -80,7 +80,7 @@ export const SPICY_QUESTIONS: Question[] = [
     },
     optionB: {
       en: 'Wait all night building tension through flirty texts across the room',
-      ru: 'Весь вечер подогревать напряжение дерзкой перепиской через весь зал',
+      ru: 'Весь вечер переписываться с флиртом через весь зал и ждать конца вечера',
     },
     seedVotesA: 940,
     seedVotesB: 1210,
@@ -103,8 +103,8 @@ export const SPICY_QUESTIONS: Question[] = [
     id: 'spicy-08',
     category: 'spicy',
     optionA: {
-      en: 'Get woken up with slow teasing kisses on a lazy Sunday',
-      ru: 'Просыпаться от медленных дразнящих поцелуев в ленивое воскресенье',
+      en: 'Get woken up with slow sweet kisses on a lazy Sunday',
+      ru: 'Просыпаться от нежных поцелуев в ленивое воскресенье',
     },
     optionB: {
       en: 'Be pulled straight out of the shower back into the bedroom',
@@ -159,8 +159,8 @@ export const SPICY_QUESTIONS: Question[] = [
     id: 'spicy-12',
     category: 'spicy',
     optionA: {
-      en: 'Spend 20 minutes purely on teasing and foreplay before anything else',
-      ru: 'Потратить 20 минут исключительно на дразнящие ласки и прелюдию',
+      en: 'Spend 20 minutes just kissing and teasing before anything else',
+      ru: 'Потратить 20 минут только на поцелуи и дразнящие ласки',
     },
     optionB: {
       en: 'Skip straight to tearing clothes off the second the door closes',
@@ -177,8 +177,8 @@ export const SPICY_QUESTIONS: Question[] = [
       ru: 'Первое свидание, которое заканчивается бессонной страстной ночью',
     },
     optionB: {
-      en: 'Wait three intense dates building unbearable anticipation first',
-      ru: 'Ждать три напряжённых свидания, доводя желание до предела',
+      en: 'Wait three tense dates while the attraction keeps building higher',
+      ru: 'Ждать три напряжённых свидания, пока желание не дойдёт до предела',
     },
     seedVotesA: 1090,
     seedVotesB: 1020,
@@ -206,7 +206,7 @@ export const SPICY_QUESTIONS: Question[] = [
     },
     optionB: {
       en: 'Realize your thin walls let the neighbors hear everything you do',
-      ru: 'Осознать, что за тонкой стеной соседи слышат каждый ваш звук',
+      ru: 'Понять, что за тонкой стеной соседи слышат каждый твой звук',
     },
     seedVotesA: 1180,
     seedVotesB: 890,
@@ -216,11 +216,11 @@ export const SPICY_QUESTIONS: Question[] = [
     category: 'spicy',
     optionA: {
       en: 'Trade phones unlocked with your crush for five full minutes',
-      ru: 'Поменяться разблокированными телефонами с симпатией на пять минут',
+      ru: 'Поменяться разблокированными телефонами с тем, кто тебе нравится, на пять минут',
     },
     optionB: {
       en: 'Have your crush read your flirty DM history out loud to your friends',
-      ru: 'Чтобы ваша симпатия зачитала вслух друзьям ваши флирт-переписки',
+      ru: 'Чтобы человек, который тебе нравится, зачитал вслух друзьям ваш с ним флирт',
     },
     seedVotesA: 1690,
     seedVotesB: 380,
@@ -229,8 +229,8 @@ export const SPICY_QUESTIONS: Question[] = [
     id: 'spicy-17',
     category: 'spicy',
     optionA: {
-      en: 'Give a 15-minute sensual oil massage with zero expectation after',
-      ru: 'Сделать 15-минутный чувственный массаж с маслом без продолжения',
+      en: 'Give a 15-minute relaxing oil massage with zero expectation after',
+      ru: 'Сделать 15-минутный приятный массаж с маслом без продолжения',
     },
     optionB: {
       en: 'Receive a 15-minute teasing massage where you are not allowed to touch back',

@@ -6,6 +6,7 @@ import {
   loadUserState,
   sanitizeState,
   saveUserState,
+  STATE_VERSION,
   STORAGE_KEY,
 } from '../storage';
 
@@ -64,5 +65,43 @@ describe('storage persistence and sanitization', () => {
     });
     const state = createDefaultState();
     expect(() => saveUserState(state)).not.toThrow();
+  });
+
+  it('migrates v1 state with all legacy public decks to include humor and food and prunes invalid IDs', () => {
+    const migrated = sanitizeState({
+      version: 1,
+      selectedCategories: ['classic', 'deep', 'absurd', 'couples'],
+      spicyUnlocked: false,
+      votes: {
+        'classic-01': 'A',
+        'humor-01': 'B',
+        'stale-legacy-id': 'A',
+        'classic-wyr-99999': 'B',
+      },
+      favorites: ['food-01', 'invalid-id', 'absurd-02'],
+    });
+
+    expect(migrated.version).toBe(STATE_VERSION);
+    expect(migrated.selectedCategories).toEqual([
+      'classic',
+      'deep',
+      'absurd',
+      'couples',
+      'humor',
+      'food',
+    ]);
+    expect(migrated.votes).toEqual({
+      'classic-01': 'A',
+      'humor-01': 'B',
+    });
+    expect(migrated.favorites).toEqual(['food-01', 'absurd-02']);
+
+    // Custom subset selection from v1 should not force-enable humor/food
+    const customSubset = sanitizeState({
+      version: 1,
+      selectedCategories: ['classic', 'deep'],
+      spicyUnlocked: false,
+    });
+    expect(customSubset.selectedCategories).toEqual(['classic', 'deep']);
   });
 });
